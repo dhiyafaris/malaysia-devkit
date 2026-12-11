@@ -1,0 +1,11 @@
+scheme,category,employee_rate_pct,employer_rate_pct,salary_ceiling_myr,notes
+KWSP / EPF,"Malaysian Citizen & PR (Below Age 60, Salary <= RM5,000)",11.0,13.0,,Standard statutory contribution; employee may opt for lower rate if gazetted
+KWSP / EPF,"Malaysian Citizen & PR (Below Age 60, Salary > RM5,000)",11.0,12.0,,"Employer statutory minimum is 12% for monthly wages exceeding RM5,000"
+KWSP / EPF,Malaysian Citizen (Age 60 & Above),0.0,4.0,,Employee contribution is 0% (optional); employer minimum is 4%
+KWSP / EPF,Permanent Resident (Age 60 & Above),5.5,6.0,,Half of standard statutory rates for PR aged 60+
+KWSP / EPF,Non-Malaysian Citizen (Registered Before 1 Aug 1998),11.0,12.0,,Same rate bracket as Malaysian citizens
+KWSP / EPF,Non-Malaysian Citizen (Registered On/After 1 Aug 1998),11.0,5.0,,Flat RM5 employer contribution or updated foreign worker statutory schedule
+PERKESO / SOCSO,First Category (Employment Injury & Invalidity — Below Age 60),0.5,1.75,6000.0,"Calculated via PERKESO wage bracket table capped at RM6,000 monthly wage"
+PERKESO / SOCSO,Second Category (Employment Injury Only — Age 60 & Above),0.0,1.25,6000.0,Employer-only contribution for employees aged 60+ or first-time contributors aged 55+
+PERKESO / SOCSO,Foreign Workers (Employment Injury Scheme),0.0,1.25,6000.0,Mandatory employer contribution for valid work pass holders
+SIP / EIS,Employment Insurance System (Age 18 to 59),0.2,0.2,6000.0,Exempt for employees aged 57+ with no prior EIS contribution and civil servants

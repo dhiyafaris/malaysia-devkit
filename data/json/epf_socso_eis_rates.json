@@ -1,0 +1,82 @@
+[
+  {
+    "scheme": "KWSP / EPF",
+    "category": "Malaysian Citizen & PR (Below Age 60, Salary <= RM5,000)",
+    "employee_rate_pct": 11.0,
+    "employer_rate_pct": 13.0,
+    "salary_ceiling_myr": null,
+    "notes": "Standard statutory contribution; employee may opt for lower rate if gazetted"
+  },
+  {
+    "scheme": "KWSP / EPF",
+    "category": "Malaysian Citizen & PR (Below Age 60, Salary > RM5,000)",
+    "employee_rate_pct": 11.0,
+    "employer_rate_pct": 12.0,
+    "salary_ceiling_myr": null,
+    "notes": "Employer statutory minimum is 12% for monthly wages exceeding RM5,000"
+  },
+  {
+    "scheme": "KWSP / EPF",
+    "category": "Malaysian Citizen (Age 60 & Above)",
+    "employee_rate_pct": 0.0,
+    "employer_rate_pct": 4.0,
+    "salary_ceiling_myr": null,
+    "notes": "Employee contribution is 0% (optional); employer minimum is 4%"
+  },
+  {
+    "scheme": "KWSP / EPF",
+    "category": "Permanent Resident (Age 60 & Above)",
+    "employee_rate_pct": 5.5,
+    "employer_rate_pct": 6.0,
+    "salary_ceiling_myr": null,
+    "notes": "Half of standard statutory rates for PR aged 60+"
+  },
+  {
+    "scheme": "KWSP / EPF",
+    "category": "Non-Malaysian Citizen (Registered Before 1 Aug 1998)",
+    "employee_rate_pct": 11.0,
+    "employer_rate_pct": 12.0,
+    "salary_ceiling_myr": null,
+    "notes": "Same rate bracket as Malaysian citizens"
+  },
+  {
+    "scheme": "KWSP / EPF",
+    "category": "Non-Malaysian Citizen (Registered On/After 1 Aug 1998)",
+    "employee_rate_pct": 11.0,
+    "employer_rate_pct": 5.0,
+    "salary_ceiling_myr": null,
+    "notes": "Flat RM5 employer contribution or updated foreign worker statutory schedule"
+  },
+  {
+    "scheme": "PERKESO / SOCSO",
+    "category": "First Category (Employment Injury & Invalidity — Below Age 60)",
+    "employee_rate_pct": 0.5,
+    "employer_rate_pct": 1.75,
+    "salary_ceiling_myr": 6000.0,
+    "notes": "Calculated via PERKESO wage bracket table capped at RM6,000 monthly wage"
+  },
+  {
+    "scheme": "PERKESO / SOCSO",
+    "category": "Second Category (Employment Injury Only — Age 60 & Above)",
+    "employee_rate_pct": 0.0,
+    "employer_rate_pct": 1.25,
+    "salary_ceiling_myr": 6000.0,
+    "notes": "Employer-only contribution for employees aged 60+ or first-time contributors aged 55+"
+  },
+  {
+    "scheme": "PERKESO / SOCSO",
+    "category": "Foreign Workers (Employment Injury Scheme)",
+    "employee_rate_pct": 0.0,
+    "employer_rate_pct": 1.25,
+    "salary_ceiling_myr": 6000.0,
+    "notes": "Mandatory employer contribution for valid work pass holders"
+  },
+  {
+    "scheme": "SIP / EIS",
+    "category": "Employment Insurance System (Age 18 to 59)",
+    "employee_rate_pct": 0.2,
+    "employer_rate_pct": 0.2,
+    "salary_ceiling_myr": 6000.0,
+    "notes": "Exempt for employees aged 57+ with no prior EIS contribution and civil servants"
+  }
+]

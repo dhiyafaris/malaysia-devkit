@@ -1,0 +1,60 @@
+zone_code,state_id,areas
+JHR01,01,Pulau Aur dan Pulau Pemanggil
+JHR02,01,"Johor Bahru, Kota Tinggi, Mersing, Kulai"
+JHR03,01,"Kluang, Pontian"
+JHR04,01,"Batu Pahat, Muar, Segamat, Gemas Johor, Tangkak"
+KDH01,02,"Kota Setar, Kubang Pasu, Pokok Sena (Daerah Kecil)"
+KDH02,02,"Kuala Muda, Yan, Pendang"
+KDH03,02,"Padang Terap, Sik"
+KDH04,02,Baling
+KDH05,02,"Bandar Baharu, Kulim"
+KDH06,02,Langkawi
+KDH07,02,Puncak Gunung Jerai
+KTN01,03,"Bachok, Kota Bharu, Machang, Pasir Mas, Pasir Puteh, Tanah Merah, Tumpat, Kuala Krai, Mukim Chiku"
+KTN02,03,"Gua Musang (Daerah Galas Dan Bertam), Jeli, Jajahan Kecil Lojing"
+MLK01,04,Seluruh Negeri Melaka
+NGS01,05,"Tampin, Jempol"
+NGS02,05,"Jelebu, Kuala Pilah, Rembau"
+NGS03,05,"Port Dickson, Seremban"
+PHG01,06,Pulau Tioman
+PHG02,06,"Kuantan, Pekan, Rompin, Muadzam Shah"
+PHG03,06,"Jerantut, Temerloh, Maran, Bera, Chenor, Jengka"
+PHG04,06,"Bentong, Lipis, Raub"
+PHG05,06,"Genting Sempah, Janda Baik, Bukit Tinggi"
+PHG06,06,"Cameron Highlands, Genting Higlands, Bukit Fraser"
+PNG01,07,Seluruh Negeri Pulau Pinang
+PRK01,08,"Tapah, Slim River, Tanjung Malim"
+PRK02,08,"Kuala Kangsar, Sg. Siput (Daerah Kecil), Ipoh, Batu Gajah, Kampar"
+PRK03,08,"Lenggong, Pengkalan Hulu, Grik"
+PRK04,08,"Temengor, Belum"
+PRK05,08,"Kg Gajah, Teluk Intan, Bagan Datuk, Seri Iskandar, Beruas, Parit, Lumut, Sitiawan, Pulau Pangkor"
+PRK06,08,"Selama, Taiping, Bagan Serai, Parit Buntar"
+PRK07,08,Bukit Larut
+PLS01,09,"Kangar, Padang Besar, Arau"
+SGR01,10,"Gombak, Petaling, Sepang, Hulu Langat, Hulu Selangor, S.Alam"
+SGR02,10,"Kuala Selangor, Sabak Bernam"
+SGR03,10,"Klang, Kuala Langat"
+TRG01,11,"Kuala Terengganu, Marang, Kuala Nerus"
+TRG02,11,"Besut, Setiu"
+TRG03,11,Hulu Terengganu
+TRG04,11,"Dungun, Kemaman"
+SBH01,12,"Bahagian Sandakan (Timur), Bukit Garam, Semawang, Temanggong, Tambisan, Bandar Sandakan, Sukau"
+SBH02,12,"Beluran, Telupid, Pinangah, Terusan, Kuamut, Bahagian Sandakan (Barat)"
+SBH03,12,"Lahad Datu, Silabukan, Kunak, Sahabat, Semporna, Tungku, Bahagian Tawau (Timur)"
+SBH04,12,"Bandar Tawau, Balong, Merotai, Kalabakan, Bahagian Tawau (Barat)"
+SBH05,12,"Kudat, Kota Marudu, Pitas, Pulau Banggi, Bahagian Kudat"
+SBH06,12,Gunung Kinabalu
+SBH07,12,"Kota Kinabalu, Ranau, Kota Belud, Tuaran, Penampang, Papar, Putatan, Bahagian Pantai Barat"
+SBH08,12,"Pensiangan, Keningau, Tambunan, Nabawan, Bahagian Pendalaman (Atas)"
+SBH09,12,"Beaufort, Kuala Penyu, Sipitang, Tenom, Long Pa Sia, Membakut, Weston, Bahagian Pendalaman (Bawah)"
+SWK01,13,"Limbang, Lawas, Sundar, Trusan"
+SWK02,13,"Miri, Niah, Bekenu, Sibuti, Marudi"
+SWK03,13,"Pandan, Belaga, Suai, Tatau, Sebauh, Bintulu"
+SWK04,13,"Sibu, Mukah, Dalat, Song, Igan, Oya, Balingian, Kanowit, Kapit"
+SWK05,13,"Sarikei, Matu, Julau, Rajang, Daro, Bintangor, Belawai"
+SWK06,13,"Lubok Antu, Sri Aman, Roban, Debak, Kabong, Lingga, Engkelili, Betong, Spaoh, Pusa, Saratok"
+SWK07,13,"Serian, Simunjan, Samarahan, Sebuyau, Meludam"
+SWK08,13,"Kuching, Bau, Lundu, Sematan"
+SWK09,13,Zon Khas (Kampung Patarikan)
+WLY01,14,"Kuala Lumpur, Putrajaya"
+WLY02,15,Labuan

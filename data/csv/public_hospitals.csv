@@ -1,0 +1,54 @@
+code,name,category,city,state_id,phone
+HKL,Hospital Kuala Lumpur,national_referral,Kuala Lumpur,14,03-26155555
+IJN,Institut Jantung Negara (IJN),specialist_institute,Kuala Lumpur,14,03-26178200
+HPJ,Hospital Putrajaya,specialist_hospital,Putrajaya,16,03-83124200
+IKN,Institut Kanser Negara (IKN),specialist_institute,Putrajaya,16,03-88925555
+HLB,Hospital Labuan,district_specialist,Victoria,15,087-596888
+HSA,Hospital Sultanah Aminah,state_hospital,Johor Bahru,01,07-2257000
+HSI,Hospital Sultan Ismail,specialist_hospital,Johor Bahru,01,07-3565000
+HPSF,Hospital Pakar Sultanah Fatimah,specialist_hospital,Muar,01,06-9564000
+HSNI,Hospital Sultanah Nora Ismail,specialist_hospital,Batu Pahat,01,07-4363000
+HEB,Hospital Enche' Besar Hajjah Khalsom,specialist_hospital,Kluang,01,07-7787000
+HSB_KDH,Hospital Sultanah Bahiyah,state_hospital,Alor Setar,02,04-7406233
+HSAH,Hospital Sultan Abdul Halim,specialist_hospital,Sungai Petani,02,04-4457333
+HKLM,Hospital Kulim,specialist_hospital,Kulim,02,04-4272733
+HSM,Hospital Sultanah Maliha,district_specialist,Langkawi,02,04-9663333
+HRPZ2,Hospital Raja Perempuan Zainab II,state_hospital,Kota Bharu,03,09-7452000
+HSI_KK,Hospital Sultan Ismail Petra,specialist_hospital,Kuala Krai,03,09-9611300
+HTM,Hospital Tanah Merah,specialist_hospital,Tanah Merah,03,09-9545000
+HMLK,Hospital Melaka,state_hospital,Melaka,04,06-2892344
+HAG,Hospital Alor Gajah,district_hospital,Alor Gajah,04,06-5562333
+HTJ,Hospital Tuanku Ja'afar,state_hospital,Seremban,05,06-7684000
+HTAN,Hospital Tuanku Ampuan Najihah,specialist_hospital,Kuala Pilah,05,06-4818001
+HPD,Hospital Port Dickson,district_specialist,Port Dickson,05,06-6487333
+HTAA,Hospital Tengku Ampuan Afzan,state_hospital,Kuantan,06,09-5572222
+HOSHAS,Hospital Sultan Haji Ahmad Shah,specialist_hospital,Temerloh,06,09-2955333
+HKLP,Hospital Kuala Lipis,specialist_hospital,Kuala Lipis,06,09-3123333
+HPP,Hospital Pulau Pinang,state_hospital,George Town,07,04-2225333
+HSJ,Hospital Seberang Jaya,specialist_hospital,Perai,07,04-3827333
+HBM,Hospital Bukit Mertajam,specialist_hospital,Bukit Mertajam,07,04-5497333
+HRPB,Hospital Raja Permaisuri Bainun,state_hospital,Ipoh,08,05-2085000
+HTPG,Hospital Taiping,specialist_hospital,Taiping,08,05-8204000
+HTI,Hospital Teluk Intan,specialist_hospital,Teluk Intan,08,05-6213333
+HSM_MJG,Hospital Seri Manjung,specialist_hospital,Seri Manjung,08,05-6896600
+HTF,Hospital Tuanku Fauziah,state_hospital,Kangar,09,04-9738000
+HTAR,Hospital Tengku Ampuan Rahimah,state_hospital,Klang,10,03-33757000
+HSG,Hospital Sungai Buloh,specialist_hospital,Sungai Buloh,10,03-61454333
+HSL,Hospital Selayang,specialist_hospital,Batu Caves,10,03-61263333
+HSRD,Hospital Sultan Idris Shah Serdang,specialist_hospital,Kajang,10,03-89475555
+HAMP,Hospital Ampang,specialist_hospital,Ampang,10,03-42896000
+HSA_SA,Hospital Shah Alam,specialist_hospital,Shah Alam,10,03-55263000
+HKJG,Hospital Kajang,specialist_hospital,Kajang,10,03-89133333
+HSNZ,Hospital Sultanah Nur Zahirah,state_hospital,Kuala Terengganu,11,09-6212121
+HKMN,Hospital Kemaman,specialist_hospital,Chukai,11,09-8513333
+HQE1,Hospital Queen Elizabeth,state_hospital,Kota Kinabalu,12,088-517555
+HQE2,Hospital Queen Elizabeth II,specialist_hospital,Kota Kinabalu,12,088-324600
+HWKKS,Hospital Wanita dan Kanak-Kanak Sabah,specialist_hospital,Likas,12,088-522600
+HDOK,Hospital Duchess of Kent,specialist_hospital,Sandakan,12,089-248600
+HTWU,Hospital Tawau,specialist_hospital,Tawau,12,089-983533
+HKGU,Hospital Keningau,specialist_hospital,Keningau,12,087-313000
+HUS,Hospital Umum Sarawak,state_hospital,Kuching,13,082-276666
+PJS,Pusat Jantung Sarawak,specialist_institute,Kota Samarahan,13,082-668111
+HSBU,Hospital Sibu,specialist_hospital,Sibu,13,084-343333
+HMRI,Hospital Miri,specialist_hospital,Miri,13,085-420033
+HBTU,Hospital Bintulu,specialist_hospital,Bintulu,13,086-859000

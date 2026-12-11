@@ -1,0 +1,87 @@
+code,section,description,description_ms
+00000,Z,NOT APPLICABLE (General / Individual / Consolidated),TIDAK BERKENAAN
+01111,A,Growing of maize,Penanaman jagung
+01120,A,Growing of paddy,Penanaman padi
+01261,A,Growing of oil palm (estate),Penanaman kelapa sawit (estet)
+01262,A,Growing of oil palm (smallholdings),Penanaman kelapa sawit (kebun kecil)
+01291,A,Growing of rubber trees (estate),Penanaman pokok getah (estet)
+01461,A,"Raising, breeding and production of chicken, broiler","Penternakan, pembiakan dan pengeluaran ayam pedaging"
+03211,A,Marine aquaculture in sea water,Akuakultur marin di air laut
+06101,B,Extraction of crude petroleum,Pengekstrakan petroleum mentah
+10711,C,Manufacture of biscuits and cookies,Pembuatan biskut dan kuih
+10712,C,"Manufacture of bread, cakes and other bakery products","Pembuatan roti, kek dan produk bakeri lain"
+10799,C,Manufacture of other food products n.e.c.,Pembuatan produk makanan lain t.t.t.l.
+14102,C,Manufacture of wearing apparel,Pembuatan pakaian
+18110,C,Printing,Percetakan
+20232,C,Manufacture of perfumes and toilet preparations,Pembuatan minyak wangi dan sediaan dandanan diri
+26101,C,"Manufacture of diodes, transistors and similar semiconductor devices","Pembuatan diod, transistor dan peranti semikonduktor"
+35101,D,Operation of generation facilities that produce electric energy,Pengendalian kemudahan penjanaan tenaga elektrik
+41001,F,Construction of residential buildings,Pembinaan bangunan kediaman
+41002,F,Construction of non-residential buildings,Pembinaan bangunan bukan kediaman
+42101,F,"Construction of motorways, streets, roads, other vehicular and pedestrian ways","Pembinaan lebuh raya, jalan raya dan laluan pejalan kaki"
+43211,F,Electrical wiring and fittings,Pendawaian dan pemasangan elektrik
+43221,F,"Installation of heating, ventilation and air-conditioning equipment","Pemasangan peralatan pemanasan, pengudaraan dan penyaman udara"
+43301,F,"Installation of doors, windows, door and window frames of wood or other materials","Pemasangan pintu, tingkap dan bingkai"
+45101,G,Wholesale and retail sale of new motor vehicles,Jualan borong dan runcit kenderaan bermotor baharu
+45201,G,Maintenance and repair of motor vehicles,Penyelenggaraan dan pembaikan kenderaan bermotor
+46100,G,Wholesale on a fee or contract basis,Jualan borong berdasarkan yuran atau kontrak
+46312,G,Wholesale of vegetables and fruits,Jualan borong sayur-sayuran dan buah-buahan
+46411,G,Wholesale of yarn and fabrics,Jualan borong benang dan fabrik
+46510,G,"Wholesale of computers, computer peripheral equipment and software","Jualan borong komputer, peralatan persisian komputer dan perisian"
+46909,G,Wholesale of a variety of goods without any particular specialization n.e.c.,Jualan borong pelbagai barangan tanpa pengkhususan khusus
+47111,G,Provision stores / Mini markets,Kedai runcit / Pasar mini
+47112,G,Supermarkets,Pasar raya
+47191,G,Department stores,Gedung serbaneka
+47411,G,"Retail sale of computers, computer equipment and supplies","Jualan runcit komputer, peralatan dan bekalan komputer"
+47412,G,Retail sale of telecommunication equipment,Jualan runcit peralatan telekomunikasi
+47520,G,"Retail sale of construction materials, hardware, paints and glass","Jualan runcit bahan binaan, perkakasan, cat dan kaca"
+47711,G,"Retail sale of articles of clothing, articles of fur and clothing accessories",Jualan runcit artikel pakaian dan aksesori pakaian
+47721,G,"Stores specialized in retail sale of pharmaceuticals, medical and orthopaedic goods","Kedai khusus jualan runcit farmaseutikal, barangan perubatan dan ortopedik"
+47722,G,"Stores specialized in retail sale of perfumery, cosmetic and toilet articles","Kedai khusus jualan runcit minyak wangi, kosmetik dan barang dandanan diri"
+47911,G,Retail sale of any kind of product by mail order,Jualan runcit sebarang produk melalui pesanan mel
+47912,G,Retail sale of any kind of product over the Internet (E-Commerce),Jualan runcit sebarang produk melalui Internet (e-Dagang)
+49230,H,Freight transport by road,Pengangkutan muatan melalui jalan raya
+52291,H,Forwarding of freight,Penghantaran muatan (Freight forwarding)
+53200,H,Other postal and courier activities,Aktiviti pos dan kurier lain
+55101,I,Hotels and resort hotels,Hotel dan hotel resort
+55104,I,Chalets / Homestays,Chalet / Inap desa
+56101,I,Restaurants and restaurant cum night clubs,Restoran
+56102,I,Cafeterias / canteens,Kafeteria / kantin
+56103,I,Fast-food restaurants,Restoran makanan segera
+56106,I,Food stalls / hawkers,Gerai makanan / penjaja
+56210,I,Event catering,Katering acara
+56302,I,Coffee shops / Cafes,Kedai kopi / Kafe
+58201,J,Business and other applications software publishing,Penerbitan perisian aplikasi perniagaan dan lain-lain
+62010,J,Computer programming activities,Aktiviti pengaturcaraan komputer
+62021,J,Computer consultancy,Perundingan komputer
+62099,J,Other information technology service activities n.e.c.,Aktiviti perkhidmatan teknologi maklumat lain t.t.t.l.
+63111,J,"Activities of providing infrastructure for hosting, data processing services and related activities",Aktiviti penyediaan infrastruktur pengehosan dan pemprosesan data
+63120,J,Web portals,Portal web
+64191,K,Commercial banks,Bank perdagangan
+64192,K,Islamic banks,Bank Islam
+66221,K,Insurance agents,Ejen insurans
+68101,L,"Buying, selling, renting and operating of self-owned or leased real estate - residential buildings","Jual beli, sewaan dan pengendalian hartanah kediaman"
+68201,L,"Activities of real estate agents and brokers for buying, selling and renting of real estate",Aktiviti ejen dan broker hartanah
+69100,M,Legal activities,Aktiviti guaman
+69200,M,"Accounting, bookkeeping and auditing activities; tax consultancy","Aktiviti perakaunan, simpan kira dan pengauditan; perundingan cukai"
+70201,M,Business management consultancy services,Perkhidmatan perundingan pengurusan perniagaan
+71101,M,Architectural services,Perkhidmatan seni bina
+71102,M,Engineering services,Perkhidmatan kejuruteraan
+73100,M,Advertising,Pengiklanan
+74101,M,Activities of interior decorators,Aktiviti penghias dalaman
+74109,M,Specialized design activities n.e.c. (Graphic / Web / Industrial Design),Aktiviti reka bentuk khusus t.t.t.l. (Reka Bentuk Grafik / Web)
+74200,M,Photographic activities,Aktiviti fotografi
+79110,N,Travel agency activities,Aktiviti agensi pelancongan
+81210,N,General cleaning of buildings,Pembersihan am bangunan
+82301,N,"Organization, promotions and/or management of event","Penganjuran, promosi dan pengurusan acara"
+85101,P,Pre-primary education (Private),Pendidikan pra-rendah (Swasta)
+85302,P,College and university education (Private),Pendidikan kolej dan universiti (Swasta)
+85499,P,Other education n.e.c. (Tuition / Training),Pendidikan lain t.t.t.l. (Tuisyen / Latihan)
+86101,Q,Hospital activities,Aktiviti hospital
+86201,Q,General medical services (Clinics),Perkhidmatan perubatan am (Klinik)
+86203,Q,Dental services,Perkhidmatan pergigian
+93118,R,Fitness centres,Pusat kecergasan
+95111,S,Repair of electronic equipment,Pembaikan peralatan elektronik
+95121,S,Repair of cordless telephones / smartphones,Pembaikan telefon pintar dan peralatan komunikasi
+96020,S,Hairdressing and other beauty treatment,Pendandanan rambut dan rawatan kecantikan lain
+96094,S,Wedding planning services,Perkhidmatan perancangan perkahwinan

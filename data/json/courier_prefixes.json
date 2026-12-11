@@ -1,0 +1,161 @@
+[
+  {
+    "id": "poslaju",
+    "name": "Pos Laju / Pos Malaysia",
+    "prefixes": [
+      "EH",
+      "EM",
+      "EN",
+      "EP",
+      "ER",
+      "EW",
+      "EZ",
+      "PL",
+      "CD",
+      "EE"
+    ],
+    "regex": "^(E[HMNPRWZ]|PL|CD|EE)[0-9]{9}MY$",
+    "length_range": "13",
+    "tracking_url": "https://tracking.pos.com.my/tracking/"
+  },
+  {
+    "id": "jnt",
+    "name": "J&T Express Malaysia",
+    "prefixes": [
+      "6000",
+      "6200",
+      "6300",
+      "JT",
+      "MY"
+    ],
+    "regex": "^(6[023]00[0-9]{8}|(JT|MY)[0-9]{10,12})$",
+    "length_range": "12-14",
+    "tracking_url": "https://www.jtexpress.my/tracking/"
+  },
+  {
+    "id": "spx",
+    "name": "SPX Express (Shopee)",
+    "prefixes": [
+      "SPXMY",
+      "MY23",
+      "MY24",
+      "MY25",
+      "MY26"
+    ],
+    "regex": "^(SPXMY[0-9]{10,12}|MY2[0-9]{11,13})$",
+    "length_range": "13-16",
+    "tracking_url": "https://spx.com.my/track?"
+  },
+  {
+    "id": "ninjavan",
+    "name": "Ninja Van Malaysia",
+    "prefixes": [
+      "NVMY",
+      "NVSG",
+      "NINJA"
+    ],
+    "regex": "^NV(MY|SG)[A-Z0-9]{9,14}$",
+    "length_range": "13-18",
+    "tracking_url": "https://www.ninjavan.co/en-my/tracking?id="
+  },
+  {
+    "id": "dhl_ec",
+    "name": "DHL eCommerce Malaysia",
+    "prefixes": [
+      "423",
+      "431",
+      "680",
+      "MYD",
+      "GM"
+    ],
+    "regex": "^(423|431|680)[0-9]{10,13}$",
+    "length_range": "13-16",
+    "tracking_url": "https://ecommerceportal.dhl.com/track/?ref="
+  },
+  {
+    "id": "gdex",
+    "name": "GDEX Express",
+    "prefixes": [
+      "MY",
+      "33",
+      "35",
+      "38"
+    ],
+    "regex": "^(MY[0-9]{10}|3[358][0-9]{8,10})$",
+    "length_range": "10-12",
+    "tracking_url": "https://www.gdexpress.com/malaysia/e-tracking/"
+  },
+  {
+    "id": "citylink",
+    "name": "City-Link Express",
+    "prefixes": [
+      "060",
+      "080",
+      "100",
+      "MY"
+    ],
+    "regex": "^(060|080|100)[0-9]{9,12}$",
+    "length_range": "12-15",
+    "tracking_url": "https://www.citylinkexpress.com/tracking-result/?track0="
+  },
+  {
+    "id": "flashexpress",
+    "name": "Flash Express Malaysia",
+    "prefixes": [
+      "FMY",
+      "P0"
+    ],
+    "regex": "^(FMY[0-9]{10,12}|P0[A-Z0-9]{10,12})$",
+    "length_range": "12-15",
+    "tracking_url": "https://www.flashexpress.my/fle/tracking?se="
+  },
+  {
+    "id": "skynet",
+    "name": "Skynet Express",
+    "prefixes": [
+      "201",
+      "202",
+      "238",
+      "239"
+    ],
+    "regex": "^2(0[12]|3[89])[0-9]{9}$",
+    "length_range": "12",
+    "tracking_url": "https://www.skynet.com.my/track?awb="
+  },
+  {
+    "id": "abx",
+    "name": "ABX Express (KEX)",
+    "prefixes": [
+      "800",
+      "810",
+      "ABX"
+    ],
+    "regex": "^(8[01]0[0-9]{9}|ABX[0-9]{9,11})$",
+    "length_range": "12-14",
+    "tracking_url": "https://www.abxexpress.com.my/"
+  },
+  {
+    "id": "lex",
+    "name": "Lazada Express (LEX MY)",
+    "prefixes": [
+      "MYMP",
+      "LEXPU",
+      "LMP"
+    ],
+    "regex": "^(MYMP|LEXPU|LMP)[0-9]{9,12}$",
+    "length_range": "12-16",
+    "tracking_url": "https://tracker.lel.asia/tracker?trackingNumber="
+  },
+  {
+    "id": "bestexpress",
+    "name": "BEST Express Malaysia",
+    "prefixes": [
+      "608",
+      "688",
+      "BEST"
+    ],
+    "regex": "^(608|688)[0-9]{11}$",
+    "length_range": "14",
+    "tracking_url": "https://www.best-inc.my/track?bills="
+  }
+]

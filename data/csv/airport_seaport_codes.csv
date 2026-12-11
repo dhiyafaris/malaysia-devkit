@@ -1,0 +1,36 @@
+code,icao_or_locode,name,type,category,city,state_id
+KUL,WMKK,Kuala Lumpur International Airport (KLIA T1 & T2),airport,international,Sepang,10
+SZB,WMSA,Sultan Abdul Aziz Shah Airport (Subang Skypark),airport,domestic_regional,Subang,10
+PEN,WMKP,Penang International Airport,airport,international,Bayan Lepas,07
+JHB,WMKJ,Senai International Airport,airport,international,Senai,01
+BKI,WBKK,Kota Kinabalu International Airport,airport,international,Kota Kinabalu,12
+KCH,WBGG,Kuching International Airport,airport,international,Kuching,13
+LGK,WMKL,Langkawi International Airport,airport,international,Langkawi,02
+IPH,WMKI,Sultan Azlan Shah Airport,airport,international,Ipoh,08
+MKZ,WMKM,Melaka International Airport,airport,international,Batu Berendam,04
+KUA,WMKD,Sultan Haji Ahmad Shah Airport,airport,domestic,Kuantan,06
+TGG,WMKN,Sultan Mahmud Airport,airport,domestic,Kuala Nerus,11
+KBR,WMKC,Sultan Ismail Petra Airport,airport,domestic,Kota Bharu,03
+AOR,WMKA,Sultan Abdul Halim Airport,airport,domestic,Alor Setar,02
+LBU,WBKL,Labuan Airport,airport,domestic,Victoria,15
+MYY,WBGR,Miri Airport,airport,domestic,Miri,13
+SBW,WBGS,Sibu Airport,airport,domestic,Sibu,13
+BTU,WBGB,Bintulu Airport,airport,domestic,Bintulu,13
+SDK,WBKS,Sandakan Airport,airport,domestic,Sandakan,12
+TWU,WBKW,Tawau Airport,airport,domestic,Tawau,12
+LDU,WBKD,Lahad Datu Airport,airport,domestic,Lahad Datu,12
+MZV,WBMU,Mulu Airport,airport,stolport,Mulu,13
+LMN,WBGJ,Limbang Airport,airport,stolport,Limbang,13
+LWY,WBGW,Lawas Airport,airport,stolport,Lawas,13
+TOD,WMBT,Tioman Airport,airport,stolport,Pulau Tioman,06
+RDN,WMPR,Redang Airport,airport,stolport,Pulau Redang,11
+PKG,MYPKG,Port Klang (Northport & Westports),seaport,federal_major,Port Klang,10
+TPP,MYTPP,Port of Tanjung Pelepas (PTP),seaport,federal_major,Gelang Patah,01
+PGU,MYPGU,Johor Port (Pasir Gudang),seaport,federal_major,Pasir Gudang,01
+PEN_PORT,MYPEN,Penang Port (NBCT & Swettenham Pier),seaport,federal_major,Butterworth,07
+KUA_PORT,MYKUA,Kuantan Port,seaport,federal_major,Gebeng,06
+BTU_PORT,MYBTU,Bintulu Port,seaport,federal_major,Bintulu,13
+KCH_PORT,MYKCH,Kuching Port (Senari & Pending),seaport,state_port,Kuching,13
+BKI_PORT,MYBKI,Sepanggar Bay Container Port (Kota Kinabalu),seaport,state_port,Kota Kinabalu,12
+KEM_PORT,MYKEM,Kemaman Port,seaport,federal_major,Kemaman,11
+LBU_PORT,MYLBU,Labuan Liberty Port,seaport,federal_port,Victoria,15

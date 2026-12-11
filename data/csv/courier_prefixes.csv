@@ -1,0 +1,13 @@
+id,name,prefixes,regex,length_range,tracking_url
+poslaju,Pos Laju / Pos Malaysia,"[""EH"", ""EM"", ""EN"", ""EP"", ""ER"", ""EW"", ""EZ"", ""PL"", ""CD"", ""EE""]",^(E[HMNPRWZ]|PL|CD|EE)[0-9]{9}MY$,13,https://tracking.pos.com.my/tracking/
+jnt,J&T Express Malaysia,"[""6000"", ""6200"", ""6300"", ""JT"", ""MY""]","^(6[023]00[0-9]{8}|(JT|MY)[0-9]{10,12})$",12-14,https://www.jtexpress.my/tracking/
+spx,SPX Express (Shopee),"[""SPXMY"", ""MY23"", ""MY24"", ""MY25"", ""MY26""]","^(SPXMY[0-9]{10,12}|MY2[0-9]{11,13})$",13-16,https://spx.com.my/track?
+ninjavan,Ninja Van Malaysia,"[""NVMY"", ""NVSG"", ""NINJA""]","^NV(MY|SG)[A-Z0-9]{9,14}$",13-18,https://www.ninjavan.co/en-my/tracking?id=
+dhl_ec,DHL eCommerce Malaysia,"[""423"", ""431"", ""680"", ""MYD"", ""GM""]","^(423|431|680)[0-9]{10,13}$",13-16,https://ecommerceportal.dhl.com/track/?ref=
+gdex,GDEX Express,"[""MY"", ""33"", ""35"", ""38""]","^(MY[0-9]{10}|3[358][0-9]{8,10})$",10-12,https://www.gdexpress.com/malaysia/e-tracking/
+citylink,City-Link Express,"[""060"", ""080"", ""100"", ""MY""]","^(060|080|100)[0-9]{9,12}$",12-15,https://www.citylinkexpress.com/tracking-result/?track0=
+flashexpress,Flash Express Malaysia,"[""FMY"", ""P0""]","^(FMY[0-9]{10,12}|P0[A-Z0-9]{10,12})$",12-15,https://www.flashexpress.my/fle/tracking?se=
+skynet,Skynet Express,"[""201"", ""202"", ""238"", ""239""]",^2(0[12]|3[89])[0-9]{9}$,12,https://www.skynet.com.my/track?awb=
+abx,ABX Express (KEX),"[""800"", ""810"", ""ABX""]","^(8[01]0[0-9]{9}|ABX[0-9]{9,11})$",12-14,https://www.abxexpress.com.my/
+lex,Lazada Express (LEX MY),"[""MYMP"", ""LEXPU"", ""LMP""]","^(MYMP|LEXPU|LMP)[0-9]{9,12}$",12-16,https://tracker.lel.asia/tracker?trackingNumber=
+bestexpress,BEST Express Malaysia,"[""608"", ""688"", ""BEST""]",^(608|688)[0-9]{11}$,14,https://www.best-inc.my/track?bills=

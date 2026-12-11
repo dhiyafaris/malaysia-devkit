@@ -1,0 +1,39 @@
+code,name,feature_type,elevation_m,region,state_id
+ISL_LGK,Pulau Langkawi,island,,Andaman Sea / Straits of Malacca,02
+ISL_PNG,Pulau Pinang (Penang Island),island,,Straits of Malacca,07
+ISL_PGK,Pulau Pangkor,island,,Straits of Malacca,08
+ISL_KTM,Pulau Ketam,island,,Straits of Malacca,10
+ISL_TMN,Pulau Tioman,island,,South China Sea,06
+ISL_RDN,Pulau Redang,island,,South China Sea,11
+ISL_PHT,Pulau Perhentian (Besar & Kecil),island,,South China Sea,11
+ISL_KPS,Pulau Kapas,island,,South China Sea,11
+ISL_TGL,Pulau Tenggol,island,,South China Sea,11
+ISL_RWA,Pulau Rawa,island,,South China Sea,01
+ISL_SBU,Pulau Sibu,island,,South China Sea,01
+ISL_AUR,Pulau Aur,island,,South China Sea,01
+ISL_LBU,Pulau Labuan,island,,South China Sea / Brunei Bay,15
+ISL_SPD,Pulau Sipadan,island,,Celebes Sea,12
+ISL_MBL,Pulau Mabul,island,,Celebes Sea,12
+ISL_MTK,Pulau Mataking,island,,Celebes Sea,12
+ISL_MNK,Pulau Manukan (Tunku Abdul Rahman Marine Park),island,,South China Sea,12
+ISL_MNT,Pulau Mantanani,island,,South China Sea,12
+ISL_BGG,Pulau Banggi (Largest Island in Malaysia),island,,Sulu Sea / Balabac Strait,12
+ISL_LYG,Pulau Layang-Layang (Swallow Reef),island,,South China Sea,12
+ISL_BRT,Pulau Bruit,island,,Rajang Delta / South China Sea,13
+MT_KNB,Gunung Kinabalu (Highest in Malaysia & Borneo),mountain,4095,Crocker Range,12
+MT_TRS,Gunung Trusmadi (2nd Highest in Malaysia),mountain,2642,Trusmadi Range,12
+MT_TMB,Gunung Tambuyukon (3rd Highest in Malaysia),mountain,2579,Crocker Range,12
+MT_MRD,Gunung Murud (Highest in Sarawak),mountain,2423,Kelabit Highlands,13
+MT_MLU,Gunung Mulu,mountain,2376,Gunung Mulu National Park,13
+MT_THN,Gunung Tahan (Highest in Peninsular Malaysia),mountain,2187,Tahan Range / Taman Negara,06
+MT_KRB,Gunung Korbu (G7),mountain,2183,Titiwangsa Range,08
+MT_YBH,Gunung Yong Belar (G7),mountain,2181,Titiwangsa Range,03
+MT_GYG,Gunung Gayong (G7),mountain,2173,Titiwangsa Range,08
+MT_CHM,Gunung Chamah (G7),mountain,2171,Titiwangsa Range,03
+MT_USPT,Gunung Ulu Sepat (G7),mountain,2161,Titiwangsa Range,08
+MT_YYP,Gunung Yong Yap (G7),mountain,2168,Titiwangsa Range,03
+MT_BRG,Gunung Irau / Brinchang,mountain,2110,Cameron Highlands,06
+MT_NUANG,Gunung Nuang,mountain,1493,Titiwangsa Range,10
+MT_STG,Gunung Santubong,mountain,810,Santubong Peninsula,13
+MT_LDG,Gunung Ledang (Mount Ophir),mountain,1276,Tangkak,01
+MT_JRI,Gunung Jerai,mountain,1217,Yan / Kuala Muda,02

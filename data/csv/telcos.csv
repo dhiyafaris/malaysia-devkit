@@ -1,15 +1,15 @@
 id,name,brand,type,prefixes,brand_color
-maxis,Maxis Berhad,Maxis / Hotlink,mno,012|017|014-2|011-12|011-16|011-17|011-21|011-23|011-36|011-37|011-39|011-60|011-61|011-62,#40B449
-celcomdigi,CelcomDigi Berhad,CelcomDigi / Xpax,mno,013|019|010|016|014-3|014-6|014-9|011-10|011-14|011-15|011-19|011-24|011-25|011-26|011-29|011-31|011-33,#0055B8
-umobile,U Mobile Sdn Bhd,U Mobile,mno,018|011-11|011-27|011-28|011-34|011-35|011-38|011-63|011-64|011-65|011-69,#F36F21
-unifi_mobile,TM Technology Services Sdn Bhd,Unifi Mobile,mno,011-10|011-13|011-20|011-32|011-56|011-57|011-58|011-59,#FF6A00
-yes,YTL Communications Sdn Bhd,Yes 5G,mno,018-2|018-3|011-18|011-53|011-54|011-55,#E6007E
-tunetalk,Tune Talk Sdn Bhd,Tune Talk,mvno,010-5|010-7|010-8|011-18|011-51|011-52,#ED1C24
-redone,redONE Network Sdn Bhd,redONE,mvno,011-10|011-55,#D71920
-onexox,XOX Com Sdn Bhd,ONEXOX,mvno,010-3|010-8|011-13|011-20|011-32|011-56,#8DC63F
-yoodo,CelcomDigi (Digital Brand),Yoodo (Legacy),mvno,011-54,#00AEEF
-tonewow,Tone Wow Sdn Bhd,Tone Wow,mvno,010-5|011-59,#F7941D
-halo_telco,Winner Dynasty Group,Halo Telco,mvno,010-5|011-51,#E31E24
-beone,BeONE Network Sdn Bhd,BeONE Prepaid,mvno,011-55,#E51937
-speakout,Pavo Communications Sdn Bhd,SpeakOUT / Mcalls,mvno,011-38,#0099CC
-merchantrade,Merchantrade Asia Sdn Bhd,Valyou / Merchantrade,mvno,011-38,#0033A0
+maxis,Maxis Berhad,Maxis / Hotlink,mno,"[""012"", ""017"", ""014-2"", ""011-12"", ""011-16"", ""011-17"", ""011-21"", ""011-23"", ""011-36"", ""011-37"", ""011-39"", ""011-60"", ""011-61"", ""011-62""]",#40B449
+celcomdigi,CelcomDigi Berhad,CelcomDigi / Xpax,mno,"[""013"", ""019"", ""010"", ""016"", ""014-3"", ""014-6"", ""014-9"", ""011-10"", ""011-14"", ""011-15"", ""011-19"", ""011-24"", ""011-25"", ""011-26"", ""011-29"", ""011-31"", ""011-33""]",#0055B8
+umobile,U Mobile Sdn Bhd,U Mobile,mno,"[""018"", ""011-11"", ""011-27"", ""011-28"", ""011-34"", ""011-35"", ""011-38"", ""011-63"", ""011-64"", ""011-65"", ""011-69""]",#F36F21
+unifi_mobile,TM Technology Services Sdn Bhd,Unifi Mobile,mno,"[""011-10"", ""011-13"", ""011-20"", ""011-32"", ""011-56"", ""011-57"", ""011-58"", ""011-59""]",#FF6A00
+yes,YTL Communications Sdn Bhd,Yes 5G,mno,"[""018-2"", ""018-3"", ""011-18"", ""011-53"", ""011-54"", ""011-55""]",#E6007E
+tunetalk,Tune Talk Sdn Bhd,Tune Talk,mvno,"[""010-5"", ""010-7"", ""010-8"", ""011-18"", ""011-51"", ""011-52""]",#ED1C24
+redone,redONE Network Sdn Bhd,redONE,mvno,"[""011-10"", ""011-55""]",#D71920
+onexox,XOX Com Sdn Bhd,ONEXOX,mvno,"[""010-3"", ""010-8"", ""011-13"", ""011-20"", ""011-32"", ""011-56""]",#8DC63F
+yoodo,CelcomDigi (Digital Brand),Yoodo (Legacy),mvno,"[""011-54""]",#00AEEF
+tonewow,Tone Wow Sdn Bhd,Tone Wow,mvno,"[""010-5"", ""011-59""]",#F7941D
+halo_telco,Winner Dynasty Group,Halo Telco,mvno,"[""010-5"", ""011-51""]",#E31E24
+beone,BeONE Network Sdn Bhd,BeONE Prepaid,mvno,"[""011-55""]",#E51937
+speakout,Pavo Communications Sdn Bhd,SpeakOUT / Mcalls,mvno,"[""011-38""]",#0099CC
+merchantrade,Merchantrade Asia Sdn Bhd,Valyou / Merchantrade,mvno,"[""011-38""]",#0033A0

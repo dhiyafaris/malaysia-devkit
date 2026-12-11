@@ -1,0 +1,21 @@
+code,name,type,shariah_compliant,description
+FBMKLCI,FTSE Bursa Malaysia KLCI,index,False,Top 30 largest companies by full market capitalization on Bursa Malaysia Main Market
+FBMT100,FTSE Bursa Malaysia Top 100 Index,index,False,Comprises the FBMKLCI and FBM Mid 70 Index constituents
+FBMEMAS,FTSE Bursa Malaysia EMAS Index,index,False,Broad market benchmark covering Main Market companies meeting liquidity & free float rules
+FBMSHA,FTSE Bursa Malaysia EMAS Shariah Index,index,True,Shariah-compliant constituents of the FBM EMAS Index
+FBMHIJRAH,FTSE Bursa Malaysia Hijrah Shariah Index,index,True,Top 30 Shariah-compliant companies screened by Yasaar and SAC of Securities Commission
+FBMSCAP,FTSE Bursa Malaysia Small Cap Index,index,False,Eligible Main Market companies outside the top 100
+FBMACE,FTSE Bursa Malaysia ACE Index,index,False,Benchmark index for growth companies listed on the ACE Market
+SEC_FIN,Financial Services,sector,False,"Commercial banks, investment banks, insurance, takaful and financial institutions"
+SEC_TECH,Technology,sector,False,"Semiconductors, OSAT, software solutions, cloud & IT services"
+SEC_IND,Industrial Products & Services,sector,False,"Manufacturing, metals, chemicals, packaging, automation and industrial engineering"
+SEC_CONS,Consumer Products & Services,sector,False,"Food & beverage, retail, automotive, tourism, apparel and household goods"
+SEC_PROP,Property,sector,False,"Residential, commercial and township property developers"
+SEC_CONS_ENG,Construction,sector,False,"Civil engineering, infrastructure, building contractors and specialized construction"
+SEC_PLANT,Plantation,sector,False,"Upstream & downstream palm oil, rubber and agricultural cultivation"
+SEC_ENERGY,Energy,sector,False,"Oil & gas exploration, O&G equipment/services, FPSO and renewable energy"
+SEC_HEALTH,Health Care,sector,False,"Private hospitals, pharmaceuticals, medical gloves and healthcare equipment"
+SEC_TELCO,Telecommunications & Media,sector,False,"Mobile network operators, fiber infrastructure, broadcasting and digital media"
+SEC_UTIL,Utilities,sector,False,"Electricity generation/distribution, water supply, gas utilities and waste management"
+SEC_TRANS,Transportation & Logistics,sector,False,"Ports, airports, airlines, shipping, freight forwarding and courier logistics"
+SEC_REIT,Real Estate Investment Trusts (REIT),sector,False,"Income-producing retail malls, offices, industrial warehouses and hospitality REITs"

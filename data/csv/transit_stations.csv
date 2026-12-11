@@ -1,0 +1,91 @@
+code,name,line,line_code,is_interchange,interchange_lines,state_id
+KG04,Kwasa Damansara,MRT Kajang Line,9,True,"[""12""]",10
+KG05,Kwasa Sentral,MRT Kajang Line,9,False,[],10
+KG06,Kota Damansara,MRT Kajang Line,9,False,[],10
+KG07,Surian,MRT Kajang Line,9,False,[],10
+KG08,Mutiara Damansara,MRT Kajang Line,9,False,[],10
+KG09,Bandar Utama,MRT Kajang Line,9,True,"[""11""]",10
+KG10,TTDI (Taman Tun Dr Ismail),MRT Kajang Line,9,False,[],14
+KG12,Phileo Damansara,MRT Kajang Line,9,False,[],10
+KG13,Pusat Bandar Damansara,MRT Kajang Line,9,False,[],14
+KG14,Semantan,MRT Kajang Line,9,False,[],14
+KG15,Muzium Negara,MRT Kajang Line,9,True,"[""1"", ""2"", ""5"", ""6"", ""7"", ""8""]",14
+KG16,Pasar Seni,MRT Kajang Line,9,True,"[""5""]",14
+KG17,Merdeka,MRT Kajang Line,9,True,"[""3"", ""4""]",14
+KG18A,Bukit Bintang,MRT Kajang Line,9,True,"[""8""]",14
+KG20,Tun Razak Exchange (TRX),MRT Kajang Line,9,True,"[""12""]",14
+KG21,Cochrane,MRT Kajang Line,9,False,[],14
+KG22,Maluri,MRT Kajang Line,9,True,"[""3""]",14
+KG23,Taman Pertama,MRT Kajang Line,9,False,[],14
+KG24,Taman Midah,MRT Kajang Line,9,False,[],14
+KG25,Taman Mutiara,MRT Kajang Line,9,False,[],14
+KG26,Taman Connaught,MRT Kajang Line,9,False,[],14
+KG27,Taman Suntex,MRT Kajang Line,9,False,[],10
+KG28,Sri Raya,MRT Kajang Line,9,False,[],10
+KG29,Bandar Tun Hussein Onn,MRT Kajang Line,9,False,[],10
+KG30,Batu 11 Cheras,MRT Kajang Line,9,False,[],10
+KG31,Bukit Dukung,MRT Kajang Line,9,False,[],10
+KG33,Sungai Jernih,MRT Kajang Line,9,False,[],10
+KG34,Stadium Kajang,MRT Kajang Line,9,False,[],10
+KG35,Kajang,MRT Kajang Line,9,True,"[""1""]",10
+PY01,Kwasa Damansara,MRT Putrajaya Line,12,True,"[""9""]",10
+PY03,Kampung Selamat,MRT Putrajaya Line,12,False,[],10
+PY04,Sungai Buloh,MRT Putrajaya Line,12,True,"[""2""]",10
+PY05,Damansara Damai,MRT Putrajaya Line,12,False,[],10
+PY06,Sri Damansara Barat,MRT Putrajaya Line,12,False,[],10
+PY07,Sri Damansara Sentral,MRT Putrajaya Line,12,False,[],10
+PY08,Sri Damansara Timur,MRT Putrajaya Line,12,True,"[""2""]",14
+PY09,Metro Prima,MRT Putrajaya Line,12,False,[],14
+PY10,Kepong Baru,MRT Putrajaya Line,12,False,[],14
+PY11,Jinjang,MRT Putrajaya Line,12,False,[],14
+PY12,Sri Delima,MRT Putrajaya Line,12,False,[],14
+PY13,Kampung Batu,MRT Putrajaya Line,12,True,"[""1""]",14
+PY14,Kentonmen,MRT Putrajaya Line,12,False,[],14
+PY15,Jalan Ipoh,MRT Putrajaya Line,12,False,[],14
+PY16,Sentul Barat,MRT Putrajaya Line,12,False,[],14
+PY17,Titiwangsa,MRT Putrajaya Line,12,True,"[""3"", ""4"", ""8""]",14
+PY18,Hospital Kuala Lumpur,MRT Putrajaya Line,12,False,[],14
+PY19,Raja Uda,MRT Putrajaya Line,12,False,[],14
+PY20,Ampang Park,MRT Putrajaya Line,12,True,"[""5""]",14
+PY21,Persiaran KLCC,MRT Putrajaya Line,12,False,[],14
+PY22,Conlay,MRT Putrajaya Line,12,False,[],14
+PY23,Tun Razak Exchange (TRX),MRT Putrajaya Line,12,True,"[""9""]",14
+PY24,Chan Sow Lin,MRT Putrajaya Line,12,True,"[""3"", ""4""]",14
+PY27,Kuchai,MRT Putrajaya Line,12,False,[],14
+PY28,Taman Naga Emas,MRT Putrajaya Line,12,False,[],14
+PY29,Sungai Besi,MRT Putrajaya Line,12,True,"[""4""]",14
+PY31,Serdang Raya Utara,MRT Putrajaya Line,12,False,[],10
+PY32,Serdang Raya Selatan,MRT Putrajaya Line,12,False,[],10
+PY33,Serdang Jaya,MRT Putrajaya Line,12,False,[],10
+PY34,UPM,MRT Putrajaya Line,12,False,[],10
+PY36,Taman Equine,MRT Putrajaya Line,12,False,[],10
+PY37,Putra Permai,MRT Putrajaya Line,12,False,[],10
+PY38,16 Sierra,MRT Putrajaya Line,12,False,[],10
+PY39,Cyberjaya Utara,MRT Putrajaya Line,12,False,[],10
+PY40,Cyberjaya City Centre,MRT Putrajaya Line,12,False,[],10
+PY41,Putrajaya Sentral,MRT Putrajaya Line,12,True,"[""7""]",16
+KJ01,Gombak,LRT Kelana Jaya Line,5,False,[],10
+KJ03,Wangsa Maju,LRT Kelana Jaya Line,5,False,[],14
+KJ05,Setiawangsa,LRT Kelana Jaya Line,5,False,[],14
+KJ09,Ampang Park,LRT Kelana Jaya Line,5,True,"[""12""]",14
+KJ10,KLCC,LRT Kelana Jaya Line,5,False,[],14
+KJ13,Masjid Jamek,LRT Kelana Jaya Line,5,True,"[""3"", ""4""]",14
+KJ14,Pasar Seni,LRT Kelana Jaya Line,5,True,"[""9""]",14
+KJ15,KL Sentral,LRT Kelana Jaya Line,5,True,"[""1"", ""2"", ""6"", ""7"", ""8"", ""9""]",14
+KJ16,Bangsar,LRT Kelana Jaya Line,5,False,[],14
+KJ17,Abdullah Hukum,LRT Kelana Jaya Line,5,True,"[""2""]",14
+KJ19,Universiti,LRT Kelana Jaya Line,5,False,[],14
+KJ24,Kelana Jaya,LRT Kelana Jaya Line,5,False,[],10
+KJ28,Subang Jaya,LRT Kelana Jaya Line,5,True,"[""2"", ""10""]",10
+KJ31,USJ 7,LRT Kelana Jaya Line,5,True,"[""B1""]",10
+KJ37,Putra Heights,LRT Kelana Jaya Line,5,True,"[""4""]",10
+MR01,KL Sentral (Monorail),KL Monorail,8,True,"[""1"", ""2"", ""5"", ""6"", ""7"", ""9""]",14
+MR06,Bukit Bintang (Monorail),KL Monorail,8,True,"[""9""]",14
+MR08,Bukit Nanas,KL Monorail,8,True,"[""5""]",14
+MR11,Titiwangsa (Monorail),KL Monorail,8,True,"[""3"", ""4"", ""12""]",14
+KT1,KL Sentral (ERL),KLIA Ekspres / Transit,6/7,True,"[""1"", ""2"", ""5"", ""8"", ""9""]",14
+KT2,Bandar Tasik Selatan,KLIA Transit,7,True,"[""1"", ""4""]",14
+KT3,Putrajaya & Cyberjaya,KLIA Transit,7,True,"[""12""]",16
+KT4,Salak Tinggi,KLIA Transit,7,False,[],10
+KT5,KLIA Terminal 1,KLIA Ekspres / Transit,6/7,False,[],10
+KT6,KLIA Terminal 2,KLIA Ekspres / Transit,6/7,False,[],10

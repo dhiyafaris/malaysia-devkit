@@ -1,0 +1,198 @@
+[
+  {
+    "code": "POJ_PJY",
+    "name": "Istana Kehakiman (Palace of Justice — Federal Court & Court of Appeal)",
+    "court_level": "apex_superior",
+    "city": "Putrajaya",
+    "state_id": "16"
+  },
+  {
+    "code": "KKM_KL",
+    "name": "Kompleks Mahkamah Kuala Lumpur (Jalan Tuanku Abdul Halim)",
+    "court_level": "high_sessions_magistrate",
+    "city": "Kuala Lumpur",
+    "state_id": "14"
+  },
+  {
+    "code": "MKM_LBU",
+    "name": "Mahkamah Labuan",
+    "court_level": "high_sessions_magistrate",
+    "city": "Victoria",
+    "state_id": "15"
+  },
+  {
+    "code": "MT_JB",
+    "name": "Mahkamah Tinggi & Kompleks Mahkamah Johor Bahru",
+    "court_level": "high_sessions_magistrate",
+    "city": "Johor Bahru",
+    "state_id": "01"
+  },
+  {
+    "code": "MT_MUAR",
+    "name": "Mahkamah Tinggi Muar",
+    "court_level": "high_sessions_magistrate",
+    "city": "Muar",
+    "state_id": "01"
+  },
+  {
+    "code": "KM_AS",
+    "name": "Kompleks Mahkamah Alor Setar",
+    "court_level": "high_sessions_magistrate",
+    "city": "Alor Setar",
+    "state_id": "02"
+  },
+  {
+    "code": "KM_SP",
+    "name": "Kompleks Mahkamah Sungai Petani",
+    "court_level": "high_sessions_magistrate",
+    "city": "Sungai Petani",
+    "state_id": "02"
+  },
+  {
+    "code": "KM_KB",
+    "name": "Kompleks Mahkamah Kota Bharu",
+    "court_level": "high_sessions_magistrate",
+    "city": "Kota Bharu",
+    "state_id": "03"
+  },
+  {
+    "code": "KM_MLK",
+    "name": "Kompleks Mahkamah Melaka (Ayer Keroh)",
+    "court_level": "high_sessions_magistrate",
+    "city": "Ayer Keroh",
+    "state_id": "04"
+  },
+  {
+    "code": "KM_SRB",
+    "name": "Kompleks Mahkamah Seremban",
+    "court_level": "high_sessions_magistrate",
+    "city": "Seremban",
+    "state_id": "05"
+  },
+  {
+    "code": "KM_KTN",
+    "name": "Kompleks Mahkamah Kuantan (Indera Mahkota)",
+    "court_level": "high_sessions_magistrate",
+    "city": "Kuantan",
+    "state_id": "06"
+  },
+  {
+    "code": "MT_TML",
+    "name": "Mahkamah Tinggi Temerloh",
+    "court_level": "high_sessions_magistrate",
+    "city": "Temerloh",
+    "state_id": "06"
+  },
+  {
+    "code": "MT_PNG",
+    "name": "Mahkamah Tinggi Pulau Pinang (Lebuh Light)",
+    "court_level": "high_sessions_magistrate",
+    "city": "George Town",
+    "state_id": "07"
+  },
+  {
+    "code": "KM_BTW",
+    "name": "Kompleks Mahkamah Butterworth",
+    "court_level": "sessions_magistrate",
+    "city": "Butterworth",
+    "state_id": "07"
+  },
+  {
+    "code": "MT_IPH",
+    "name": "Mahkamah Tinggi Ipoh",
+    "court_level": "high_sessions_magistrate",
+    "city": "Ipoh",
+    "state_id": "08"
+  },
+  {
+    "code": "MT_TPG",
+    "name": "Mahkamah Tinggi Taiping",
+    "court_level": "high_sessions_magistrate",
+    "city": "Taiping",
+    "state_id": "08"
+  },
+  {
+    "code": "KM_KGR",
+    "name": "Kompleks Mahkamah Kangar",
+    "court_level": "high_sessions_magistrate",
+    "city": "Kangar",
+    "state_id": "09"
+  },
+  {
+    "code": "KM_SA",
+    "name": "Kompleks Mahkamah Sultan Salahuddin Abdul Aziz Shah (Shah Alam)",
+    "court_level": "high_sessions_magistrate",
+    "city": "Shah Alam",
+    "state_id": "10"
+  },
+  {
+    "code": "KM_PJ",
+    "name": "Kompleks Mahkamah Petaling Jaya",
+    "court_level": "sessions_magistrate",
+    "city": "Petaling Jaya",
+    "state_id": "10"
+  },
+  {
+    "code": "KM_KLG",
+    "name": "Kompleks Mahkamah Klang",
+    "court_level": "sessions_magistrate",
+    "city": "Klang",
+    "state_id": "10"
+  },
+  {
+    "code": "KM_KT",
+    "name": "Kompleks Mahkamah Kuala Terengganu",
+    "court_level": "high_sessions_magistrate",
+    "city": "Kuala Terengganu",
+    "state_id": "11"
+  },
+  {
+    "code": "KM_KK",
+    "name": "Kompleks Mahkamah Kota Kinabalu",
+    "court_level": "high_sessions_magistrate",
+    "city": "Kota Kinabalu",
+    "state_id": "12"
+  },
+  {
+    "code": "MT_SDK",
+    "name": "Mahkamah Tinggi Sandakan",
+    "court_level": "high_sessions_magistrate",
+    "city": "Sandakan",
+    "state_id": "12"
+  },
+  {
+    "code": "MT_TWU",
+    "name": "Mahkamah Tinggi Tawau",
+    "court_level": "high_sessions_magistrate",
+    "city": "Tawau",
+    "state_id": "12"
+  },
+  {
+    "code": "KM_KCH",
+    "name": "Kompleks Mahkamah Kuching (Petra Jaya)",
+    "court_level": "high_sessions_magistrate",
+    "city": "Kuching",
+    "state_id": "13"
+  },
+  {
+    "code": "MT_SBU",
+    "name": "Mahkamah Tinggi Sibu",
+    "court_level": "high_sessions_magistrate",
+    "city": "Sibu",
+    "state_id": "13"
+  },
+  {
+    "code": "MT_MRI",
+    "name": "Mahkamah Tinggi Miri",
+    "court_level": "high_sessions_magistrate",
+    "city": "Miri",
+    "state_id": "13"
+  },
+  {
+    "code": "MT_BTU",
+    "name": "Mahkamah Tinggi Bintulu",
+    "court_level": "high_sessions_magistrate",
+    "city": "Bintulu",
+    "state_id": "13"
+  }
+]

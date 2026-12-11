@@ -3,11 +3,6 @@ import json
 import os
 import sqlite3
 
-JSON_DIR = "data/json"
-MIN_DIR = "data/json/min"
-CSV_DIR = "data/csv"
-SQLITE_PATH = "data/sqlite/malaysia.sqlite"
-
 MODULES = [
     "states",
     "banks",
@@ -20,104 +15,138 @@ MODULES = [
     "holidays",
     "ipt",
     "telcos",
+    "msic_codes",
+    "e_invoice_codes",
+    "transit_stations",
+    "highway_tolls",
+    "public_hospitals",
+    "courthouses",
+    "districts_mukim",
+    "islands_mountains",
+    "jakim_prayer_zones",
+    "malaysian_honorifics",
+    "courier_prefixes",
+    "airport_seaport_codes",
+    "epf_socso_eis_rates",
+    "bursa_sectors_indices",
+    "manglish_slang_glossary",
 ]
 
-INDEXES = {
-    "postcodes": ["postcode", "state_id"],
-    "parliament": ["code", "state_id"],
-    "dun": ["code", "parliament_id", "state_id"],
-    "pbt": ["code", "category", "state_id"],
-    "ic_birthplaces": ["code", "type", "state_id"],
-    "plate_prefixes": ["prefix", "state_id"],
-    "holidays": ["date", "year", "type"],
-    "ipt": ["code", "category", "state_id"],
-    "telcos": ["id", "type"],
-    "banks": ["id", "category", "fpx_b2c", "bic"],
-}
+JSON_DIR = "data/json"
+MIN_DIR = "data/json/min"
+CSV_DIR = "data/csv"
+SQLITE_DIR = "data/sqlite"
+SQLITE_PATH = os.path.join(SQLITE_DIR, "malaysia.sqlite")
 
+os.makedirs(MIN_DIR, exist_ok=True)
+os.makedirs(CSV_DIR, exist_ok=True)
+os.makedirs(SQLITE_DIR, exist_ok=True)
 
-def serialize_val(val):
-    if val is None:
-        return None
-    if isinstance(val, (list, dict)):
-        return json.dumps(val, ensure_ascii=False)
-    if isinstance(val, bool):
-        return int(val)
-    return val
+if os.path.exists(SQLITE_PATH):
+    os.remove(SQLITE_PATH)
 
+conn = sqlite3.connect(SQLITE_PATH)
+cur = conn.cursor()
 
-def build_all():
-    os.makedirs(MIN_DIR, exist_ok=True)
-    os.makedirs(CSV_DIR, exist_ok=True)
-    os.makedirs(os.path.dirname(SQLITE_PATH), exist_ok=True)
+cur.execute("""
+    CREATE TABLE _metadata (
+        key TEXT PRIMARY KEY,
+        value TEXT
+    )
+""")
+cur.executemany(
+    "INSERT INTO _metadata (key, value) VALUES (?, ?)",
+    [
+        ("project", "Malaysia Devkit"),
+        ("version", "1.0.2"),
+        ("total_modules", str(len(MODULES))),
+        ("license_data", "CC BY 4.0"),
+        ("license_code", "Apache 2.0"),
+    ],
+)
 
-    if os.path.exists(SQLITE_PATH):
-        os.remove(SQLITE_PATH)
+total_records = 0
 
-    conn = sqlite3.connect(SQLITE_PATH)
-    cur = conn.cursor()
+for mod in MODULES:
+    src_path = os.path.join(JSON_DIR, f"{mod}.json")
+    if not os.path.exists(src_path):
+        raise FileNotFoundError(f"Missing required dataset: {src_path}")
 
-    total_records = 0
+    with open(src_path, "r", encoding="utf-8") as f:
+        rows = json.load(f)
 
-    for mod in MODULES:
-        src_path = os.path.join(JSON_DIR, f"{mod}.json")
-        if not os.path.exists(src_path):
-            print(f"[SKIP] {src_path} not found")
-            continue
+    total_records += len(rows)
 
-        with open(src_path, "r", encoding="utf-8") as f:
-            records = json.load(f)
+    # 1. Write Minified JSON
+    min_path = os.path.join(MIN_DIR, f"{mod}.min.json")
+    with open(min_path, "w", encoding="utf-8") as f:
+        json.dump(rows, f, separators=(",", ":"), ensure_ascii=False)
 
-        total_records += len(records)
+    if not rows:
+        continue
 
-        # 1. Minified JSON
-        min_path = os.path.join(MIN_DIR, f"{mod}.min.json")
-        with open(min_path, "w", encoding="utf-8") as f:
-            json.dump(records, f, separators=(",", ":"), ensure_ascii=False)
+    headers = list(rows[0].keys())
 
-        if not records:
-            continue
+    # 2. Write CSV (serialize list/dict columns as JSON strings)
+    csv_path = os.path.join(CSV_DIR, f"{mod}.csv")
+    with open(csv_path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=headers)
+        writer.writeheader()
+        for row in rows:
+            flat_row = {}
+            for k, v in row.items():
+                if isinstance(v, (list, dict)):
+                    flat_row[k] = json.dumps(v, ensure_ascii=False)
+                elif v is None:
+                    flat_row[k] = ""
+                else:
+                    flat_row[k] = v
+            writer.writerow(flat_row)
 
-        headers = list(records[0].keys())
+    # 3. Create & Populate SQLite Table
+    col_defs = []
+    for h in headers:
+        sample_val = next((r[h] for r in rows if r.get(h) is not None), "")
+        if isinstance(sample_val, bool):
+            col_type = "INTEGER"
+        elif isinstance(sample_val, int):
+            col_type = "INTEGER"
+        elif isinstance(sample_val, float):
+            col_type = "REAL"
+        else:
+            col_type = "TEXT"
+        col_defs.append(f'"{h}" {col_type}')
 
-        # 2. CSV
-        csv_path = os.path.join(CSV_DIR, f"{mod}.csv")
-        with open(csv_path, "w", newline="", encoding="utf-8") as f:
-            writer = csv.DictWriter(f, fieldnames=headers)
-            writer.writeheader()
-            for row in records:
-                clean_row = {}
-                for k in headers:
-                    v = row.get(k)
-                    if isinstance(v, list):
-                        clean_row[k] = "|".join(str(x) for x in v)
-                    elif v is None:
-                        clean_row[k] = ""
-                    else:
-                        clean_row[k] = v
-                writer.writerow(clean_row)
+    cur.execute(f'CREATE TABLE "{mod}" ({", ".join(col_defs)})')
 
-        # 3. SQLite Table
-        cols_sql = ", ".join([f'"{h}" TEXT' for h in headers])
-        cur.execute(f'CREATE TABLE "{mod}" ({cols_sql});')
+    placeholders = ", ".join(["?"] * len(headers))
+    quoted_cols = ", ".join([f'"{h}"' for h in headers])
+    insert_sql = f'INSERT INTO "{mod}" ({quoted_cols}) VALUES ({placeholders})'
 
-        placeholders = ", ".join(["?"] * len(headers))
-        insert_sql = f'INSERT INTO "{mod}" VALUES ({placeholders});'
-        rows_to_insert = [
-            tuple(serialize_val(row.get(h)) for h in headers) for row in records
-        ]
-        cur.executemany(insert_sql, rows_to_insert)
+    records_to_insert = []
+    for row in rows:
+        vals = []
+        for h in headers:
+            v = row.get(h)
+            if isinstance(v, (list, dict)):
+                vals.append(json.dumps(v, ensure_ascii=False))
+            elif isinstance(v, bool):
+                vals.append(1 if v else 0)
+            else:
+                vals.append(v)
+        records_to_insert.append(tuple(vals))
 
-        for idx_col in INDEXES.get(mod, []):
-            if idx_col in headers:
-                cur.execute(f'CREATE INDEX "idx_{mod}_{idx_col}" ON "{mod}" ("{idx_col}");')
+    cur.executemany(insert_sql, records_to_insert)
 
-        print(f"[OK] {mod}: {len(records)} records -> min.json, csv, sqlite")
+    # Helpful indexes for common foreign keys / lookup fields
+    for idx_col in ["state_id", "code", "zone_code", "term", "category", "year"]:
+        if idx_col in headers:
+            cur.execute(f'CREATE INDEX "idx_{mod}_{idx_col}" ON "{mod}" ("{idx_col}")')
 
-    conn.commit()
-    conn.close()
-    print(f"\nBuild complete! Total {len(MODULES)} tables ({total_records} records) in {SQLITE_PATH}")
+    print(f"[OK] {mod:25s} -> {len(rows):4d} rows")
 
+cur.execute("INSERT INTO _metadata (key, value) VALUES (?, ?)", ("total_records", str(total_records)))
+conn.commit()
+conn.close()
 
-if __name__ == "__main__":
-    build_all()
+print(f"\nBuild v1.0.2 complete! {len(MODULES)} modules, {total_records} total records compiled to JSON/MIN/CSV/SQLite.")

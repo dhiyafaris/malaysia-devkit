@@ -1,0 +1,908 @@
+[
+  {
+    "code": "KG04",
+    "name": "Kwasa Damansara",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": true,
+    "interchange_lines": [
+      "12"
+    ],
+    "state_id": "10"
+  },
+  {
+    "code": "KG05",
+    "name": "Kwasa Sentral",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG06",
+    "name": "Kota Damansara",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG07",
+    "name": "Surian",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG08",
+    "name": "Mutiara Damansara",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG09",
+    "name": "Bandar Utama",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": true,
+    "interchange_lines": [
+      "11"
+    ],
+    "state_id": "10"
+  },
+  {
+    "code": "KG10",
+    "name": "TTDI (Taman Tun Dr Ismail)",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KG12",
+    "name": "Phileo Damansara",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG13",
+    "name": "Pusat Bandar Damansara",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KG14",
+    "name": "Semantan",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KG15",
+    "name": "Muzium Negara",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": true,
+    "interchange_lines": [
+      "1",
+      "2",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KG16",
+    "name": "Pasar Seni",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": true,
+    "interchange_lines": [
+      "5"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KG17",
+    "name": "Merdeka",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": true,
+    "interchange_lines": [
+      "3",
+      "4"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KG18A",
+    "name": "Bukit Bintang",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": true,
+    "interchange_lines": [
+      "8"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KG20",
+    "name": "Tun Razak Exchange (TRX)",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": true,
+    "interchange_lines": [
+      "12"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KG21",
+    "name": "Cochrane",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KG22",
+    "name": "Maluri",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": true,
+    "interchange_lines": [
+      "3"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KG23",
+    "name": "Taman Pertama",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KG24",
+    "name": "Taman Midah",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KG25",
+    "name": "Taman Mutiara",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KG26",
+    "name": "Taman Connaught",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KG27",
+    "name": "Taman Suntex",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG28",
+    "name": "Sri Raya",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG29",
+    "name": "Bandar Tun Hussein Onn",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG30",
+    "name": "Batu 11 Cheras",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG31",
+    "name": "Bukit Dukung",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG33",
+    "name": "Sungai Jernih",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG34",
+    "name": "Stadium Kajang",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KG35",
+    "name": "Kajang",
+    "line": "MRT Kajang Line",
+    "line_code": "9",
+    "is_interchange": true,
+    "interchange_lines": [
+      "1"
+    ],
+    "state_id": "10"
+  },
+  {
+    "code": "PY01",
+    "name": "Kwasa Damansara",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": true,
+    "interchange_lines": [
+      "9"
+    ],
+    "state_id": "10"
+  },
+  {
+    "code": "PY03",
+    "name": "Kampung Selamat",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY04",
+    "name": "Sungai Buloh",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": true,
+    "interchange_lines": [
+      "2"
+    ],
+    "state_id": "10"
+  },
+  {
+    "code": "PY05",
+    "name": "Damansara Damai",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY06",
+    "name": "Sri Damansara Barat",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY07",
+    "name": "Sri Damansara Sentral",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY08",
+    "name": "Sri Damansara Timur",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": true,
+    "interchange_lines": [
+      "2"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "PY09",
+    "name": "Metro Prima",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY10",
+    "name": "Kepong Baru",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY11",
+    "name": "Jinjang",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY12",
+    "name": "Sri Delima",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY13",
+    "name": "Kampung Batu",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": true,
+    "interchange_lines": [
+      "1"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "PY14",
+    "name": "Kentonmen",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY15",
+    "name": "Jalan Ipoh",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY16",
+    "name": "Sentul Barat",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY17",
+    "name": "Titiwangsa",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": true,
+    "interchange_lines": [
+      "3",
+      "4",
+      "8"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "PY18",
+    "name": "Hospital Kuala Lumpur",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY19",
+    "name": "Raja Uda",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY20",
+    "name": "Ampang Park",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": true,
+    "interchange_lines": [
+      "5"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "PY21",
+    "name": "Persiaran KLCC",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY22",
+    "name": "Conlay",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY23",
+    "name": "Tun Razak Exchange (TRX)",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": true,
+    "interchange_lines": [
+      "9"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "PY24",
+    "name": "Chan Sow Lin",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": true,
+    "interchange_lines": [
+      "3",
+      "4"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "PY27",
+    "name": "Kuchai",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY28",
+    "name": "Taman Naga Emas",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "PY29",
+    "name": "Sungai Besi",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": true,
+    "interchange_lines": [
+      "4"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "PY31",
+    "name": "Serdang Raya Utara",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY32",
+    "name": "Serdang Raya Selatan",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY33",
+    "name": "Serdang Jaya",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY34",
+    "name": "UPM",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY36",
+    "name": "Taman Equine",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY37",
+    "name": "Putra Permai",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY38",
+    "name": "16 Sierra",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY39",
+    "name": "Cyberjaya Utara",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY40",
+    "name": "Cyberjaya City Centre",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "PY41",
+    "name": "Putrajaya Sentral",
+    "line": "MRT Putrajaya Line",
+    "line_code": "12",
+    "is_interchange": true,
+    "interchange_lines": [
+      "7"
+    ],
+    "state_id": "16"
+  },
+  {
+    "code": "KJ01",
+    "name": "Gombak",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KJ03",
+    "name": "Wangsa Maju",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KJ05",
+    "name": "Setiawangsa",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KJ09",
+    "name": "Ampang Park",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": true,
+    "interchange_lines": [
+      "12"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KJ10",
+    "name": "KLCC",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KJ13",
+    "name": "Masjid Jamek",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": true,
+    "interchange_lines": [
+      "3",
+      "4"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KJ14",
+    "name": "Pasar Seni",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": true,
+    "interchange_lines": [
+      "9"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KJ15",
+    "name": "KL Sentral",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": true,
+    "interchange_lines": [
+      "1",
+      "2",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KJ16",
+    "name": "Bangsar",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KJ17",
+    "name": "Abdullah Hukum",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": true,
+    "interchange_lines": [
+      "2"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KJ19",
+    "name": "Universiti",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "14"
+  },
+  {
+    "code": "KJ24",
+    "name": "Kelana Jaya",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KJ28",
+    "name": "Subang Jaya",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": true,
+    "interchange_lines": [
+      "2",
+      "10"
+    ],
+    "state_id": "10"
+  },
+  {
+    "code": "KJ31",
+    "name": "USJ 7",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": true,
+    "interchange_lines": [
+      "B1"
+    ],
+    "state_id": "10"
+  },
+  {
+    "code": "KJ37",
+    "name": "Putra Heights",
+    "line": "LRT Kelana Jaya Line",
+    "line_code": "5",
+    "is_interchange": true,
+    "interchange_lines": [
+      "4"
+    ],
+    "state_id": "10"
+  },
+  {
+    "code": "MR01",
+    "name": "KL Sentral (Monorail)",
+    "line": "KL Monorail",
+    "line_code": "8",
+    "is_interchange": true,
+    "interchange_lines": [
+      "1",
+      "2",
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "MR06",
+    "name": "Bukit Bintang (Monorail)",
+    "line": "KL Monorail",
+    "line_code": "8",
+    "is_interchange": true,
+    "interchange_lines": [
+      "9"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "MR08",
+    "name": "Bukit Nanas",
+    "line": "KL Monorail",
+    "line_code": "8",
+    "is_interchange": true,
+    "interchange_lines": [
+      "5"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "MR11",
+    "name": "Titiwangsa (Monorail)",
+    "line": "KL Monorail",
+    "line_code": "8",
+    "is_interchange": true,
+    "interchange_lines": [
+      "3",
+      "4",
+      "12"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KT1",
+    "name": "KL Sentral (ERL)",
+    "line": "KLIA Ekspres / Transit",
+    "line_code": "6/7",
+    "is_interchange": true,
+    "interchange_lines": [
+      "1",
+      "2",
+      "5",
+      "8",
+      "9"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KT2",
+    "name": "Bandar Tasik Selatan",
+    "line": "KLIA Transit",
+    "line_code": "7",
+    "is_interchange": true,
+    "interchange_lines": [
+      "1",
+      "4"
+    ],
+    "state_id": "14"
+  },
+  {
+    "code": "KT3",
+    "name": "Putrajaya & Cyberjaya",
+    "line": "KLIA Transit",
+    "line_code": "7",
+    "is_interchange": true,
+    "interchange_lines": [
+      "12"
+    ],
+    "state_id": "16"
+  },
+  {
+    "code": "KT4",
+    "name": "Salak Tinggi",
+    "line": "KLIA Transit",
+    "line_code": "7",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KT5",
+    "name": "KLIA Terminal 1",
+    "line": "KLIA Ekspres / Transit",
+    "line_code": "6/7",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  },
+  {
+    "code": "KT6",
+    "name": "KLIA Terminal 2",
+    "line": "KLIA Ekspres / Transit",
+    "line_code": "6/7",
+    "is_interchange": false,
+    "interchange_lines": [],
+    "state_id": "10"
+  }
+]

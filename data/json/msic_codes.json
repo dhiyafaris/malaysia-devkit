@@ -1,0 +1,518 @@
+[
+  {
+    "code": "00000",
+    "section": "Z",
+    "description": "NOT APPLICABLE (General / Individual / Consolidated)",
+    "description_ms": "TIDAK BERKENAAN"
+  },
+  {
+    "code": "01111",
+    "section": "A",
+    "description": "Growing of maize",
+    "description_ms": "Penanaman jagung"
+  },
+  {
+    "code": "01120",
+    "section": "A",
+    "description": "Growing of paddy",
+    "description_ms": "Penanaman padi"
+  },
+  {
+    "code": "01261",
+    "section": "A",
+    "description": "Growing of oil palm (estate)",
+    "description_ms": "Penanaman kelapa sawit (estet)"
+  },
+  {
+    "code": "01262",
+    "section": "A",
+    "description": "Growing of oil palm (smallholdings)",
+    "description_ms": "Penanaman kelapa sawit (kebun kecil)"
+  },
+  {
+    "code": "01291",
+    "section": "A",
+    "description": "Growing of rubber trees (estate)",
+    "description_ms": "Penanaman pokok getah (estet)"
+  },
+  {
+    "code": "01461",
+    "section": "A",
+    "description": "Raising, breeding and production of chicken, broiler",
+    "description_ms": "Penternakan, pembiakan dan pengeluaran ayam pedaging"
+  },
+  {
+    "code": "03211",
+    "section": "A",
+    "description": "Marine aquaculture in sea water",
+    "description_ms": "Akuakultur marin di air laut"
+  },
+  {
+    "code": "06101",
+    "section": "B",
+    "description": "Extraction of crude petroleum",
+    "description_ms": "Pengekstrakan petroleum mentah"
+  },
+  {
+    "code": "10711",
+    "section": "C",
+    "description": "Manufacture of biscuits and cookies",
+    "description_ms": "Pembuatan biskut dan kuih"
+  },
+  {
+    "code": "10712",
+    "section": "C",
+    "description": "Manufacture of bread, cakes and other bakery products",
+    "description_ms": "Pembuatan roti, kek dan produk bakeri lain"
+  },
+  {
+    "code": "10799",
+    "section": "C",
+    "description": "Manufacture of other food products n.e.c.",
+    "description_ms": "Pembuatan produk makanan lain t.t.t.l."
+  },
+  {
+    "code": "14102",
+    "section": "C",
+    "description": "Manufacture of wearing apparel",
+    "description_ms": "Pembuatan pakaian"
+  },
+  {
+    "code": "18110",
+    "section": "C",
+    "description": "Printing",
+    "description_ms": "Percetakan"
+  },
+  {
+    "code": "20232",
+    "section": "C",
+    "description": "Manufacture of perfumes and toilet preparations",
+    "description_ms": "Pembuatan minyak wangi dan sediaan dandanan diri"
+  },
+  {
+    "code": "26101",
+    "section": "C",
+    "description": "Manufacture of diodes, transistors and similar semiconductor devices",
+    "description_ms": "Pembuatan diod, transistor dan peranti semikonduktor"
+  },
+  {
+    "code": "35101",
+    "section": "D",
+    "description": "Operation of generation facilities that produce electric energy",
+    "description_ms": "Pengendalian kemudahan penjanaan tenaga elektrik"
+  },
+  {
+    "code": "41001",
+    "section": "F",
+    "description": "Construction of residential buildings",
+    "description_ms": "Pembinaan bangunan kediaman"
+  },
+  {
+    "code": "41002",
+    "section": "F",
+    "description": "Construction of non-residential buildings",
+    "description_ms": "Pembinaan bangunan bukan kediaman"
+  },
+  {
+    "code": "42101",
+    "section": "F",
+    "description": "Construction of motorways, streets, roads, other vehicular and pedestrian ways",
+    "description_ms": "Pembinaan lebuh raya, jalan raya dan laluan pejalan kaki"
+  },
+  {
+    "code": "43211",
+    "section": "F",
+    "description": "Electrical wiring and fittings",
+    "description_ms": "Pendawaian dan pemasangan elektrik"
+  },
+  {
+    "code": "43221",
+    "section": "F",
+    "description": "Installation of heating, ventilation and air-conditioning equipment",
+    "description_ms": "Pemasangan peralatan pemanasan, pengudaraan dan penyaman udara"
+  },
+  {
+    "code": "43301",
+    "section": "F",
+    "description": "Installation of doors, windows, door and window frames of wood or other materials",
+    "description_ms": "Pemasangan pintu, tingkap dan bingkai"
+  },
+  {
+    "code": "45101",
+    "section": "G",
+    "description": "Wholesale and retail sale of new motor vehicles",
+    "description_ms": "Jualan borong dan runcit kenderaan bermotor baharu"
+  },
+  {
+    "code": "45201",
+    "section": "G",
+    "description": "Maintenance and repair of motor vehicles",
+    "description_ms": "Penyelenggaraan dan pembaikan kenderaan bermotor"
+  },
+  {
+    "code": "46100",
+    "section": "G",
+    "description": "Wholesale on a fee or contract basis",
+    "description_ms": "Jualan borong berdasarkan yuran atau kontrak"
+  },
+  {
+    "code": "46312",
+    "section": "G",
+    "description": "Wholesale of vegetables and fruits",
+    "description_ms": "Jualan borong sayur-sayuran dan buah-buahan"
+  },
+  {
+    "code": "46411",
+    "section": "G",
+    "description": "Wholesale of yarn and fabrics",
+    "description_ms": "Jualan borong benang dan fabrik"
+  },
+  {
+    "code": "46510",
+    "section": "G",
+    "description": "Wholesale of computers, computer peripheral equipment and software",
+    "description_ms": "Jualan borong komputer, peralatan persisian komputer dan perisian"
+  },
+  {
+    "code": "46909",
+    "section": "G",
+    "description": "Wholesale of a variety of goods without any particular specialization n.e.c.",
+    "description_ms": "Jualan borong pelbagai barangan tanpa pengkhususan khusus"
+  },
+  {
+    "code": "47111",
+    "section": "G",
+    "description": "Provision stores / Mini markets",
+    "description_ms": "Kedai runcit / Pasar mini"
+  },
+  {
+    "code": "47112",
+    "section": "G",
+    "description": "Supermarkets",
+    "description_ms": "Pasar raya"
+  },
+  {
+    "code": "47191",
+    "section": "G",
+    "description": "Department stores",
+    "description_ms": "Gedung serbaneka"
+  },
+  {
+    "code": "47411",
+    "section": "G",
+    "description": "Retail sale of computers, computer equipment and supplies",
+    "description_ms": "Jualan runcit komputer, peralatan dan bekalan komputer"
+  },
+  {
+    "code": "47412",
+    "section": "G",
+    "description": "Retail sale of telecommunication equipment",
+    "description_ms": "Jualan runcit peralatan telekomunikasi"
+  },
+  {
+    "code": "47520",
+    "section": "G",
+    "description": "Retail sale of construction materials, hardware, paints and glass",
+    "description_ms": "Jualan runcit bahan binaan, perkakasan, cat dan kaca"
+  },
+  {
+    "code": "47711",
+    "section": "G",
+    "description": "Retail sale of articles of clothing, articles of fur and clothing accessories",
+    "description_ms": "Jualan runcit artikel pakaian dan aksesori pakaian"
+  },
+  {
+    "code": "47721",
+    "section": "G",
+    "description": "Stores specialized in retail sale of pharmaceuticals, medical and orthopaedic goods",
+    "description_ms": "Kedai khusus jualan runcit farmaseutikal, barangan perubatan dan ortopedik"
+  },
+  {
+    "code": "47722",
+    "section": "G",
+    "description": "Stores specialized in retail sale of perfumery, cosmetic and toilet articles",
+    "description_ms": "Kedai khusus jualan runcit minyak wangi, kosmetik dan barang dandanan diri"
+  },
+  {
+    "code": "47911",
+    "section": "G",
+    "description": "Retail sale of any kind of product by mail order",
+    "description_ms": "Jualan runcit sebarang produk melalui pesanan mel"
+  },
+  {
+    "code": "47912",
+    "section": "G",
+    "description": "Retail sale of any kind of product over the Internet (E-Commerce)",
+    "description_ms": "Jualan runcit sebarang produk melalui Internet (e-Dagang)"
+  },
+  {
+    "code": "49230",
+    "section": "H",
+    "description": "Freight transport by road",
+    "description_ms": "Pengangkutan muatan melalui jalan raya"
+  },
+  {
+    "code": "52291",
+    "section": "H",
+    "description": "Forwarding of freight",
+    "description_ms": "Penghantaran muatan (Freight forwarding)"
+  },
+  {
+    "code": "53200",
+    "section": "H",
+    "description": "Other postal and courier activities",
+    "description_ms": "Aktiviti pos dan kurier lain"
+  },
+  {
+    "code": "55101",
+    "section": "I",
+    "description": "Hotels and resort hotels",
+    "description_ms": "Hotel dan hotel resort"
+  },
+  {
+    "code": "55104",
+    "section": "I",
+    "description": "Chalets / Homestays",
+    "description_ms": "Chalet / Inap desa"
+  },
+  {
+    "code": "56101",
+    "section": "I",
+    "description": "Restaurants and restaurant cum night clubs",
+    "description_ms": "Restoran"
+  },
+  {
+    "code": "56102",
+    "section": "I",
+    "description": "Cafeterias / canteens",
+    "description_ms": "Kafeteria / kantin"
+  },
+  {
+    "code": "56103",
+    "section": "I",
+    "description": "Fast-food restaurants",
+    "description_ms": "Restoran makanan segera"
+  },
+  {
+    "code": "56106",
+    "section": "I",
+    "description": "Food stalls / hawkers",
+    "description_ms": "Gerai makanan / penjaja"
+  },
+  {
+    "code": "56210",
+    "section": "I",
+    "description": "Event catering",
+    "description_ms": "Katering acara"
+  },
+  {
+    "code": "56302",
+    "section": "I",
+    "description": "Coffee shops / Cafes",
+    "description_ms": "Kedai kopi / Kafe"
+  },
+  {
+    "code": "58201",
+    "section": "J",
+    "description": "Business and other applications software publishing",
+    "description_ms": "Penerbitan perisian aplikasi perniagaan dan lain-lain"
+  },
+  {
+    "code": "62010",
+    "section": "J",
+    "description": "Computer programming activities",
+    "description_ms": "Aktiviti pengaturcaraan komputer"
+  },
+  {
+    "code": "62021",
+    "section": "J",
+    "description": "Computer consultancy",
+    "description_ms": "Perundingan komputer"
+  },
+  {
+    "code": "62099",
+    "section": "J",
+    "description": "Other information technology service activities n.e.c.",
+    "description_ms": "Aktiviti perkhidmatan teknologi maklumat lain t.t.t.l."
+  },
+  {
+    "code": "63111",
+    "section": "J",
+    "description": "Activities of providing infrastructure for hosting, data processing services and related activities",
+    "description_ms": "Aktiviti penyediaan infrastruktur pengehosan dan pemprosesan data"
+  },
+  {
+    "code": "63120",
+    "section": "J",
+    "description": "Web portals",
+    "description_ms": "Portal web"
+  },
+  {
+    "code": "64191",
+    "section": "K",
+    "description": "Commercial banks",
+    "description_ms": "Bank perdagangan"
+  },
+  {
+    "code": "64192",
+    "section": "K",
+    "description": "Islamic banks",
+    "description_ms": "Bank Islam"
+  },
+  {
+    "code": "66221",
+    "section": "K",
+    "description": "Insurance agents",
+    "description_ms": "Ejen insurans"
+  },
+  {
+    "code": "68101",
+    "section": "L",
+    "description": "Buying, selling, renting and operating of self-owned or leased real estate - residential buildings",
+    "description_ms": "Jual beli, sewaan dan pengendalian hartanah kediaman"
+  },
+  {
+    "code": "68201",
+    "section": "L",
+    "description": "Activities of real estate agents and brokers for buying, selling and renting of real estate",
+    "description_ms": "Aktiviti ejen dan broker hartanah"
+  },
+  {
+    "code": "69100",
+    "section": "M",
+    "description": "Legal activities",
+    "description_ms": "Aktiviti guaman"
+  },
+  {
+    "code": "69200",
+    "section": "M",
+    "description": "Accounting, bookkeeping and auditing activities; tax consultancy",
+    "description_ms": "Aktiviti perakaunan, simpan kira dan pengauditan; perundingan cukai"
+  },
+  {
+    "code": "70201",
+    "section": "M",
+    "description": "Business management consultancy services",
+    "description_ms": "Perkhidmatan perundingan pengurusan perniagaan"
+  },
+  {
+    "code": "71101",
+    "section": "M",
+    "description": "Architectural services",
+    "description_ms": "Perkhidmatan seni bina"
+  },
+  {
+    "code": "71102",
+    "section": "M",
+    "description": "Engineering services",
+    "description_ms": "Perkhidmatan kejuruteraan"
+  },
+  {
+    "code": "73100",
+    "section": "M",
+    "description": "Advertising",
+    "description_ms": "Pengiklanan"
+  },
+  {
+    "code": "74101",
+    "section": "M",
+    "description": "Activities of interior decorators",
+    "description_ms": "Aktiviti penghias dalaman"
+  },
+  {
+    "code": "74109",
+    "section": "M",
+    "description": "Specialized design activities n.e.c. (Graphic / Web / Industrial Design)",
+    "description_ms": "Aktiviti reka bentuk khusus t.t.t.l. (Reka Bentuk Grafik / Web)"
+  },
+  {
+    "code": "74200",
+    "section": "M",
+    "description": "Photographic activities",
+    "description_ms": "Aktiviti fotografi"
+  },
+  {
+    "code": "79110",
+    "section": "N",
+    "description": "Travel agency activities",
+    "description_ms": "Aktiviti agensi pelancongan"
+  },
+  {
+    "code": "81210",
+    "section": "N",
+    "description": "General cleaning of buildings",
+    "description_ms": "Pembersihan am bangunan"
+  },
+  {
+    "code": "82301",
+    "section": "N",
+    "description": "Organization, promotions and/or management of event",
+    "description_ms": "Penganjuran, promosi dan pengurusan acara"
+  },
+  {
+    "code": "85101",
+    "section": "P",
+    "description": "Pre-primary education (Private)",
+    "description_ms": "Pendidikan pra-rendah (Swasta)"
+  },
+  {
+    "code": "85302",
+    "section": "P",
+    "description": "College and university education (Private)",
+    "description_ms": "Pendidikan kolej dan universiti (Swasta)"
+  },
+  {
+    "code": "85499",
+    "section": "P",
+    "description": "Other education n.e.c. (Tuition / Training)",
+    "description_ms": "Pendidikan lain t.t.t.l. (Tuisyen / Latihan)"
+  },
+  {
+    "code": "86101",
+    "section": "Q",
+    "description": "Hospital activities",
+    "description_ms": "Aktiviti hospital"
+  },
+  {
+    "code": "86201",
+    "section": "Q",
+    "description": "General medical services (Clinics)",
+    "description_ms": "Perkhidmatan perubatan am (Klinik)"
+  },
+  {
+    "code": "86203",
+    "section": "Q",
+    "description": "Dental services",
+    "description_ms": "Perkhidmatan pergigian"
+  },
+  {
+    "code": "93118",
+    "section": "R",
+    "description": "Fitness centres",
+    "description_ms": "Pusat kecergasan"
+  },
+  {
+    "code": "95111",
+    "section": "S",
+    "description": "Repair of electronic equipment",
+    "description_ms": "Pembaikan peralatan elektronik"
+  },
+  {
+    "code": "95121",
+    "section": "S",
+    "description": "Repair of cordless telephones / smartphones",
+    "description_ms": "Pembaikan telefon pintar dan peralatan komunikasi"
+  },
+  {
+    "code": "96020",
+    "section": "S",
+    "description": "Hairdressing and other beauty treatment",
+    "description_ms": "Pendandanan rambut dan rawatan kecantikan lain"
+  },
+  {
+    "code": "96094",
+    "section": "S",
+    "description": "Wedding planning services",
+    "description_ms": "Perkhidmatan perancangan perkahwinan"
+  }
+]

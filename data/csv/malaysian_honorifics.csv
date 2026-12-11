@@ -1,0 +1,26 @@
+code,title,spouse_title,salutation,category,rank_order,notes
+TUN,Tun,Toh Puan,Yang Amat Berbahagia (YABhg.),federal_royal,1,Highest non-royal federal title (SMN / SSM)
+TAN_SRI,Tan Sri,Puan Sri,Yang Berbahagia (YBhg.),federal_royal,2,Second highest federal title (PMN / PSM)
+DATUK_SERI,Datuk Seri,Datin Seri,Yang Berbahagia (YBhg.),federal_state,3,Federal / Melaka / Sabah / WP senior chivalry title
+DATO_SRI,Dato' Sri,Datin Sri,Yang Berbahagia (YBhg.),state_royal,3,Pahang / Selangor / Terengganu senior state title
+DATO_SERI_PADUKA,Dato' Seri Utama,Datin Seri Utama,Yang Berbahagia (YBhg.),state_royal,3,Negeri Sembilan / Perlis / Kedah senior state title
+DATUK,Datuk,Datin,Yang Berbahagia (YBhg.),federal_state,4,"Federal (PJN/PSD), Melaka, Sabah & Sarawak title"
+DATO,Dato',Datin,Yang Berbahagia (YBhg.),state_royal,4,State chivalry title conferred by Malay Rulers
+DATIN_PADUKA,Datin Paduka,,Yang Berbahagia (YBhg.),state_royal,4,"Female recipient title in Selangor, Johor & Perak"
+YAB,Yang Amat Berhormat (YAB),,Yang Amat Berhormat,political,5,"Prime Minister, Deputy PM, Menteri Besar & Chief Ministers"
+YB,Yang Berhormat (YB),,Yang Berhormat,political,6,"Cabinet Ministers, Deputy Ministers, MPs & ADUNs"
+YAA,Yang Amat Arif (YAA),,Yang Amat Arif,judicial,7,"Chief Justice, President of Court of Appeal & Chief Judges"
+YA,Yang Arif (YA),,Yang Arif,judicial,8,Judges & Judicial Commissioners of Superior Courts
+SAHIBUS_SAMAHAH,Sahibus Samahah,,Sahibus Samahah,religious,9,State Mufti & Deputy Mufti
+PROF_EMERITUS,Profesor Emeritus,,Yang Berbahagia (YBhg.),academic,10,Retired distinguished university professor
+PROF,Profesor,,Yang Berbahagia (YBhg.),academic,11,Full university professor
+ASSOC_PROF,Profesor Madya,,Yang Berusaha (YBrs.),academic,12,Associate Professor
+DR,Dr.,,Yang Berusaha (YBrs.),academic_medical,13,Medical practitioner or PhD holder
+IR,Ir.,,Yang Berusaha (YBrs.),professional,14,Registered Professional Engineer (BEM)
+AR,Ar.,,Yang Berusaha (YBrs.),professional,14,Registered Professional Architect (LAM)
+SR,Sr.,,Yang Berusaha (YBrs.),professional,14,Registered Surveyor (BQSM / RISM)
+TS,Ts.,,Yang Berusaha (YBrs.),professional,14,Registered Professional Technologist (MBOT)
+TUAN,Tuan,,Tuan,general,15,Formal address for adult male
+PUAN,Puan,,Puan,general,15,Formal address for married or senior female
+ENCIK,Encik,,Encik,general,16,Standard polite address for male (Mr.)
+CIK,Cik,,Cik,general,16,Standard polite address for unmarried female (Ms.)

@@ -1,0 +1,1494 @@
+[
+  {
+    "code": "0101",
+    "state_id": "01",
+    "district": "Batu Pahat",
+    "major_mukims": [
+      "Simpang Kanan",
+      "Sri Gading",
+      "Bagan",
+      "Lubok",
+      "Minyak Beku",
+      "Peserai",
+      "Sri Medan"
+    ]
+  },
+  {
+    "code": "0102",
+    "state_id": "01",
+    "district": "Johor Bahru",
+    "major_mukims": [
+      "Bandar Johor Bahru",
+      "Plentong",
+      "Tebrau",
+      "Pulai",
+      "Jelutong",
+      "Sungai Tiram"
+    ]
+  },
+  {
+    "code": "0103",
+    "state_id": "01",
+    "district": "Kluang",
+    "major_mukims": [
+      "Kluang",
+      "Rengam",
+      "Layang-Layang",
+      "Kahang",
+      "Machap",
+      "Paloh",
+      "Niyor"
+    ]
+  },
+  {
+    "code": "0104",
+    "state_id": "01",
+    "district": "Kota Tinggi",
+    "major_mukims": [
+      "Kota Tinggi",
+      "Ulu Sungai Johor",
+      "Pengerang",
+      "Tanjung Surat",
+      "Sedili Besar",
+      "Sedili Kechil"
+    ]
+  },
+  {
+    "code": "0105",
+    "state_id": "01",
+    "district": "Mersing",
+    "major_mukims": [
+      "Mersing",
+      "Endau",
+      "Triang",
+      "Tenglu",
+      "Jemaluang",
+      "Pulau Aur",
+      "Pulau Tinggi"
+    ]
+  },
+  {
+    "code": "0106",
+    "state_id": "01",
+    "district": "Muar",
+    "major_mukims": [
+      "Bandar Maharani",
+      "Jalan Bakri",
+      "Parit Bakar",
+      "Parit Jawa",
+      "Sungai Balang",
+      "Bukit Kepong",
+      "Lenga"
+    ]
+  },
+  {
+    "code": "0107",
+    "state_id": "01",
+    "district": "Pontian",
+    "major_mukims": [
+      "Pontian",
+      "Api-Api",
+      "Ayer Baloi",
+      "Benut",
+      "Rimba Terjun",
+      "Serkat",
+      "Pengkalan Raja"
+    ]
+  },
+  {
+    "code": "0108",
+    "state_id": "01",
+    "district": "Segamat",
+    "major_mukims": [
+      "Sungai Segamat",
+      "Gemereh",
+      "Buloh Kasap",
+      "Jementah",
+      "Labis",
+      "Chaah",
+      "Bekok"
+    ]
+  },
+  {
+    "code": "0109",
+    "state_id": "01",
+    "district": "Kulai",
+    "major_mukims": [
+      "Kulai",
+      "Senai",
+      "Sedenak",
+      "Bukit Batu"
+    ]
+  },
+  {
+    "code": "0110",
+    "state_id": "01",
+    "district": "Tangkak",
+    "major_mukims": [
+      "Tangkak",
+      "Bukit Serampang",
+      "Grisek",
+      "Kesang",
+      "Kundang",
+      "Serom"
+    ]
+  },
+  {
+    "code": "0201",
+    "state_id": "02",
+    "district": "Baling",
+    "major_mukims": [
+      "Baling",
+      "Bakai",
+      "Bongor",
+      "Kupang",
+      "Pulai",
+      "Siong",
+      "Tawar"
+    ]
+  },
+  {
+    "code": "0202",
+    "state_id": "02",
+    "district": "Bandar Baharu",
+    "major_mukims": [
+      "Bagan Samak",
+      "Kuala Selama",
+      "Permatang Pasir",
+      "Relau",
+      "Serdang",
+      "Sungai Batu"
+    ]
+  },
+  {
+    "code": "0203",
+    "state_id": "02",
+    "district": "Kota Setar",
+    "major_mukims": [
+      "Alor Malai",
+      "Anak Bukit",
+      "Derga",
+      "Kuala Kedah",
+      "Mergong",
+      "Pengkalan Kundor",
+      "Tajar"
+    ]
+  },
+  {
+    "code": "0204",
+    "state_id": "02",
+    "district": "Kuala Muda",
+    "major_mukims": [
+      "Sungai Petani",
+      "Bujang",
+      "Gurun",
+      "Merbok",
+      "Pinang Tunggal",
+      "Semeling",
+      "Sidam Kiri"
+    ]
+  },
+  {
+    "code": "0205",
+    "state_id": "02",
+    "district": "Kubang Pasu",
+    "major_mukims": [
+      "Jitra",
+      "Hosba",
+      "Jerlun",
+      "Kodiang",
+      "Naga",
+      "Padang Perahu",
+      "Tunjang"
+    ]
+  },
+  {
+    "code": "0206",
+    "state_id": "02",
+    "district": "Kulim",
+    "major_mukims": [
+      "Kulim",
+      "Junjong",
+      "Karangan",
+      "Lunas",
+      "Mahang",
+      "Padang Cina",
+      "Sidam Kanan"
+    ]
+  },
+  {
+    "code": "0207",
+    "state_id": "02",
+    "district": "Langkawi",
+    "major_mukims": [
+      "Kuah",
+      "Ayer Hangat",
+      "Bohor",
+      "Kedawang",
+      "Padang Matsirat",
+      "Ulu Melaka"
+    ]
+  },
+  {
+    "code": "0208",
+    "state_id": "02",
+    "district": "Padang Terap",
+    "major_mukims": [
+      "Belimbing Kanan",
+      "Belimbing Kiri",
+      "Kurong Hitam",
+      "Padang Temak",
+      "Pedu",
+      "Tekai"
+    ]
+  },
+  {
+    "code": "0209",
+    "state_id": "02",
+    "district": "Sik",
+    "major_mukims": [
+      "Sik",
+      "Jeneri",
+      "Sok"
+    ]
+  },
+  {
+    "code": "0210",
+    "state_id": "02",
+    "district": "Yan",
+    "major_mukims": [
+      "Yan",
+      "Dulang",
+      "Sala Besar",
+      "Singkir",
+      "Sungai Daun"
+    ]
+  },
+  {
+    "code": "0211",
+    "state_id": "02",
+    "district": "Pendang",
+    "major_mukims": [
+      "Ayer Puteh",
+      "Bukit Raya",
+      "Guar Kepayang",
+      "Padang Kerbau",
+      "Padang Peliang",
+      "Rambai"
+    ]
+  },
+  {
+    "code": "0212",
+    "state_id": "02",
+    "district": "Pokok Sena",
+    "major_mukims": [
+      "Derang",
+      "Gajah Mati",
+      "Jabi",
+      "Lesong",
+      "Tualang"
+    ]
+  },
+  {
+    "code": "0301",
+    "state_id": "03",
+    "district": "Bachok",
+    "major_mukims": [
+      "Bekelam",
+      "Gunong",
+      "Mahligai",
+      "Melawi",
+      "Perupok",
+      "Tanjong Pauh",
+      "Tawang"
+    ]
+  },
+  {
+    "code": "0302",
+    "state_id": "03",
+    "district": "Kota Bharu",
+    "major_mukims": [
+      "Bandar Kota Bharu",
+      "Badang",
+      "Banggu",
+      "Beta",
+      "Kadok",
+      "Kemumin",
+      "Ketereh",
+      "Kubang Kerian",
+      "Panji",
+      "Pengkalan Chepa"
+    ]
+  },
+  {
+    "code": "0303",
+    "state_id": "03",
+    "district": "Machang",
+    "major_mukims": [
+      "Labok",
+      "Pulai Chondong",
+      "Pangkal Meleret",
+      "Temangan",
+      "Ulu Sat"
+    ]
+  },
+  {
+    "code": "0304",
+    "state_id": "03",
+    "district": "Pasir Mas",
+    "major_mukims": [
+      "Alor Pasir",
+      "Bunut Susu",
+      "Chetok",
+      "Gual Periok",
+      "Kangkong",
+      "Lemal",
+      "Rantau Panjang"
+    ]
+  },
+  {
+    "code": "0305",
+    "state_id": "03",
+    "district": "Pasir Puteh",
+    "major_mukims": [
+      "Bukit Abal",
+      "Bukit Awang",
+      "Bukit Jawa",
+      "Cherang Ruku",
+      "Gong Datok",
+      "Limbongan",
+      "Semerak"
+    ]
+  },
+  {
+    "code": "0306",
+    "state_id": "03",
+    "district": "Tanah Merah",
+    "major_mukims": [
+      "Bukit Panau",
+      "Jedok",
+      "Kusial",
+      "Ulu Kusial"
+    ]
+  },
+  {
+    "code": "0307",
+    "state_id": "03",
+    "district": "Tumpat",
+    "major_mukims": [
+      "Jal Besar",
+      "Kebakat",
+      "Pengkalan Kubor",
+      "Sungai Pinang",
+      "Terbak",
+      "Wakaf Bharu"
+    ]
+  },
+  {
+    "code": "0308",
+    "state_id": "03",
+    "district": "Gua Musang",
+    "major_mukims": [
+      "Bandar Gua Musang",
+      "Bertam",
+      "Chiku",
+      "Galas",
+      "Ketil",
+      "Pulai",
+      "Relai"
+    ]
+  },
+  {
+    "code": "0309",
+    "state_id": "03",
+    "district": "Kuala Krai",
+    "major_mukims": [
+      "Batu Mengkebang",
+      "Dabong",
+      "Olak Jeram"
+    ]
+  },
+  {
+    "code": "0310",
+    "state_id": "03",
+    "district": "Jeli",
+    "major_mukims": [
+      "Batu Melintang",
+      "Jeli",
+      "Kuala Balah"
+    ]
+  },
+  {
+    "code": "0311",
+    "state_id": "03",
+    "district": "Kecil Lojing",
+    "major_mukims": [
+      "Blau",
+      "Hau",
+      "Hendrop",
+      "Kuala Betis",
+      "Sigar"
+    ]
+  },
+  {
+    "code": "0401",
+    "state_id": "04",
+    "district": "Melaka Tengah",
+    "major_mukims": [
+      "Bandar Melaka",
+      "Ayer Molek",
+      "Bachang",
+      "Batu Berendam",
+      "Bukit Baru",
+      "Cheng",
+      "Duyong",
+      "Klebang",
+      "Tanjong Kling"
+    ]
+  },
+  {
+    "code": "0402",
+    "state_id": "04",
+    "district": "Jasin",
+    "major_mukims": [
+      "Ayer Panas",
+      "Batang Melaka",
+      "Chinchin",
+      "Kesang",
+      "Merlimau",
+      "Nyalas",
+      "Selandar",
+      "Sungai Rambai"
+    ]
+  },
+  {
+    "code": "0403",
+    "state_id": "04",
+    "district": "Alor Gajah",
+    "major_mukims": [
+      "Alor Gajah",
+      "Durian Tunggal",
+      "Gadek",
+      "Kuala Sungai Baru",
+      "Lendu",
+      "Masjid Tanah",
+      "Rembia",
+      "Taboh Naning"
+    ]
+  },
+  {
+    "code": "0501",
+    "state_id": "05",
+    "district": "Jelebu",
+    "major_mukims": [
+      "Glami Lemi",
+      "Kenaboi",
+      "Kuala Klawang",
+      "Peradong",
+      "Pertang",
+      "Triang Ilir"
+    ]
+  },
+  {
+    "code": "0502",
+    "state_id": "05",
+    "district": "Kuala Pilah",
+    "major_mukims": [
+      "Ampang Tinggi",
+      "Johol",
+      "Juasseh",
+      "Kepis",
+      "Langkap",
+      "Pilah",
+      "Sri Menanti",
+      "Terachi"
+    ]
+  },
+  {
+    "code": "0503",
+    "state_id": "05",
+    "district": "Port Dickson",
+    "major_mukims": [
+      "Port Dickson",
+      "Jimah",
+      "Linggi",
+      "Pasir Panjang",
+      "Si Rusa"
+    ]
+  },
+  {
+    "code": "0504",
+    "state_id": "05",
+    "district": "Rembau",
+    "major_mukims": [
+      "Batu Hampar",
+      "Bongek",
+      "Chembong",
+      "Chengkau",
+      "Gadong",
+      "Kota",
+      "Pedas",
+      "Titian Bintangor"
+    ]
+  },
+  {
+    "code": "0505",
+    "state_id": "05",
+    "district": "Seremban",
+    "major_mukims": [
+      "Bandar Seremban",
+      "Ampangan",
+      "Labu",
+      "Lenggeng",
+      "Pantai",
+      "Rasah",
+      "Rantau",
+      "Setul"
+    ]
+  },
+  {
+    "code": "0506",
+    "state_id": "05",
+    "district": "Tampin",
+    "major_mukims": [
+      "Tampin Tengah",
+      "Ayer Kuning",
+      "Gemas",
+      "Gemencheh",
+      "Keru",
+      "Repah"
+    ]
+  },
+  {
+    "code": "0507",
+    "state_id": "05",
+    "district": "Jempol",
+    "major_mukims": [
+      "Jelai",
+      "Kuala Jempol",
+      "Rompin",
+      "Serting Ilir",
+      "Serting Ulu"
+    ]
+  },
+  {
+    "code": "0601",
+    "state_id": "06",
+    "district": "Bentong",
+    "major_mukims": [
+      "Bentong",
+      "Pelangai",
+      "Sabai"
+    ]
+  },
+  {
+    "code": "0602",
+    "state_id": "06",
+    "district": "Cameron Highlands",
+    "major_mukims": [
+      "Ringlet",
+      "Tanah Rata",
+      "Ulu Telom"
+    ]
+  },
+  {
+    "code": "0603",
+    "state_id": "06",
+    "district": "Jerantut",
+    "major_mukims": [
+      "Burau",
+      "Kelola",
+      "Kuala Tembeling",
+      "Pedah",
+      "Pulau Tawar",
+      "Tebing Tinggi",
+      "Ulu Cheka"
+    ]
+  },
+  {
+    "code": "0604",
+    "state_id": "06",
+    "district": "Kuantan",
+    "major_mukims": [
+      "Kuala Kuantan",
+      "Beserah",
+      "Penor",
+      "Sungai Karang",
+      "Ulu Kuantan",
+      "Ulu Lepar"
+    ]
+  },
+  {
+    "code": "0605",
+    "state_id": "06",
+    "district": "Lipis",
+    "major_mukims": [
+      "Kuala Lipis",
+      "Batu Yon",
+      "Budu",
+      "Cheka",
+      "Gua",
+      "Kechau",
+      "Penjom",
+      "Tanjung Besar"
+    ]
+  },
+  {
+    "code": "0606",
+    "state_id": "06",
+    "district": "Pekan",
+    "major_mukims": [
+      "Pekan",
+      "Bebar",
+      "Ganchong",
+      "Kuala Pahang",
+      "Langgar",
+      "Lepar",
+      "Pulau Manis",
+      "Temai"
+    ]
+  },
+  {
+    "code": "0607",
+    "state_id": "06",
+    "district": "Raub",
+    "major_mukims": [
+      "Batu Talam",
+      "Dong",
+      "Gali",
+      "Hulu Dong",
+      "Sega",
+      "Semantan Ulu",
+      "Teras"
+    ]
+  },
+  {
+    "code": "0608",
+    "state_id": "06",
+    "district": "Temerloh",
+    "major_mukims": [
+      "Perak",
+      "Bangau",
+      "Jenderak",
+      "Kerdau",
+      "Lebak",
+      "Mentakab",
+      "Sanggang",
+      "Semantan"
+    ]
+  },
+  {
+    "code": "0609",
+    "state_id": "06",
+    "district": "Rompin",
+    "major_mukims": [
+      "Rompin",
+      "Endau",
+      "Keratong",
+      "Pontian",
+      "Tioman"
+    ]
+  },
+  {
+    "code": "0610",
+    "state_id": "06",
+    "district": "Maran",
+    "major_mukims": [
+      "Bukit Segumpal",
+      "Chenor",
+      "Kertau",
+      "Luit"
+    ]
+  },
+  {
+    "code": "0611",
+    "state_id": "06",
+    "district": "Bera",
+    "major_mukims": [
+      "Bera",
+      "Triang"
+    ]
+  },
+  {
+    "code": "0701",
+    "state_id": "07",
+    "district": "Seberang Perai Tengah",
+    "major_mukims": [
+      "Bukit Mertajam",
+      "Juru",
+      "Perai",
+      "Permatang Pauh",
+      "Alma",
+      "Kubang Semang"
+    ]
+  },
+  {
+    "code": "0702",
+    "state_id": "07",
+    "district": "Seberang Perai Utara",
+    "major_mukims": [
+      "Butterworth",
+      "Kepala Batas",
+      "Bagan Ajam",
+      "Penaga",
+      "Sungai Dua",
+      "Tasek Gelugor"
+    ]
+  },
+  {
+    "code": "0703",
+    "state_id": "07",
+    "district": "Seberang Perai Selatan",
+    "major_mukims": [
+      "Nibong Tebal",
+      "Simpang Ampat",
+      "Sungai Bakap",
+      "Batu Kawan",
+      "Jawi"
+    ]
+  },
+  {
+    "code": "0704",
+    "state_id": "07",
+    "district": "Timur Laut",
+    "major_mukims": [
+      "George Town",
+      "Ayer Itam",
+      "Batu Ferringhi",
+      "Gelugor",
+      "Jelutong",
+      "Tanjong Bungah",
+      "Tanjong Tokong"
+    ]
+  },
+  {
+    "code": "0705",
+    "state_id": "07",
+    "district": "Barat Daya",
+    "major_mukims": [
+      "Balik Pulau",
+      "Bayan Lepas",
+      "Batu Maung",
+      "Teluk Bahang",
+      "Teluk Kumbar"
+    ]
+  },
+  {
+    "code": "0801",
+    "state_id": "08",
+    "district": "Batang Padang",
+    "major_mukims": [
+      "Batang Padang",
+      "Bidor",
+      "Chenderiang",
+      "Sungkai"
+    ]
+  },
+  {
+    "code": "0802",
+    "state_id": "08",
+    "district": "Manjung",
+    "major_mukims": [
+      "Sitiawan",
+      "Lumut",
+      "Beruas",
+      "Lekir",
+      "Pengkalan Baharu"
+    ]
+  },
+  {
+    "code": "0803",
+    "state_id": "08",
+    "district": "Kinta",
+    "major_mukims": [
+      "Ulu Kinta (Ipoh)",
+      "Sungai Raia",
+      "Sungai Terap",
+      "Tanjung Tualang",
+      "Belanja"
+    ]
+  },
+  {
+    "code": "0804",
+    "state_id": "08",
+    "district": "Kerian",
+    "major_mukims": [
+      "Bagan Serai",
+      "Parit Buntar",
+      "Bagan Tiang",
+      "Gunong Semanggol",
+      "Kuala Kurau",
+      "Selinsing"
+    ]
+  },
+  {
+    "code": "0805",
+    "state_id": "08",
+    "district": "Kuala Kangsar",
+    "major_mukims": [
+      "Kota Lama Kanan",
+      "Kota Lama Kiri",
+      "Chegar Galah",
+      "Kampung Buaya",
+      "Sayong",
+      "Sungai Siput"
+    ]
+  },
+  {
+    "code": "0806",
+    "state_id": "08",
+    "district": "Larut, Matang dan Selama",
+    "major_mukims": [
+      "Asam Kumbang (Taiping)",
+      "Batu Kurau",
+      "Bukit Gantang",
+      "Jebong",
+      "Kamunting",
+      "Selama",
+      "Simpang"
+    ]
+  },
+  {
+    "code": "0807",
+    "state_id": "08",
+    "district": "Hilir Perak",
+    "major_mukims": [
+      "Durian Sebatang (Teluk Intan)",
+      "Changkat Jong",
+      "Labu Kubong",
+      "Sungai Manik"
+    ]
+  },
+  {
+    "code": "0808",
+    "state_id": "08",
+    "district": "Hulu Perak",
+    "major_mukims": [
+      "Gerik",
+      "Kenering",
+      "Lenggong",
+      "Pengkalan Hulu",
+      "Temengor"
+    ]
+  },
+  {
+    "code": "0809",
+    "state_id": "08",
+    "district": "Perak Tengah",
+    "major_mukims": [
+      "Bota",
+      "Belanja",
+      "Kampong Gajah",
+      "Lambor Kanan",
+      "Lambor Kiri",
+      "Layang-Layang",
+      "Pasir Salak"
+    ]
+  },
+  {
+    "code": "0810",
+    "state_id": "08",
+    "district": "Kampar",
+    "major_mukims": [
+      "Kampar",
+      "Teja"
+    ]
+  },
+  {
+    "code": "0811",
+    "state_id": "08",
+    "district": "Muallim",
+    "major_mukims": [
+      "Hulu Bernam Timur",
+      "Hulu Bernam Barat",
+      "Slim"
+    ]
+  },
+  {
+    "code": "0812",
+    "state_id": "08",
+    "district": "Bagan Datuk",
+    "major_mukims": [
+      "Bagan Datuk",
+      "Hutan Melintang",
+      "Rungkup",
+      "Teluk Bharu"
+    ]
+  },
+  {
+    "code": "0901",
+    "state_id": "09",
+    "district": "Perlis",
+    "major_mukims": [
+      "Kangar",
+      "Arau",
+      "Abi",
+      "Beseri",
+      "Chuping",
+      "Jejawi",
+      "Kuala Perlis",
+      "Padang Siding",
+      "Sanglang",
+      "Sena",
+      "Titi Tinggi",
+      "Utan Aji"
+    ]
+  },
+  {
+    "code": "1001",
+    "state_id": "10",
+    "district": "Klang",
+    "major_mukims": [
+      "Klang",
+      "Kapar"
+    ]
+  },
+  {
+    "code": "1002",
+    "state_id": "10",
+    "district": "Kuala Langat",
+    "major_mukims": [
+      "Banting",
+      "Bandar",
+      "Batu",
+      "Jugra",
+      "Kelanang",
+      "Morib",
+      "Tanjong Duabelas",
+      "Telok Panglima Garang"
+    ]
+  },
+  {
+    "code": "1003",
+    "state_id": "10",
+    "district": "Kuala Selangor",
+    "major_mukims": [
+      "Kuala Selangor",
+      "Api-Api",
+      "Bestari Jaya (Batang Berjuntai)",
+      "Ijok",
+      "Jeram",
+      "Pasangan",
+      "Tanjong Karang"
+    ]
+  },
+  {
+    "code": "1004",
+    "state_id": "10",
+    "district": "Sabak Bernam",
+    "major_mukims": [
+      "Sabak",
+      "Bagan Nakhoda Omar",
+      "Panchang Bedena",
+      "Pasir Panjang",
+      "Sungai Panjang"
+    ]
+  },
+  {
+    "code": "1005",
+    "state_id": "10",
+    "district": "Hulu Langat",
+    "major_mukims": [
+      "Kajang",
+      "Ampang",
+      "Beranang",
+      "Cheras",
+      "Hulu Langat",
+      "Hulu Semenyih",
+      "Semenyih"
+    ]
+  },
+  {
+    "code": "1006",
+    "state_id": "10",
+    "district": "Hulu Selangor",
+    "major_mukims": [
+      "Kuala Kalumpang",
+      "Ampang Pechah",
+      "Batang Kali",
+      "Kalumpang",
+      "Kerling",
+      "Kuala Kubu Bharu",
+      "Rasa",
+      "Serendah",
+      "Ulu Yam"
+    ]
+  },
+  {
+    "code": "1007",
+    "state_id": "10",
+    "district": "Petaling",
+    "major_mukims": [
+      "Bukit Raja",
+      "Damansara",
+      "Petaling",
+      "Sungai Buloh"
+    ]
+  },
+  {
+    "code": "1008",
+    "state_id": "10",
+    "district": "Gombak",
+    "major_mukims": [
+      "Batu",
+      "Hulu Kelang",
+      "Kuang",
+      "Rawang",
+      "Setapak"
+    ]
+  },
+  {
+    "code": "1009",
+    "state_id": "10",
+    "district": "Sepang",
+    "major_mukims": [
+      "Dengkil",
+      "Labu",
+      "Sepang"
+    ]
+  },
+  {
+    "code": "1101",
+    "state_id": "11",
+    "district": "Besut",
+    "major_mukims": [
+      "Jertih",
+      "Kampung Raja",
+      "Kuala Besut",
+      "Lubuk Kawah",
+      "Pelu",
+      "Tembila"
+    ]
+  },
+  {
+    "code": "1102",
+    "state_id": "11",
+    "district": "Dungun",
+    "major_mukims": [
+      "Kuala Dungun",
+      "Abang",
+      "Jengai",
+      "Kuala Paka",
+      "Rasau",
+      "Sura"
+    ]
+  },
+  {
+    "code": "1103",
+    "state_id": "11",
+    "district": "Kemaman",
+    "major_mukims": [
+      "Chukai",
+      "Bandi",
+      "Bangkak",
+      "Kemasek",
+      "Kertih",
+      "Kijal",
+      "Teluk Kalung"
+    ]
+  },
+  {
+    "code": "1104",
+    "state_id": "11",
+    "district": "Kuala Terengganu",
+    "major_mukims": [
+      "Bandar Kuala Terengganu",
+      "Batu Buruk",
+      "Cabang Tiga",
+      "Chendering",
+      "Losong",
+      "Manir",
+      "Paloh"
+    ]
+  },
+  {
+    "code": "1105",
+    "state_id": "11",
+    "district": "Hulu Terengganu",
+    "major_mukims": [
+      "Kuala Berang",
+      "Hulu Berang",
+      "Hulu Telemong",
+      "Penghulu Diman",
+      "Tanggol",
+      "Tersat"
+    ]
+  },
+  {
+    "code": "1106",
+    "state_id": "11",
+    "district": "Marang",
+    "major_mukims": [
+      "Bandar Marang",
+      "Alor Limbat",
+      "Bukit Payong",
+      "Jerong",
+      "Merchong",
+      "Pulau Kerengga",
+      "Rusila"
+    ]
+  },
+  {
+    "code": "1107",
+    "state_id": "11",
+    "district": "Setiu",
+    "major_mukims": [
+      "Caluk",
+      "Guntung",
+      "Hulu Nerus",
+      "Merang",
+      "Pantai",
+      "Tasik"
+    ]
+  },
+  {
+    "code": "1108",
+    "state_id": "11",
+    "district": "Kuala Nerus",
+    "major_mukims": [
+      "Batu Rakit",
+      "Kuala Nerus",
+      "Pakoh",
+      "Pulau Redang"
+    ]
+  },
+  {
+    "code": "1201",
+    "state_id": "12",
+    "district": "Kota Kinabalu",
+    "major_mukims": [
+      "Bandar Kota Kinabalu",
+      "Inanam",
+      "Likas",
+      "Luyang",
+      "Menggatal",
+      "Sepanggar",
+      "Tanjung Aru",
+      "Telipok"
+    ]
+  },
+  {
+    "code": "1202",
+    "state_id": "12",
+    "district": "Penampang",
+    "major_mukims": [
+      "Donggongon",
+      "Kapayan",
+      "Moyog",
+      "Petagas"
+    ]
+  },
+  {
+    "code": "1203",
+    "state_id": "12",
+    "district": "Putatan",
+    "major_mukims": [
+      "Putatan",
+      "Lok Kawi",
+      "Petagas"
+    ]
+  },
+  {
+    "code": "1204",
+    "state_id": "12",
+    "district": "Papar",
+    "major_mukims": [
+      "Papar",
+      "Bongawan",
+      "Kinarut",
+      "Kimanis"
+    ]
+  },
+  {
+    "code": "1205",
+    "state_id": "12",
+    "district": "Tuaran",
+    "major_mukims": [
+      "Tuaran",
+      "Kiulu",
+      "Tamparuli",
+      "Tenghilan"
+    ]
+  },
+  {
+    "code": "1206",
+    "state_id": "12",
+    "district": "Kota Belud",
+    "major_mukims": [
+      "Kota Belud",
+      "Kadamaian",
+      "Tempasuk",
+      "Usukan"
+    ]
+  },
+  {
+    "code": "1207",
+    "state_id": "12",
+    "district": "Ranau",
+    "major_mukims": [
+      "Ranau",
+      "Kundasang",
+      "Lohan",
+      "Paginatan"
+    ]
+  },
+  {
+    "code": "1208",
+    "state_id": "12",
+    "district": "Kudat",
+    "major_mukims": [
+      "Kudat",
+      "Banggi",
+      "Matunggong",
+      "Sikuati"
+    ]
+  },
+  {
+    "code": "1209",
+    "state_id": "12",
+    "district": "Sandakan",
+    "major_mukims": [
+      "Bandar Sandakan",
+      "Elopura",
+      "Gum-Gum",
+      "Libaran",
+      "Segaliud"
+    ]
+  },
+  {
+    "code": "1210",
+    "state_id": "12",
+    "district": "Tawau",
+    "major_mukims": [
+      "Bandar Tawau",
+      "Apas",
+      "Balung",
+      "Merotai",
+      "Sri Tanjong"
+    ]
+  },
+  {
+    "code": "1211",
+    "state_id": "12",
+    "district": "Lahad Datu",
+    "major_mukims": [
+      "Lahad Datu",
+      "Felda Sahabat",
+      "Silabukan",
+      "Tungku"
+    ]
+  },
+  {
+    "code": "1212",
+    "state_id": "12",
+    "district": "Semporna",
+    "major_mukims": [
+      "Semporna",
+      "Bum-Bum",
+      "Sulabayan"
+    ]
+  },
+  {
+    "code": "1213",
+    "state_id": "12",
+    "district": "Keningau",
+    "major_mukims": [
+      "Keningau",
+      "Apin-Apin",
+      "Bingkor",
+      "Sook"
+    ]
+  },
+  {
+    "code": "1214",
+    "state_id": "12",
+    "district": "Beaufort",
+    "major_mukims": [
+      "Beaufort",
+      "Membakut",
+      "Weston"
+    ]
+  },
+  {
+    "code": "1301",
+    "state_id": "13",
+    "district": "Kuching",
+    "major_mukims": [
+      "Bandar Kuching",
+      "Padawan",
+      "Petra Jaya",
+      "Santubong",
+      "Siburan"
+    ]
+  },
+  {
+    "code": "1302",
+    "state_id": "13",
+    "district": "Bau",
+    "major_mukims": [
+      "Bau",
+      "Siniawan",
+      "Tondong"
+    ]
+  },
+  {
+    "code": "1303",
+    "state_id": "13",
+    "district": "Lundu",
+    "major_mukims": [
+      "Lundu",
+      "Sematan"
+    ]
+  },
+  {
+    "code": "1304",
+    "state_id": "13",
+    "district": "Kota Samarahan",
+    "major_mukims": [
+      "Kota Samarahan",
+      "Asajaya",
+      "Muara Tuang"
+    ]
+  },
+  {
+    "code": "1305",
+    "state_id": "13",
+    "district": "Serian",
+    "major_mukims": [
+      "Serian",
+      "Balai Ringin",
+      "Tebedu"
+    ]
+  },
+  {
+    "code": "1306",
+    "state_id": "13",
+    "district": "Sri Aman",
+    "major_mukims": [
+      "Simanggang",
+      "Lingga",
+      "Pantu"
+    ]
+  },
+  {
+    "code": "1307",
+    "state_id": "13",
+    "district": "Betong",
+    "major_mukims": [
+      "Betong",
+      "Debak",
+      "Pusa",
+      "Spaoh"
+    ]
+  },
+  {
+    "code": "1308",
+    "state_id": "13",
+    "district": "Sarikei",
+    "major_mukims": [
+      "Sarikei",
+      "Jakar",
+      "Pakan"
+    ]
+  },
+  {
+    "code": "1309",
+    "state_id": "13",
+    "district": "Sibu",
+    "major_mukims": [
+      "Bandar Sibu",
+      "Bawang Assan",
+      "Sibu Jaya"
+    ]
+  },
+  {
+    "code": "1310",
+    "state_id": "13",
+    "district": "Mukah",
+    "major_mukims": [
+      "Mukah",
+      "Balingian",
+      "Dalat",
+      "Oya"
+    ]
+  },
+  {
+    "code": "1311",
+    "state_id": "13",
+    "district": "Kapit",
+    "major_mukims": [
+      "Kapit",
+      "Belaga",
+      "Song"
+    ]
+  },
+  {
+    "code": "1312",
+    "state_id": "13",
+    "district": "Bintulu",
+    "major_mukims": [
+      "Bintulu",
+      "Kidurong",
+      "Sebauh",
+      "Tatau"
+    ]
+  },
+  {
+    "code": "1313",
+    "state_id": "13",
+    "district": "Miri",
+    "major_mukims": [
+      "Bandar Miri",
+      "Bekenu",
+      "Lambir",
+      "Lutong",
+      "Marudi",
+      "Niah"
+    ]
+  },
+  {
+    "code": "1314",
+    "state_id": "13",
+    "district": "Limbang",
+    "major_mukims": [
+      "Limbang",
+      "Lawas",
+      "Sundar"
+    ]
+  },
+  {
+    "code": "1401",
+    "state_id": "14",
+    "district": "Wilayah Persekutuan Kuala Lumpur",
+    "major_mukims": [
+      "Bandar Kuala Lumpur",
+      "Ampang",
+      "Batu",
+      "Cheras",
+      "Kuala Lumpur",
+      "Petaling",
+      "Setapak",
+      "Ulu Kelang"
+    ]
+  },
+  {
+    "code": "1501",
+    "state_id": "15",
+    "district": "Wilayah Persekutuan Labuan",
+    "major_mukims": [
+      "Bandar Victoria",
+      "Batu Arang",
+      "Layang-Layangan",
+      "Rancha-Rancha",
+      "Sungai Keling"
+    ]
+  },
+  {
+    "code": "1601",
+    "state_id": "16",
+    "district": "Wilayah Persekutuan Putrajaya",
+    "major_mukims": [
+      "Presint 1–20 (Putrajaya)"
+    ]
+  }
+]

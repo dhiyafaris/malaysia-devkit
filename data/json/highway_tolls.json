@@ -1,0 +1,348 @@
+[
+  {
+    "code": "E1",
+    "short_name": "PLUS (North-South Expressway Northern Route)",
+    "operator": "PLUS Malaysia Berhad",
+    "system": "closed_distance",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E2",
+    "short_name": "PLUS (North-South Expressway Southern Route)",
+    "operator": "PLUS Malaysia Berhad",
+    "system": "closed_distance",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E3",
+    "short_name": "LINKEDUA (Malaysia-Singapore Second Link)",
+    "operator": "PLUS Malaysia Berhad",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E5",
+    "short_name": "KESAS (Shah Alam Expressway)",
+    "operator": "KESAS Sdn Bhd",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E6",
+    "short_name": "ELITE (North-South Expressway Central Link)",
+    "operator": "PLUS Malaysia Berhad",
+    "system": "closed_distance",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E7",
+    "short_name": "GRAND SAGA (Cheras-Kajang Expressway)",
+    "operator": "Grand Saga Sdn Bhd",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E8",
+    "short_name": "KLK & LPT1 (Kuala Lumpur-Karak & East Coast Expressway 1)",
+    "operator": "ANIH Berhad",
+    "system": "closed_distance",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E8_LPT2",
+    "short_name": "LPT2 (East Coast Expressway Phase 2)",
+    "operator": "LPT2 Sdn Bhd",
+    "system": "closed_distance",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E9",
+    "short_name": "BESRAYA (Sungai Besi Expressway)",
+    "operator": "Besraya (M) Sdn Bhd",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E10",
+    "short_name": "NPE (New Pantai Expressway)",
+    "operator": "New Pantai Expressway Sdn Bhd",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E11",
+    "short_name": "LDP (Damansara-Puchong Expressway)",
+    "operator": "LITRAK",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E12",
+    "short_name": "AKLEH (Ampang-Kuala Lumpur Elevated Highway)",
+    "operator": "PROLINTAS",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E13",
+    "short_name": "LKSA (Kemuning-Shah Alam Highway)",
+    "operator": "PROLINTAS",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E15",
+    "short_name": "BORR (Butterworth Outer Ring Road)",
+    "operator": "LLB",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E17",
+    "short_name": "GRAND SEPADU (New North Klang Straits Bypass)",
+    "operator": "Grand Sepadu Sdn Bhd",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E18",
+    "short_name": "SILK (Kajang Dispersal Link Expressway)",
+    "operator": "SILK",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E19",
+    "short_name": "SUKE (Sungai Besi-Ulu Kelang Elevated Expressway)",
+    "operator": "PROLINTAS",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E20",
+    "short_name": "MEX (Maju Expressway)",
+    "operator": "Maju Expressway Sdn Bhd",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E21",
+    "short_name": "LEKAS (Kajang-Seremban Highway)",
+    "operator": "LEKAS",
+    "system": "closed_distance",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E22",
+    "short_name": "SDE (Senai-Desaru Expressway)",
+    "operator": "Senai-Desaru Expressway Bhd",
+    "system": "closed_distance",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E23",
+    "short_name": "SPRINT (Western KL Traffic Dispersal Scheme)",
+    "operator": "SPRINT",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E25",
+    "short_name": "LATAR (KL-Kuala Selangor Expressway)",
+    "operator": "KL-Kuala Selangor Expressway Bhd",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E26",
+    "short_name": "SKVE (South Klang Valley Expressway)",
+    "operator": "SKVE Holdings Sdn Bhd",
+    "system": "closed_distance",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E28",
+    "short_name": "JSAHMS (Sultan Abdul Halim Muadzam Shah Bridge / Penang 2nd Bridge)",
+    "operator": "Jambatan Kedua Sdn Bhd",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E31",
+    "short_name": "DASH (Damansara-Shah Alam Elevated Expressway)",
+    "operator": "PROLINTAS",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E32",
+    "short_name": "WCE (West Coast Expressway)",
+    "operator": "West Coast Expressway Sdn Bhd",
+    "system": "closed_distance",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG"
+    ]
+  },
+  {
+    "code": "E33",
+    "short_name": "DUKE (Duta-Ulu Kelang Expressway)",
+    "operator": "Kesturi",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E35",
+    "short_name": "GCE (Guthrie Corridor Expressway)",
+    "operator": "PROLINTAS",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E36",
+    "short_name": "Penang Bridge (Jambatan Pulau Pinang)",
+    "operator": "PLUS Malaysia Berhad",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  },
+  {
+    "code": "E38",
+    "short_name": "SMART Tunnel (Stormwater Management & Road Tunnel)",
+    "operator": "SMART",
+    "system": "open_flat",
+    "payment_modes": [
+      "TnG",
+      "RFID",
+      "SmartTAG",
+      "Open Payment"
+    ]
+  }
+]

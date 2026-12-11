@@ -1,17 +1,17 @@
 id,name,capital,iso_code,mykad_codes,shipping_zone,region
-01,Johor,Johor Bahru,MY-01,01|21|22|23|24,peninsular,Southern
-02,Kedah,Alor Setar,MY-02,02|25|26|27,peninsular,Northern
-03,Kelantan,Kota Bharu,MY-03,03|28|29,peninsular,East Coast
-04,Melaka,Bandaraya Melaka,MY-04,04|30,peninsular,Southern
-05,Negeri Sembilan,Seremban,MY-05,05|31|59,peninsular,Central
-06,Pahang,Kuantan,MY-06,06|32|33,peninsular,East Coast
-07,Pulau Pinang,George Town,MY-07,07|34|35,peninsular,Northern
-08,Perak,Ipoh,MY-08,08|36|37|38|39,peninsular,Northern
-09,Perlis,Kangar,MY-09,09|40,peninsular,Northern
-10,Selangor,Shah Alam,MY-10,10|41|42|43|44,peninsular,Central
-11,Terengganu,Kuala Terengganu,MY-11,11|45|46,peninsular,East Coast
-12,Sabah,Kota Kinabalu,MY-12,12|47|48|49,east_malaysia,East Malaysia
-13,Sarawak,Kuching,MY-13,13|50|51|52|53,east_malaysia,East Malaysia
-14,Wilayah Persekutuan Kuala Lumpur,Kuala Lumpur,MY-14,14|54|55|56|57,peninsular,Central
-15,Wilayah Persekutuan Labuan,Victoria,MY-15,15|58,east_malaysia,East Malaysia
-16,Wilayah Persekutuan Putrajaya,Putrajaya,MY-16,16,peninsular,Central
+01,Johor,Johor Bahru,MY-01,"[""01"", ""21"", ""22"", ""23"", ""24""]",peninsular,Southern
+02,Kedah,Alor Setar,MY-02,"[""02"", ""25"", ""26"", ""27""]",peninsular,Northern
+03,Kelantan,Kota Bharu,MY-03,"[""03"", ""28"", ""29""]",peninsular,East Coast
+04,Melaka,Bandaraya Melaka,MY-04,"[""04"", ""30""]",peninsular,Southern
+05,Negeri Sembilan,Seremban,MY-05,"[""05"", ""31"", ""59""]",peninsular,Central
+06,Pahang,Kuantan,MY-06,"[""06"", ""32"", ""33""]",peninsular,East Coast
+07,Pulau Pinang,George Town,MY-07,"[""07"", ""34"", ""35""]",peninsular,Northern
+08,Perak,Ipoh,MY-08,"[""08"", ""36"", ""37"", ""38"", ""39""]",peninsular,Northern
+09,Perlis,Kangar,MY-09,"[""09"", ""40""]",peninsular,Northern
+10,Selangor,Shah Alam,MY-10,"[""10"", ""41"", ""42"", ""43"", ""44""]",peninsular,Central
+11,Terengganu,Kuala Terengganu,MY-11,"[""11"", ""45"", ""46""]",peninsular,East Coast
+12,Sabah,Kota Kinabalu,MY-12,"[""12"", ""47"", ""48"", ""49""]",east_malaysia,East Malaysia
+13,Sarawak,Kuching,MY-13,"[""13"", ""50"", ""51"", ""52"", ""53""]",east_malaysia,East Malaysia
+14,Wilayah Persekutuan Kuala Lumpur,Kuala Lumpur,MY-14,"[""14"", ""54"", ""55"", ""56"", ""57""]",peninsular,Central
+15,Wilayah Persekutuan Labuan,Victoria,MY-15,"[""15"", ""58""]",east_malaysia,East Malaysia
+16,Wilayah Persekutuan Putrajaya,Putrajaya,MY-16,"[""16""]",peninsular,Central

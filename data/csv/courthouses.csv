@@ -1,0 +1,29 @@
+code,name,court_level,city,state_id
+POJ_PJY,Istana Kehakiman (Palace of Justice — Federal Court & Court of Appeal),apex_superior,Putrajaya,16
+KKM_KL,Kompleks Mahkamah Kuala Lumpur (Jalan Tuanku Abdul Halim),high_sessions_magistrate,Kuala Lumpur,14
+MKM_LBU,Mahkamah Labuan,high_sessions_magistrate,Victoria,15
+MT_JB,Mahkamah Tinggi & Kompleks Mahkamah Johor Bahru,high_sessions_magistrate,Johor Bahru,01
+MT_MUAR,Mahkamah Tinggi Muar,high_sessions_magistrate,Muar,01
+KM_AS,Kompleks Mahkamah Alor Setar,high_sessions_magistrate,Alor Setar,02
+KM_SP,Kompleks Mahkamah Sungai Petani,high_sessions_magistrate,Sungai Petani,02
+KM_KB,Kompleks Mahkamah Kota Bharu,high_sessions_magistrate,Kota Bharu,03
+KM_MLK,Kompleks Mahkamah Melaka (Ayer Keroh),high_sessions_magistrate,Ayer Keroh,04
+KM_SRB,Kompleks Mahkamah Seremban,high_sessions_magistrate,Seremban,05
+KM_KTN,Kompleks Mahkamah Kuantan (Indera Mahkota),high_sessions_magistrate,Kuantan,06
+MT_TML,Mahkamah Tinggi Temerloh,high_sessions_magistrate,Temerloh,06
+MT_PNG,Mahkamah Tinggi Pulau Pinang (Lebuh Light),high_sessions_magistrate,George Town,07
+KM_BTW,Kompleks Mahkamah Butterworth,sessions_magistrate,Butterworth,07
+MT_IPH,Mahkamah Tinggi Ipoh,high_sessions_magistrate,Ipoh,08
+MT_TPG,Mahkamah Tinggi Taiping,high_sessions_magistrate,Taiping,08
+KM_KGR,Kompleks Mahkamah Kangar,high_sessions_magistrate,Kangar,09
+KM_SA,Kompleks Mahkamah Sultan Salahuddin Abdul Aziz Shah (Shah Alam),high_sessions_magistrate,Shah Alam,10
+KM_PJ,Kompleks Mahkamah Petaling Jaya,sessions_magistrate,Petaling Jaya,10
+KM_KLG,Kompleks Mahkamah Klang,sessions_magistrate,Klang,10
+KM_KT,Kompleks Mahkamah Kuala Terengganu,high_sessions_magistrate,Kuala Terengganu,11
+KM_KK,Kompleks Mahkamah Kota Kinabalu,high_sessions_magistrate,Kota Kinabalu,12
+MT_SDK,Mahkamah Tinggi Sandakan,high_sessions_magistrate,Sandakan,12
+MT_TWU,Mahkamah Tinggi Tawau,high_sessions_magistrate,Tawau,12
+KM_KCH,Kompleks Mahkamah Kuching (Petra Jaya),high_sessions_magistrate,Kuching,13
+MT_SBU,Mahkamah Tinggi Sibu,high_sessions_magistrate,Sibu,13
+MT_MRI,Mahkamah Tinggi Miri,high_sessions_magistrate,Miri,13
+MT_BTU,Mahkamah Tinggi Bintulu,high_sessions_magistrate,Bintulu,13

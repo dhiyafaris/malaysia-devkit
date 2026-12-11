@@ -1,0 +1,69 @@
+group,code,description,description_ms
+invoice_type,01,Invoice,Invois
+invoice_type,02,Credit Note,Nota Kredit
+invoice_type,03,Debit Note,Nota Debit
+invoice_type,04,Refund Note,Nota Bayaran Balik
+invoice_type,11,Self-Billed Invoice,Invois Bil Kendiri
+invoice_type,12,Self-Billed Credit Note,Nota Kredit Bil Kendiri
+invoice_type,13,Self-Billed Debit Note,Nota Debit Bil Kendiri
+invoice_type,14,Self-Billed Refund Note,Nota Bayaran Balik Bil Kendiri
+tax_type,01,Sales Tax,Cukai Jualan
+tax_type,02,Service Tax,Cukai Perkhidmatan
+tax_type,03,Tourism Tax,Cukai Pelancongan
+tax_type,04,High-Value Goods Tax,Cukai Barangan Bernilai Tinggi
+tax_type,05,Sales Tax on Low Value Goods,Cukai Jualan Barang Bernilai Rendah
+tax_type,06,Not Applicable,Tidak Berkenaan
+tax_type,E,Tax Exemption (Details Required),Pengecualian Cukai
+payment_mode,01,Cash,Tunai
+payment_mode,02,Cheque,Cek
+payment_mode,03,Bank Transfer,Pindahan Bank
+payment_mode,04,Credit Card,Kad Kredit
+payment_mode,05,Debit Card,Kad Debit
+payment_mode,06,E-Wallet / Digital Wallet,Dompet Digital / E-Wallet
+payment_mode,07,Digital Bank,Bank Digital
+payment_mode,08,Others,Lain-lain
+classification,001,Breastfeeding equipment,Peralatan penyusuan ibu
+classification,002,Child care centres and kindergartens fees,Yuran pusat asuhan kanak-kanak dan tadika
+classification,003,"Computer, smartphone or tablet","Komputer, telefon pintar atau tablet"
+classification,004,Consolidated e-Invoice,e-Invois disatukan
+classification,005,Construction materials (as specified under Fourth Schedule of CIDB Act 1994),Bahan binaan (Jadual Keempat Akta CIDB 1994)
+classification,006,Disbursement,Pembayaran balik / Disbursement
+classification,007,Donation,Derma / Sumbangan
+classification,008,e-Commerce - e-Invoice to buyer / purchaser,e-Dagang - e-Invois kepada pembeli
+classification,009,"e-Commerce - Self-billed e-Invoice to seller, logistics, etc.",e-Dagang - e-Invois bil kendiri kepada penjual/logistik
+classification,010,Education fees,Yuran pendidikan
+classification,011,Goods on consignment (Consignor),Barangan konsainan (Konsainor)
+classification,012,Goods on consignment (Consignee),Barangan konsainan (Konsaini)
+classification,013,Gym membership,Keahlian gimnasium
+classification,014,Insurance - Education and medical benefits,Insurans - Manfaat pendidikan dan perubatan
+classification,015,Insurance - Takaful or life insurance,Insurans - Takaful atau insurans hayat
+classification,016,Interest and financing expenses,Perbelanjaan faedah dan pembiayaan
+classification,017,Internet subscription,Langganan internet
+classification,018,Land and building,Tanah dan bangunan
+classification,019,Medical examination for learning disabilities and early intervention,Pemeriksaan perubatan ketidakupayaan pembelajaran
+classification,020,Medical examination or vaccination expenses,Perbelanjaan pemeriksaan perubatan atau pemvaksinan
+classification,021,Medical expenses for serious diseases,Perbelanjaan perubatan penyakit serius
+classification,022,Others,Lain-lain
+classification,023,Petroleum operations (as defined in Petroleum (Income Tax) Act 1967),Operasi petroleum
+classification,024,Private retirement scheme or deferred annuity scheme,Skim persaraan swasta (PRS) atau anuiti tertangguh
+classification,025,Motor vehicle,Kenderaan bermotor
+classification,026,Subscription of books / journals / magazines / newspapers,Langganan buku / jurnal / majalah / surat khabar
+classification,027,Reimbursement,Bayaran balik perbelanjaan (Reimbursement)
+classification,028,Rental of motor vehicle,Sewaan kenderaan bermotor
+classification,029,"EV charging facilities (Installation, rental, sale or subscription)",Kemudahan pengecasan kenderaan elektrik (EV)
+classification,030,Repair and maintenance,Pembaikan dan penyelenggaraan
+classification,031,Research and development,Penyelidikan dan pembangunan (R&D)
+classification,032,Foreign income,Pendapatan luar negara
+classification,033,Self-billed - Betting and gaming,Bil kendiri - Pertaruhan dan perjudian
+classification,034,Self-billed - Importation of goods,Bil kendiri - Pengimportan barangan
+classification,035,Self-billed - Importation of services,Bil kendiri - Pengimportan perkhidmatan
+classification,036,Self-billed - Others,Bil kendiri - Lain-lain
+classification,037,"Self-billed - Monetary payment to agents, dealers or distributors","Bil kendiri - Bayaran kepada ejen, pengedar atau pengagih"
+classification,038,"Sports equipment, rental / entry fees for sports facilities","Peralatan sukan, sewaan / yuran fasiliti sukan"
+classification,039,Supporting equipment for disabled person,Peralatan sokongan untuk orang kurang upaya (OKU)
+classification,040,Voluntary contribution to approved provident fund,Caruman sukarela kepada kumpulan wang simpanan diluluskan
+classification,041,Dental examination or treatment,Pemeriksaan atau rawatan pergigian
+classification,042,Fertility treatment,Rawatan kesuburan
+classification,043,"Treatment and home care nursing, daycare centres and residential care centres",Rawatan dan penjagaan kejururawatan di rumah / pusat jagaan
+classification,044,"Vouchers, gift cards, loyalty points, etc.","Baucar, kad hadiah, mata ganjaran kesetiaan"
+classification,045,"Self-billed - Non-monetary payment to agents, dealers or distributors",Bil kendiri - Bayaran bukan kewangan kepada ejen atau pengedar
