@@ -1,0 +1,47 @@
+prefix,region,state_id,category
+A,Perak,08,state
+B,Selangor,10,state
+C,Pahang,06,state
+D,Kelantan,03,state
+F,W.P. Putrajaya,16,federal_territory
+Putrajaya,W.P. Putrajaya (Special Series),16,special
+J,Johor,01,state
+K,Kedah,02,state
+KV,Langkawi (Kedah Duty-Free Zone),02,special_zone
+L,W.P. Labuan,15,federal_territory
+M,Melaka,04,state
+N,Negeri Sembilan,05,state
+P,Pulau Pinang,07,state
+R,Perlis,09,state
+T,Terengganu,11,state
+V,W.P. Kuala Lumpur (Current Series),14,federal_territory
+W,W.P. Kuala Lumpur (Legacy Series),14,federal_territory
+QA,"Kuching, Sarawak",13,division
+QK,"Kuching, Sarawak",13,division
+QB,"Sri Aman & Betong, Sarawak",13,division
+QC,"Kota Samarahan & Serian, Sarawak",13,division
+QD,"Bintulu, Sarawak",13,division
+QL,"Limbang & Lawas, Sarawak",13,division
+QM,"Miri, Sarawak",13,division
+QP,"Kapit, Sarawak",13,division
+QR,"Sarikei, Sarawak",13,division
+QS,"Sibu & Mukah, Sarawak",13,division
+QT,"Bintulu (Legacy), Sarawak",13,division
+SA,"Kota Kinabalu / West Coast, Sabah",12,division
+SB,"Beaufort, Sabah",12,division
+SD,"Lahad Datu, Sabah",12,division
+SG,Sabah State Government,12,government
+SK,"Kudat, Sabah",12,division
+SL,W.P. Labuan (Legacy Sabah Series),15,division
+SM,"Sandakan (Current), Sabah",12,division
+SS,"Sandakan (Legacy), Sabah",12,division
+ST,"Tawau (Legacy), Sabah",12,division
+SU,"Keningau, Sabah",12,division
+SW,"Tawau (Current), Sabah",12,division
+SY,"Kota Kinabalu (Additional Series), Sabah",12,division
+H,"Taxi / Hire Car (Followed by State Letter, e.g., HWA, HJA)",,commercial
+Z,"Malaysian Armed Forces (ATM) — Z, ZA, ZB, ZC, ZD",,military
+DC,Diplomatic Corps (Format: XX-YY-DC),,diplomatic
+UN,United Nations Agencies in Malaysia,,diplomatic
+PA,Consular Corps (Format: XX-YY-PA),,diplomatic
+EV,Zero-Emission Electric Vehicle Series (JPJePlate),,ev

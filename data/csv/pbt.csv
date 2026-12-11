@@ -1,0 +1,156 @@
+code,name,category,state_id
+MBJB,Majlis Bandaraya Johor Bahru,city_council,01
+MBIP,Majlis Bandaraya Iskandar Puteri,city_council,01
+MBPG,Majlis Bandaraya Pasir Gudang,city_council,01
+MPBP,Majlis Perbandaran Batu Pahat,municipal_council,01
+MPK,Majlis Perbandaran Kluang,municipal_council,01
+MPKu,Majlis Perbandaran Kulai,municipal_council,01
+MPM,Majlis Perbandaran Muar,municipal_council,01
+MPP,Majlis Perbandaran Pengerang,municipal_council,01
+MPPn,Majlis Perbandaran Pontian,municipal_council,01
+MPS,Majlis Perbandaran Segamat,municipal_council,01
+MDKT,Majlis Daerah Kota Tinggi,district_council,01
+MDL,Majlis Daerah Labis,district_council,01
+MDM,Majlis Daerah Mersing,district_council,01
+MDSR,Majlis Daerah Simpang Renggam,district_council,01
+MDT,Majlis Daerah Tangkak,district_council,01
+MDYP,Majlis Daerah Yong Peng,district_council,01
+MBAS,Majlis Bandaraya Alor Setar,city_council,02
+MPSPK,Majlis Perbandaran Sungai Petani,municipal_council,02
+MPKK,Majlis Perbandaran Kulim,municipal_council,02
+MPLBP,Majlis Perbandaran Langkawi Bandaraya Pelancongan,municipal_council,02
+MPKP,Majlis Perbandaran Kubang Pasu,municipal_council,02
+MDB,Majlis Daerah Baling,district_council,02
+MDBB,Majlis Daerah Bandar Baharu,district_council,02
+MDPT,Majlis Daerah Padang Terap,district_council,02
+MDP,Majlis Daerah Pendang,district_council,02
+MDS,Majlis Daerah Sik,district_council,02
+MDY,Majlis Daerah Yan,district_council,02
+PBT_TPK,Pihak Berkuasa Tempatan Taman Perindustrian Hi-Tech Kulim,modified_authority,02
+MPKB-BRI,Majlis Perbandaran Kota Bharu Bandaraya Islam,municipal_council,03
+MDB,Majlis Daerah Bachok Bandar Pelancongan Islam,district_council,03
+MDGM,Majlis Daerah Gua Musang,district_council,03
+MDJ,Majlis Daerah Jeli,district_council,03
+MDK,Majlis Daerah Ketereh Perbandaran Islam,district_council,03
+MDKK,Majlis Daerah Kuala Krai,district_council,03
+MDM,Majlis Daerah Machang,district_council,03
+MDPM,Majlis Daerah Pasir Mas,district_council,03
+MDPP,Majlis Daerah Pasir Puteh,district_council,03
+MDTM,Majlis Daerah Tanah Merah,district_council,03
+MDT,Majlis Daerah Tumpat,district_council,03
+MDD,Majlis Daerah Dabong,district_council,03
+MBMB,Majlis Bandaraya Melaka Bersejarah,city_council,04
+MPAG,Majlis Perbandaran Alor Gajah,municipal_council,04
+MPHTJ,Majlis Perbandaran Hang Tuah Jaya,municipal_council,04
+MPJ,Majlis Perbandaran Jasin,municipal_council,04
+MBS,Majlis Bandaraya Seremban,city_council,05
+MPPD,Majlis Perbandaran Port Dickson,municipal_council,05
+MPJL,Majlis Perbandaran Jempol,municipal_council,05
+MDJ,Majlis Daerah Jelebu,district_council,05
+MDKP,Majlis Daerah Kuala Pilah,district_council,05
+MDR,Majlis Daerah Rembau,district_council,05
+MDT,Majlis Daerah Tampin,district_council,05
+MBK,Majlis Bandaraya Kuantan,city_council,06
+MPB,Majlis Perbandaran Bentong,municipal_council,06
+MPT,Majlis Perbandaran Temerloh,municipal_council,06
+MPP,Majlis Perbandaran Pekan Bandar Diraja,municipal_council,06
+MDB,Majlis Daerah Bera,district_council,06
+MDCH,Majlis Daerah Cameron Highlands,district_council,06
+MDJ,Majlis Daerah Jerantut,district_council,06
+MDL,Majlis Daerah Lipis,district_council,06
+MDM,Majlis Daerah Maran,district_council,06
+MDR,Majlis Daerah Raub,district_council,06
+MDRm,Majlis Daerah Rompin,district_council,06
+PBT_TIOMAN,Lembaga Pembangunan Tioman,modified_authority,06
+MBPP,Majlis Bandaraya Pulau Pinang,city_council,07
+MBSP,Majlis Bandaraya Seberang Perai,city_council,07
+MBI,Majlis Bandaraya Ipoh,city_council,08
+MPKK,Majlis Perbandaran Kuala Kangsar,municipal_council,08
+MPM,Majlis Perbandaran Manjung,municipal_council,08
+MPT,Majlis Perbandaran Taiping,municipal_council,08
+MPTI,Majlis Perbandaran Teluk Intan,municipal_council,08
+MDBG,Majlis Daerah Batu Gajah,district_council,08
+MDG,Majlis Daerah Gerik,district_council,08
+MDK,Majlis Daerah Kampar,district_council,08
+MDKr,Majlis Daerah Kerian,district_council,08
+MDL,Majlis Daerah Lenggong,district_council,08
+MDPH,Majlis Daerah Pengkalan Hulu,district_council,08
+MDPT,Majlis Daerah Perak Tengah,district_council,08
+MDS,Majlis Daerah Selama,district_council,08
+MDTM,Majlis Daerah Tanjong Malim,district_council,08
+MDT,Majlis Daerah Tapah,district_council,08
+MPK,Majlis Perbandaran Kangar,municipal_council,09
+MBSA,Majlis Bandaraya Shah Alam,city_council,10
+MBPJ,Majlis Bandaraya Petaling Jaya,city_council,10
+MBSJ,Majlis Bandaraya Subang Jaya,city_council,10
+MBDK,Majlis Bandaraya Diraja Klang,city_council,10
+MPAJ,Majlis Perbandaran Ampang Jaya,municipal_council,10
+MPKj,Majlis Perbandaran Kajang,municipal_council,10
+MPS,Majlis Perbandaran Selayang,municipal_council,10
+MPSp,Majlis Perbandaran Sepang,municipal_council,10
+MPHS,Majlis Perbandaran Hulu Selangor,municipal_council,10
+MPKL,Majlis Perbandaran Kuala Langat,municipal_council,10
+MPKS,Majlis Perbandaran Kuala Selangor,municipal_council,10
+MDSB,Majlis Daerah Sabak Bernam,district_council,10
+MBKT,Majlis Bandaraya Kuala Terengganu,city_council,11
+MPD,Majlis Perbandaran Dungun,municipal_council,11
+MPK,Majlis Perbandaran Kemaman,municipal_council,11
+MDB,Majlis Daerah Besut,district_council,11
+MDHT,Majlis Daerah Hulu Terengganu,district_council,11
+MDM,Majlis Daerah Marang,district_council,11
+MDS,Majlis Daerah Setiu,district_council,11
+DBKK,Dewan Bandaraya Kota Kinabalu,city_council,12
+MPS,Majlis Perbandaran Sandakan,municipal_council,12
+MPT,Majlis Perbandaran Tawau,municipal_council,12
+MPLD,Majlis Perbandaran Lahad Datu,municipal_council,12
+MPP,Majlis Perbandaran Penampang,municipal_council,12
+MDB,Majlis Daerah Beaufort,district_council,12
+MDBe,Majlis Daerah Beluran,district_council,12
+MDK,Majlis Daerah Keningau,district_council,12
+MDKi,Majlis Daerah Kinabatangan,district_council,12
+MDKB,Majlis Daerah Kota Belud,district_council,12
+MDKM,Majlis Daerah Kota Marudu,district_council,12
+MDKP,Majlis Daerah Kuala Penyu,district_council,12
+MDKu,Majlis Daerah Kudat,district_council,12
+MDKn,Majlis Daerah Kunak,district_council,12
+MDN,Majlis Daerah Nabawan,district_council,12
+MDP,Majlis Daerah Papar,district_council,12
+MDPi,Majlis Daerah Pitas,district_council,12
+MDPu,Majlis Daerah Putatan,district_council,12
+MDR,Majlis Daerah Ranau,district_council,12
+MDS,Majlis Daerah Semporna,district_council,12
+MDSi,Majlis Daerah Sipitang,district_council,12
+MDT,Majlis Daerah Tambunan,district_council,12
+MDTe,Majlis Daerah Tenom,district_council,12
+MDTo,Majlis Daerah Tongod,district_council,12
+MDTu,Majlis Daerah Tuaran,district_council,12
+MDTl,Majlis Daerah Telupid,district_council,12
+DBKU,Dewan Bandaraya Kuching Utara,city_council,13
+MBKS,Majlis Bandaraya Kuching Selatan,city_council,13
+MBM,Majlis Bandaraya Miri,city_council,13
+MPP,Majlis Perbandaran Padawan,municipal_council,13
+MPS,Majlis Perbandaran Sibu,municipal_council,13
+MPKS,Majlis Perbandaran Kota Samarahan,municipal_council,13
+BDA,Lembaga Kemajuan Bintulu,modified_authority,13
+MDB,Majlis Daerah Bau,district_council,13
+MDBt,Majlis Daerah Betong,district_council,13
+MDDM,Majlis Daerah Dalat dan Mukah,district_council,13
+MDK,Majlis Daerah Kanowit,district_council,13
+MDKp,Majlis Daerah Kapit,district_council,13
+MDL,Majlis Daerah Lawas,district_council,13
+MDLi,Majlis Daerah Limbang,district_council,13
+MDLb,Majlis Daerah Lubok Antu,district_council,13
+MDLu,Majlis Daerah Lundu,district_council,13
+MDM,Majlis Daerah Marudi,district_council,13
+MDMd,Majlis Daerah Matu dan Daro,district_council,13
+MDMr,Majlis Daerah Meradong dan Julau,district_council,13
+MDS,Majlis Daerah Saratok,district_council,13
+MDSk,Majlis Daerah Sarikei,district_council,13
+MDSr,Majlis Daerah Serian,district_council,13
+MDSb,Majlis Daerah Luar Bandar Sibu,district_council,13
+MDSm,Majlis Daerah Simunjan,district_council,13
+MDSA,Majlis Daerah Sri Aman,district_council,13
+MDSu,Majlis Daerah Subis,district_council,13
+DBKL,Dewan Bandaraya Kuala Lumpur,city_council,14
+PL,Perbadanan Labuan,modified_authority,15
+PPj,Perbadanan Putrajaya,modified_authority,16

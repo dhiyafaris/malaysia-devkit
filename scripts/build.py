@@ -1,187 +1,123 @@
 import csv
 import json
+import os
 import sqlite3
-from pathlib import Path
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
-JSON_DIR = ROOT_DIR / "data" / "json"
-MIN_JSON_DIR = JSON_DIR / "min"
-CSV_DIR = ROOT_DIR / "data" / "csv"
-SQLITE_DIR = ROOT_DIR / "data" / "sqlite"
-DB_PATH = SQLITE_DIR / "malaysia.sqlite"
+JSON_DIR = "data/json"
+MIN_DIR = "data/json/min"
+CSV_DIR = "data/csv"
+SQLITE_PATH = "data/sqlite/malaysia.sqlite"
 
+MODULES = [
+    "states",
+    "banks",
+    "postcodes",
+    "parliament",
+    "dun",
+    "pbt",
+    "ic_birthplaces",
+    "plate_prefixes",
+    "holidays",
+    "ipt",
+    "telcos",
+]
 
-def load_json(filename: str):
-    with open(JSON_DIR / filename, "r", encoding="utf-8") as f:
-        return json.load(f)
-
-
-def write_min_json(filename: str, data):
-    MIN_JSON_DIR.mkdir(parents=True, exist_ok=True)
-    out_name = filename.replace(".json", ".min.json")
-    with open(MIN_JSON_DIR / out_name, "w", encoding="utf-8") as f:
-        json.dump(data, f, separators=(",", ":"), ensure_ascii=False)
-
-
-def write_csv(filename: str, rows: list[dict]):
-    if not rows:
-        return
-    CSV_DIR.mkdir(parents=True, exist_ok=True)
-    fieldnames = list(rows[0].keys())
-    with open(CSV_DIR / filename, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-        writer.writeheader()
-        for row in rows:
-            clean_row = {}
-            for k, v in row.items():
-                if isinstance(v, list):
-                    clean_row[k] = "|".join(str(x) for x in v)
-                elif isinstance(v, bool):
-                    clean_row[k] = 1 if v else 0
-                elif v is None:
-                    clean_row[k] = ""
-                else:
-                    clean_row[k] = v
-            writer.writerow(clean_row)
+INDEXES = {
+    "postcodes": ["postcode", "state_id"],
+    "parliament": ["code", "state_id"],
+    "dun": ["code", "parliament_id", "state_id"],
+    "pbt": ["code", "category", "state_id"],
+    "ic_birthplaces": ["code", "type", "state_id"],
+    "plate_prefixes": ["prefix", "state_id"],
+    "holidays": ["date", "year", "type"],
+    "ipt": ["code", "category", "state_id"],
+    "telcos": ["id", "type"],
+    "banks": ["id", "category", "fpx_b2c", "bic"],
+}
 
 
-def build_sqlite(states, banks, postcodes, parliament):
-    SQLITE_DIR.mkdir(parents=True, exist_ok=True)
-    if DB_PATH.exists():
-        DB_PATH.unlink()
+def serialize_val(val):
+    if val is None:
+        return None
+    if isinstance(val, (list, dict)):
+        return json.dumps(val, ensure_ascii=False)
+    if isinstance(val, bool):
+        return int(val)
+    return val
 
-    conn = sqlite3.connect(DB_PATH)
+
+def build_all():
+    os.makedirs(MIN_DIR, exist_ok=True)
+    os.makedirs(CSV_DIR, exist_ok=True)
+    os.makedirs(os.path.dirname(SQLITE_PATH), exist_ok=True)
+
+    if os.path.exists(SQLITE_PATH):
+        os.remove(SQLITE_PATH)
+
+    conn = sqlite3.connect(SQLITE_PATH)
     cur = conn.cursor()
 
-    # 1. States Table
-    cur.execute("""
-        CREATE TABLE states (
-            id TEXT PRIMARY KEY,
-            name TEXT NOT NULL,
-            capital TEXT NOT NULL,
-            iso_code TEXT NOT NULL,
-            mykad_codes TEXT NOT NULL,
-            shipping_zone TEXT NOT NULL,
-            region TEXT NOT NULL
-        )
-    """)
-    cur.executemany(
-        "INSERT INTO states VALUES (?, ?, ?, ?, ?, ?, ?)",
-        [
-            (
-                s["id"],
-                s["name"],
-                s["capital"],
-                s["iso_code"],
-                ",".join(s["mykad_codes"]),
-                s["shipping_zone"],
-                s["region"],
-            )
-            for s in states
-        ],
-    )
+    total_records = 0
 
-    # 2. Banks Table
-    cur.execute("""
-        CREATE TABLE banks (
-            id TEXT PRIMARY KEY,
-            name TEXT NOT NULL,
-            short_name TEXT NOT NULL,
-            category TEXT NOT NULL,
-            shariah_compliant INTEGER NOT NULL,
-            fpx_b2c TEXT,
-            fpx_b2b TEXT,
-            bic TEXT NOT NULL,
-            brand_color TEXT NOT NULL,
-            active INTEGER NOT NULL
-        )
-    """)
-    cur.executemany(
-        "INSERT INTO banks VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-        [
-            (
-                b["id"],
-                b["name"],
-                b["short_name"],
-                b["category"],
-                1 if b["shariah_compliant"] else 0,
-                b["fpx_b2c"],
-                b["fpx_b2b"],
-                b["bic"],
-                b["brand_color"],
-                1 if b["active"] else 0,
-            )
-            for b in banks
-        ],
-    )
-    cur.execute("CREATE INDEX idx_banks_category ON banks(category)")
-    cur.execute("CREATE INDEX idx_banks_bic ON banks(bic)")
+    for mod in MODULES:
+        src_path = os.path.join(JSON_DIR, f"{mod}.json")
+        if not os.path.exists(src_path):
+            print(f"[SKIP] {src_path} not found")
+            continue
 
-    # 3. Postcodes Table
-    cur.execute("""
-        CREATE TABLE postcodes (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            postcode TEXT NOT NULL,
-            city TEXT NOT NULL,
-            district TEXT NOT NULL,
-            state_id TEXT NOT NULL,
-            state TEXT NOT NULL,
-            FOREIGN KEY (state_id) REFERENCES states(id)
-        )
-    """)
-    cur.executemany(
-        "INSERT INTO postcodes (postcode, city, district, state_id, state) VALUES (?, ?, ?, ?, ?)",
-        [
-            (p["postcode"], p["city"], p["district"], p["state_id"], p["state"])
-            for p in postcodes
-        ],
-    )
-    cur.execute("CREATE INDEX idx_postcodes_code ON postcodes(postcode)")
-    cur.execute("CREATE INDEX idx_postcodes_state ON postcodes(state_id)")
+        with open(src_path, "r", encoding="utf-8") as f:
+            records = json.load(f)
 
-    # 4. Parliament Table
-    cur.execute("""
-        CREATE TABLE parliament (
-            code TEXT PRIMARY KEY,
-            name TEXT NOT NULL,
-            state_id TEXT NOT NULL,
-            state TEXT NOT NULL,
-            FOREIGN KEY (state_id) REFERENCES states(id)
-        )
-    """)
-    cur.executemany(
-        "INSERT INTO parliament VALUES (?, ?, ?, ?)",
-        [(p["code"], p["name"], p["state_id"], p["state"]) for p in parliament],
-    )
-    cur.execute("CREATE INDEX idx_parliament_state ON parliament(state_id)")
+        total_records += len(records)
+
+        # 1. Minified JSON
+        min_path = os.path.join(MIN_DIR, f"{mod}.min.json")
+        with open(min_path, "w", encoding="utf-8") as f:
+            json.dump(records, f, separators=(",", ":"), ensure_ascii=False)
+
+        if not records:
+            continue
+
+        headers = list(records[0].keys())
+
+        # 2. CSV
+        csv_path = os.path.join(CSV_DIR, f"{mod}.csv")
+        with open(csv_path, "w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=headers)
+            writer.writeheader()
+            for row in records:
+                clean_row = {}
+                for k in headers:
+                    v = row.get(k)
+                    if isinstance(v, list):
+                        clean_row[k] = "|".join(str(x) for x in v)
+                    elif v is None:
+                        clean_row[k] = ""
+                    else:
+                        clean_row[k] = v
+                writer.writerow(clean_row)
+
+        # 3. SQLite Table
+        cols_sql = ", ".join([f'"{h}" TEXT' for h in headers])
+        cur.execute(f'CREATE TABLE "{mod}" ({cols_sql});')
+
+        placeholders = ", ".join(["?"] * len(headers))
+        insert_sql = f'INSERT INTO "{mod}" VALUES ({placeholders});'
+        rows_to_insert = [
+            tuple(serialize_val(row.get(h)) for h in headers) for row in records
+        ]
+        cur.executemany(insert_sql, rows_to_insert)
+
+        for idx_col in INDEXES.get(mod, []):
+            if idx_col in headers:
+                cur.execute(f'CREATE INDEX "idx_{mod}_{idx_col}" ON "{mod}" ("{idx_col}");')
+
+        print(f"[OK] {mod}: {len(records)} records -> min.json, csv, sqlite")
 
     conn.commit()
     conn.close()
-
-
-def main():
-    states = load_json("states.json")
-    banks = load_json("banks.json")
-    postcodes = load_json("postcodes.json")
-    parliament = load_json("parliament.json")
-
-    datasets = {
-        "states": states,
-        "banks": banks,
-        "postcodes": postcodes,
-        "parliament": parliament,
-    }
-
-    for name, data in datasets.items():
-        write_min_json(f"{name}.json", data)
-        write_csv(f"{name}.csv", data)
-
-    build_sqlite(states, banks, postcodes, parliament)
-    print(
-        f"Build selesai: {len(states)} states, {len(banks)} banks, "
-        f"{len(postcodes)} postcodes, {len(parliament)} parliament."
-    )
+    print(f"\nBuild complete! Total {len(MODULES)} tables ({total_records} records) in {SQLITE_PATH}")
 
 
 if __name__ == "__main__":
-    main()
+    build_all()

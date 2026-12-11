@@ -1,0 +1,1532 @@
+[
+  {
+    "date": "2026-01-01",
+    "year": 2026,
+    "name": "New Year's Day",
+    "name_ms": "Tahun Baru 2026",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "10",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-01-14",
+    "year": 2026,
+    "name": "Birthday of YDPB Negeri Sembilan",
+    "name_ms": "Hari Keputeraan YDPB Negeri Sembilan",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "05"
+    ]
+  },
+  {
+    "date": "2026-01-17",
+    "year": 2026,
+    "name": "Israk and Mikraj",
+    "name_ms": "Israk dan Mikraj",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "02",
+      "05",
+      "09",
+      "11"
+    ]
+  },
+  {
+    "date": "2026-02-01",
+    "year": 2026,
+    "name": "Federal Territory Day",
+    "name_ms": "Hari Wilayah Persekutuan",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-02-01",
+    "year": 2026,
+    "name": "Thaipusam",
+    "name_ms": "Hari Thaipusam",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "05",
+      "07",
+      "08",
+      "10",
+      "14",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-02-17",
+    "year": 2026,
+    "name": "Chinese New Year",
+    "name_ms": "Tahun Baru Cina",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-02-18",
+    "year": 2026,
+    "name": "Chinese New Year (Day 2)",
+    "name_ms": "Tahun Baru Cina (Hari Kedua)",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-02-19",
+    "year": 2026,
+    "name": "Awal Ramadan",
+    "name_ms": "Awal Ramadan",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "04"
+    ]
+  },
+  {
+    "date": "2026-03-04",
+    "year": 2026,
+    "name": "Anniversary of Installation of Sultan of Terengganu",
+    "name_ms": "Hari Ulang Tahun Pertabalan Sultan Terengganu",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "11"
+    ]
+  },
+  {
+    "date": "2026-03-07",
+    "year": 2026,
+    "name": "Nuzul Al-Quran",
+    "name_ms": "Hari Nuzul Al-Quran",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "03",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-03-21",
+    "year": 2026,
+    "name": "Hari Raya Aidilfitri",
+    "name_ms": "Hari Raya Aidilfitri",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-03-22",
+    "year": 2026,
+    "name": "Hari Raya Aidilfitri (Day 2)",
+    "name_ms": "Hari Raya Aidilfitri (Hari Kedua)",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-03-23",
+    "year": 2026,
+    "name": "Birthday of Sultan of Johor",
+    "name_ms": "Hari Keputeraan Rasmi Sultan Johor",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "01"
+    ]
+  },
+  {
+    "date": "2026-04-03",
+    "year": 2026,
+    "name": "Good Friday",
+    "name_ms": "Good Friday",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "12",
+      "13"
+    ]
+  },
+  {
+    "date": "2026-04-26",
+    "year": 2026,
+    "name": "Birthday of Sultan of Terengganu",
+    "name_ms": "Hari Keputeraan Sultan Terengganu",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "11"
+    ]
+  },
+  {
+    "date": "2026-05-01",
+    "year": 2026,
+    "name": "Labour Day",
+    "name_ms": "Hari Pekerja",
+    "type": "federal",
+    "is_recurring_fixed": true,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-05-17",
+    "year": 2026,
+    "name": "Birthday of Raja of Perlis",
+    "name_ms": "Hari Keputeraan Raja Perlis",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "09"
+    ]
+  },
+  {
+    "date": "2026-05-22",
+    "year": 2026,
+    "name": "Hari Hol Pahang",
+    "name_ms": "Hari Hol Negeri Pahang",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "06"
+    ]
+  },
+  {
+    "date": "2026-05-26",
+    "year": 2026,
+    "name": "Arafat Day",
+    "name_ms": "Hari Arafah",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "03",
+      "11"
+    ]
+  },
+  {
+    "date": "2026-05-27",
+    "year": 2026,
+    "name": "Hari Raya Aidiladha",
+    "name_ms": "Hari Raya Aidiladha",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-05-28",
+    "year": 2026,
+    "name": "Hari Raya Aidiladha (Day 2)",
+    "name_ms": "Hari Raya Aidiladha (Hari Kedua)",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "02",
+      "03",
+      "09",
+      "11"
+    ]
+  },
+  {
+    "date": "2026-05-30",
+    "year": 2026,
+    "name": "Harvest Festival (Kaamatan)",
+    "name_ms": "Pesta Kaamatan (Menuai)",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "12",
+      "15"
+    ]
+  },
+  {
+    "date": "2026-05-31",
+    "year": 2026,
+    "name": "Harvest Festival (Kaamatan Day 2)",
+    "name_ms": "Pesta Kaamatan (Hari Kedua)",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "12",
+      "15"
+    ]
+  },
+  {
+    "date": "2026-05-31",
+    "year": 2026,
+    "name": "Wesak Day",
+    "name_ms": "Hari Wesak",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-06-01",
+    "year": 2026,
+    "name": "Birthday of SPB Yang di-Pertuan Agong",
+    "name_ms": "Hari Keputeraan Rasmi SPB Yang di-Pertuan Agong",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-06-01",
+    "year": 2026,
+    "name": "Gawai Dayak",
+    "name_ms": "Perayaan Hari Gawai Dayak",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "13"
+    ]
+  },
+  {
+    "date": "2026-06-02",
+    "year": 2026,
+    "name": "Gawai Dayak (Day 2)",
+    "name_ms": "Perayaan Hari Gawai Dayak (Hari Kedua)",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "13"
+    ]
+  },
+  {
+    "date": "2026-06-17",
+    "year": 2026,
+    "name": "Awal Muharram (Maal Hijrah)",
+    "name_ms": "Awal Muharram (Maal Hijrah)",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-06-21",
+    "year": 2026,
+    "name": "Birthday of Sultan of Kedah",
+    "name_ms": "Hari Keputeraan Sultan Kedah",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "02"
+    ]
+  },
+  {
+    "date": "2026-07-07",
+    "year": 2026,
+    "name": "George Town World Heritage City Day",
+    "name_ms": "Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia George Town",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "07"
+    ]
+  },
+  {
+    "date": "2026-07-11",
+    "year": 2026,
+    "name": "Birthday of Governor of Penang",
+    "name_ms": "Hari Jadi Yang di-Pertua Negeri Pulau Pinang",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "07"
+    ]
+  },
+  {
+    "date": "2026-07-21",
+    "year": 2026,
+    "name": "Hari Hol Almarhum Sultan Iskandar",
+    "name_ms": "Hari Hol Almarhum Sultan Iskandar",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "01"
+    ]
+  },
+  {
+    "date": "2026-07-22",
+    "year": 2026,
+    "name": "Sarawak Independence Day",
+    "name_ms": "Hari Kemerdekaan Sarawak",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "13"
+    ]
+  },
+  {
+    "date": "2026-07-31",
+    "year": 2026,
+    "name": "Birthday of Sultan of Pahang",
+    "name_ms": "Hari Keputeraan Sultan Pahang",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "06"
+    ]
+  },
+  {
+    "date": "2026-08-24",
+    "year": 2026,
+    "name": "Birthday of Governor of Melaka",
+    "name_ms": "Hari Jadi Yang di-Pertua Negeri Melaka",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "04"
+    ]
+  },
+  {
+    "date": "2026-08-25",
+    "year": 2026,
+    "name": "Prophet Muhammad's Birthday (Maulidur Rasul)",
+    "name_ms": "Maulidur Rasul",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-08-31",
+    "year": 2026,
+    "name": "National Day (Merdeka Day)",
+    "name_ms": "Hari Kebangsaan",
+    "type": "federal",
+    "is_recurring_fixed": true,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-09-16",
+    "year": 2026,
+    "name": "Malaysia Day",
+    "name_ms": "Hari Malaysia",
+    "type": "federal",
+    "is_recurring_fixed": true,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-09-29",
+    "year": 2026,
+    "name": "Birthday of Sultan of Kelantan",
+    "name_ms": "Hari Keputeraan Sultan Kelantan",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "03"
+    ]
+  },
+  {
+    "date": "2026-09-30",
+    "year": 2026,
+    "name": "Birthday of Sultan of Kelantan (Day 2)",
+    "name_ms": "Hari Keputeraan Sultan Kelantan (Hari Kedua)",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "03"
+    ]
+  },
+  {
+    "date": "2026-10-03",
+    "year": 2026,
+    "name": "Birthday of Governor of Sabah",
+    "name_ms": "Hari Jadi Rasmi Yang di-Pertua Negeri Sabah",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "12"
+    ]
+  },
+  {
+    "date": "2026-10-10",
+    "year": 2026,
+    "name": "Birthday of Governor of Sarawak",
+    "name_ms": "Hari Jadi Yang di-Pertua Negeri Sarawak",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "13"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "year": 2026,
+    "name": "Birthday of Sultan of Perak",
+    "name_ms": "Hari Keputeraan Sultan Perak",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "08"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "year": 2026,
+    "name": "Deepavali",
+    "name_ms": "Hari Deepavali",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "year": 2026,
+    "name": "Birthday of Sultan of Selangor",
+    "name_ms": "Hari Keputeraan Sultan Selangor",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "10"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "year": 2026,
+    "name": "Christmas Eve",
+    "name_ms": "Cuti Sempena Hari Krismas",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "12"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "year": 2026,
+    "name": "Christmas Day",
+    "name_ms": "Hari Krismas",
+    "type": "federal",
+    "is_recurring_fixed": true,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "year": 2027,
+    "name": "New Year's Day",
+    "name_ms": "Tahun Baru 2027",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "10",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-01-06",
+    "year": 2027,
+    "name": "Israk and Mikraj",
+    "name_ms": "Israk dan Mikraj",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "02",
+      "05",
+      "09",
+      "11"
+    ]
+  },
+  {
+    "date": "2027-01-14",
+    "year": 2027,
+    "name": "Birthday of YDPB Negeri Sembilan",
+    "name_ms": "Hari Keputeraan YDPB Negeri Sembilan",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "05"
+    ]
+  },
+  {
+    "date": "2027-01-22",
+    "year": 2027,
+    "name": "Thaipusam",
+    "name_ms": "Hari Thaipusam",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "05",
+      "07",
+      "08",
+      "10",
+      "14",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-02-01",
+    "year": 2027,
+    "name": "Federal Territory Day",
+    "name_ms": "Hari Wilayah Persekutuan",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-02-06",
+    "year": 2027,
+    "name": "Chinese New Year",
+    "name_ms": "Tahun Baru Cina",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-02-07",
+    "year": 2027,
+    "name": "Chinese New Year (Day 2)",
+    "name_ms": "Tahun Baru Cina (Hari Kedua)",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-02-08",
+    "year": 2027,
+    "name": "Awal Ramadan",
+    "name_ms": "Awal Ramadan",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "04"
+    ]
+  },
+  {
+    "date": "2027-02-24",
+    "year": 2027,
+    "name": "Nuzul Al-Quran",
+    "name_ms": "Hari Nuzul Al-Quran",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "03",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-03-04",
+    "year": 2027,
+    "name": "Anniversary of Installation of Sultan of Terengganu",
+    "name_ms": "Hari Ulang Tahun Pertabalan Sultan Terengganu",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "11"
+    ]
+  },
+  {
+    "date": "2027-03-10",
+    "year": 2027,
+    "name": "Hari Raya Aidilfitri",
+    "name_ms": "Hari Raya Aidilfitri",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-03-11",
+    "year": 2027,
+    "name": "Hari Raya Aidilfitri (Day 2)",
+    "name_ms": "Hari Raya Aidilfitri (Hari Kedua)",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-03-23",
+    "year": 2027,
+    "name": "Birthday of Sultan of Johor",
+    "name_ms": "Hari Keputeraan Rasmi Sultan Johor",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "01"
+    ]
+  },
+  {
+    "date": "2027-03-26",
+    "year": 2027,
+    "name": "Good Friday",
+    "name_ms": "Good Friday",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "12",
+      "13"
+    ]
+  },
+  {
+    "date": "2027-04-26",
+    "year": 2027,
+    "name": "Birthday of Sultan of Terengganu",
+    "name_ms": "Hari Keputeraan Sultan Terengganu",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "11"
+    ]
+  },
+  {
+    "date": "2027-05-01",
+    "year": 2027,
+    "name": "Labour Day",
+    "name_ms": "Hari Pekerja",
+    "type": "federal",
+    "is_recurring_fixed": true,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-05-16",
+    "year": 2027,
+    "name": "Arafat Day",
+    "name_ms": "Hari Arafah",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "03",
+      "11"
+    ]
+  },
+  {
+    "date": "2027-05-17",
+    "year": 2027,
+    "name": "Hari Raya Aidiladha",
+    "name_ms": "Hari Raya Aidiladha",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-05-17",
+    "year": 2027,
+    "name": "Birthday of Raja of Perlis",
+    "name_ms": "Hari Keputeraan Raja Perlis",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "09"
+    ]
+  },
+  {
+    "date": "2027-05-18",
+    "year": 2027,
+    "name": "Hari Raya Aidiladha (Day 2)",
+    "name_ms": "Hari Raya Aidiladha (Hari Kedua)",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "02",
+      "03",
+      "09",
+      "11"
+    ]
+  },
+  {
+    "date": "2027-05-20",
+    "year": 2027,
+    "name": "Wesak Day",
+    "name_ms": "Hari Wesak",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-05-22",
+    "year": 2027,
+    "name": "Hari Hol Pahang",
+    "name_ms": "Hari Hol Negeri Pahang",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "06"
+    ]
+  },
+  {
+    "date": "2027-05-30",
+    "year": 2027,
+    "name": "Harvest Festival (Kaamatan)",
+    "name_ms": "Pesta Kaamatan (Menuai)",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "12",
+      "15"
+    ]
+  },
+  {
+    "date": "2027-05-31",
+    "year": 2027,
+    "name": "Harvest Festival (Kaamatan Day 2)",
+    "name_ms": "Pesta Kaamatan (Hari Kedua)",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "12",
+      "15"
+    ]
+  },
+  {
+    "date": "2027-06-01",
+    "year": 2027,
+    "name": "Gawai Dayak",
+    "name_ms": "Perayaan Hari Gawai Dayak",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "13"
+    ]
+  },
+  {
+    "date": "2027-06-02",
+    "year": 2027,
+    "name": "Gawai Dayak (Day 2)",
+    "name_ms": "Perayaan Hari Gawai Dayak (Hari Kedua)",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "13"
+    ]
+  },
+  {
+    "date": "2027-06-06",
+    "year": 2027,
+    "name": "Awal Muharram (Maal Hijrah)",
+    "name_ms": "Awal Muharram (Maal Hijrah)",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-06-07",
+    "year": 2027,
+    "name": "Birthday of SPB Yang di-Pertuan Agong",
+    "name_ms": "Hari Keputeraan Rasmi SPB Yang di-Pertuan Agong",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-06-20",
+    "year": 2027,
+    "name": "Birthday of Sultan of Kedah",
+    "name_ms": "Hari Keputeraan Sultan Kedah",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "02"
+    ]
+  },
+  {
+    "date": "2027-07-07",
+    "year": 2027,
+    "name": "George Town World Heritage City Day",
+    "name_ms": "Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia George Town",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "07"
+    ]
+  },
+  {
+    "date": "2027-07-10",
+    "year": 2027,
+    "name": "Birthday of Governor of Penang",
+    "name_ms": "Hari Jadi Yang di-Pertua Negeri Pulau Pinang",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "07"
+    ]
+  },
+  {
+    "date": "2027-07-11",
+    "year": 2027,
+    "name": "Hari Hol Almarhum Sultan Iskandar",
+    "name_ms": "Hari Hol Almarhum Sultan Iskandar",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "01"
+    ]
+  },
+  {
+    "date": "2027-07-22",
+    "year": 2027,
+    "name": "Sarawak Independence Day",
+    "name_ms": "Hari Kemerdekaan Sarawak",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "13"
+    ]
+  },
+  {
+    "date": "2027-07-31",
+    "year": 2027,
+    "name": "Birthday of Sultan of Pahang",
+    "name_ms": "Hari Keputeraan Sultan Pahang",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "06"
+    ]
+  },
+  {
+    "date": "2027-08-15",
+    "year": 2027,
+    "name": "Prophet Muhammad's Birthday (Maulidur Rasul)",
+    "name_ms": "Maulidur Rasul",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-08-24",
+    "year": 2027,
+    "name": "Birthday of Governor of Melaka",
+    "name_ms": "Hari Jadi Yang di-Pertua Negeri Melaka",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "04"
+    ]
+  },
+  {
+    "date": "2027-08-31",
+    "year": 2027,
+    "name": "National Day (Merdeka Day)",
+    "name_ms": "Hari Kebangsaan",
+    "type": "federal",
+    "is_recurring_fixed": true,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-09-16",
+    "year": 2027,
+    "name": "Malaysia Day",
+    "name_ms": "Hari Malaysia",
+    "type": "federal",
+    "is_recurring_fixed": true,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-09-29",
+    "year": 2027,
+    "name": "Birthday of Sultan of Kelantan",
+    "name_ms": "Hari Keputeraan Sultan Kelantan",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "03"
+    ]
+  },
+  {
+    "date": "2027-09-30",
+    "year": 2027,
+    "name": "Birthday of Sultan of Kelantan (Day 2)",
+    "name_ms": "Hari Keputeraan Sultan Kelantan (Hari Kedua)",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "03"
+    ]
+  },
+  {
+    "date": "2027-10-02",
+    "year": 2027,
+    "name": "Birthday of Governor of Sabah",
+    "name_ms": "Hari Jadi Rasmi Yang di-Pertua Negeri Sabah",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "12"
+    ]
+  },
+  {
+    "date": "2027-10-09",
+    "year": 2027,
+    "name": "Birthday of Governor of Sarawak",
+    "name_ms": "Hari Jadi Yang di-Pertua Negeri Sarawak",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "13"
+    ]
+  },
+  {
+    "date": "2027-10-28",
+    "year": 2027,
+    "name": "Deepavali",
+    "name_ms": "Hari Deepavali",
+    "type": "federal",
+    "is_recurring_fixed": false,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "date": "2027-11-05",
+    "year": 2027,
+    "name": "Birthday of Sultan of Perak",
+    "name_ms": "Hari Keputeraan Sultan Perak",
+    "type": "state",
+    "is_recurring_fixed": false,
+    "states": [
+      "08"
+    ]
+  },
+  {
+    "date": "2027-12-11",
+    "year": 2027,
+    "name": "Birthday of Sultan of Selangor",
+    "name_ms": "Hari Keputeraan Sultan Selangor",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "10"
+    ]
+  },
+  {
+    "date": "2027-12-24",
+    "year": 2027,
+    "name": "Christmas Eve",
+    "name_ms": "Cuti Sempena Hari Krismas",
+    "type": "state",
+    "is_recurring_fixed": true,
+    "states": [
+      "12"
+    ]
+  },
+  {
+    "date": "2027-12-25",
+    "year": 2027,
+    "name": "Christmas Day",
+    "name_ms": "Hari Krismas",
+    "type": "federal",
+    "is_recurring_fixed": true,
+    "states": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  }
+]

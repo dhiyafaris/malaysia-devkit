@@ -1,0 +1,95 @@
+date,year,name,name_ms,type,is_recurring_fixed,states
+2026-01-01,2026,New Year's Day,Tahun Baru 2026,state,True,04|05|06|07|08|10|12|13|14|15|16
+2026-01-14,2026,Birthday of YDPB Negeri Sembilan,Hari Keputeraan YDPB Negeri Sembilan,state,True,05
+2026-01-17,2026,Israk and Mikraj,Israk dan Mikraj,state,False,02|05|09|11
+2026-02-01,2026,Federal Territory Day,Hari Wilayah Persekutuan,state,True,14|15|16
+2026-02-01,2026,Thaipusam,Hari Thaipusam,state,False,01|05|07|08|10|14|16
+2026-02-17,2026,Chinese New Year,Tahun Baru Cina,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-02-18,2026,Chinese New Year (Day 2),Tahun Baru Cina (Hari Kedua),federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-02-19,2026,Awal Ramadan,Awal Ramadan,state,False,01|02|04
+2026-03-04,2026,Anniversary of Installation of Sultan of Terengganu,Hari Ulang Tahun Pertabalan Sultan Terengganu,state,True,11
+2026-03-07,2026,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,False,03|06|07|08|09|10|11|14|15|16
+2026-03-21,2026,Hari Raya Aidilfitri,Hari Raya Aidilfitri,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-03-22,2026,Hari Raya Aidilfitri (Day 2),Hari Raya Aidilfitri (Hari Kedua),federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-03-23,2026,Birthday of Sultan of Johor,Hari Keputeraan Rasmi Sultan Johor,state,True,01
+2026-04-03,2026,Good Friday,Good Friday,state,False,12|13
+2026-04-26,2026,Birthday of Sultan of Terengganu,Hari Keputeraan Sultan Terengganu,state,True,11
+2026-05-01,2026,Labour Day,Hari Pekerja,federal,True,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-05-17,2026,Birthday of Raja of Perlis,Hari Keputeraan Raja Perlis,state,True,09
+2026-05-22,2026,Hari Hol Pahang,Hari Hol Negeri Pahang,state,True,06
+2026-05-26,2026,Arafat Day,Hari Arafah,state,False,03|11
+2026-05-27,2026,Hari Raya Aidiladha,Hari Raya Aidiladha,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-05-28,2026,Hari Raya Aidiladha (Day 2),Hari Raya Aidiladha (Hari Kedua),state,False,02|03|09|11
+2026-05-30,2026,Harvest Festival (Kaamatan),Pesta Kaamatan (Menuai),state,True,12|15
+2026-05-31,2026,Harvest Festival (Kaamatan Day 2),Pesta Kaamatan (Hari Kedua),state,True,12|15
+2026-05-31,2026,Wesak Day,Hari Wesak,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-06-01,2026,Birthday of SPB Yang di-Pertuan Agong,Hari Keputeraan Rasmi SPB Yang di-Pertuan Agong,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-06-01,2026,Gawai Dayak,Perayaan Hari Gawai Dayak,state,True,13
+2026-06-02,2026,Gawai Dayak (Day 2),Perayaan Hari Gawai Dayak (Hari Kedua),state,True,13
+2026-06-17,2026,Awal Muharram (Maal Hijrah),Awal Muharram (Maal Hijrah),federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-06-21,2026,Birthday of Sultan of Kedah,Hari Keputeraan Sultan Kedah,state,False,02
+2026-07-07,2026,George Town World Heritage City Day,Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia George Town,state,True,07
+2026-07-11,2026,Birthday of Governor of Penang,Hari Jadi Yang di-Pertua Negeri Pulau Pinang,state,False,07
+2026-07-21,2026,Hari Hol Almarhum Sultan Iskandar,Hari Hol Almarhum Sultan Iskandar,state,False,01
+2026-07-22,2026,Sarawak Independence Day,Hari Kemerdekaan Sarawak,state,True,13
+2026-07-31,2026,Birthday of Sultan of Pahang,Hari Keputeraan Sultan Pahang,state,True,06
+2026-08-24,2026,Birthday of Governor of Melaka,Hari Jadi Yang di-Pertua Negeri Melaka,state,True,04
+2026-08-25,2026,Prophet Muhammad's Birthday (Maulidur Rasul),Maulidur Rasul,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-08-31,2026,National Day (Merdeka Day),Hari Kebangsaan,federal,True,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-09-16,2026,Malaysia Day,Hari Malaysia,federal,True,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2026-09-29,2026,Birthday of Sultan of Kelantan,Hari Keputeraan Sultan Kelantan,state,True,03
+2026-09-30,2026,Birthday of Sultan of Kelantan (Day 2),Hari Keputeraan Sultan Kelantan (Hari Kedua),state,True,03
+2026-10-03,2026,Birthday of Governor of Sabah,Hari Jadi Rasmi Yang di-Pertua Negeri Sabah,state,False,12
+2026-10-10,2026,Birthday of Governor of Sarawak,Hari Jadi Yang di-Pertua Negeri Sarawak,state,False,13
+2026-11-06,2026,Birthday of Sultan of Perak,Hari Keputeraan Sultan Perak,state,False,08
+2026-11-08,2026,Deepavali,Hari Deepavali,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|14|15|16
+2026-12-11,2026,Birthday of Sultan of Selangor,Hari Keputeraan Sultan Selangor,state,True,10
+2026-12-24,2026,Christmas Eve,Cuti Sempena Hari Krismas,state,True,12
+2026-12-25,2026,Christmas Day,Hari Krismas,federal,True,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-01-01,2027,New Year's Day,Tahun Baru 2027,state,True,04|05|06|07|08|10|12|13|14|15|16
+2027-01-06,2027,Israk and Mikraj,Israk dan Mikraj,state,False,02|05|09|11
+2027-01-14,2027,Birthday of YDPB Negeri Sembilan,Hari Keputeraan YDPB Negeri Sembilan,state,True,05
+2027-01-22,2027,Thaipusam,Hari Thaipusam,state,False,01|05|07|08|10|14|16
+2027-02-01,2027,Federal Territory Day,Hari Wilayah Persekutuan,state,True,14|15|16
+2027-02-06,2027,Chinese New Year,Tahun Baru Cina,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-02-07,2027,Chinese New Year (Day 2),Tahun Baru Cina (Hari Kedua),federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-02-08,2027,Awal Ramadan,Awal Ramadan,state,False,01|02|04
+2027-02-24,2027,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,False,03|06|07|08|09|10|11|14|15|16
+2027-03-04,2027,Anniversary of Installation of Sultan of Terengganu,Hari Ulang Tahun Pertabalan Sultan Terengganu,state,True,11
+2027-03-10,2027,Hari Raya Aidilfitri,Hari Raya Aidilfitri,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-03-11,2027,Hari Raya Aidilfitri (Day 2),Hari Raya Aidilfitri (Hari Kedua),federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-03-23,2027,Birthday of Sultan of Johor,Hari Keputeraan Rasmi Sultan Johor,state,True,01
+2027-03-26,2027,Good Friday,Good Friday,state,False,12|13
+2027-04-26,2027,Birthday of Sultan of Terengganu,Hari Keputeraan Sultan Terengganu,state,True,11
+2027-05-01,2027,Labour Day,Hari Pekerja,federal,True,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-05-16,2027,Arafat Day,Hari Arafah,state,False,03|11
+2027-05-17,2027,Hari Raya Aidiladha,Hari Raya Aidiladha,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-05-17,2027,Birthday of Raja of Perlis,Hari Keputeraan Raja Perlis,state,True,09
+2027-05-18,2027,Hari Raya Aidiladha (Day 2),Hari Raya Aidiladha (Hari Kedua),state,False,02|03|09|11
+2027-05-20,2027,Wesak Day,Hari Wesak,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-05-22,2027,Hari Hol Pahang,Hari Hol Negeri Pahang,state,True,06
+2027-05-30,2027,Harvest Festival (Kaamatan),Pesta Kaamatan (Menuai),state,True,12|15
+2027-05-31,2027,Harvest Festival (Kaamatan Day 2),Pesta Kaamatan (Hari Kedua),state,True,12|15
+2027-06-01,2027,Gawai Dayak,Perayaan Hari Gawai Dayak,state,True,13
+2027-06-02,2027,Gawai Dayak (Day 2),Perayaan Hari Gawai Dayak (Hari Kedua),state,True,13
+2027-06-06,2027,Awal Muharram (Maal Hijrah),Awal Muharram (Maal Hijrah),federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-06-07,2027,Birthday of SPB Yang di-Pertuan Agong,Hari Keputeraan Rasmi SPB Yang di-Pertuan Agong,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-06-20,2027,Birthday of Sultan of Kedah,Hari Keputeraan Sultan Kedah,state,False,02
+2027-07-07,2027,George Town World Heritage City Day,Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia George Town,state,True,07
+2027-07-10,2027,Birthday of Governor of Penang,Hari Jadi Yang di-Pertua Negeri Pulau Pinang,state,False,07
+2027-07-11,2027,Hari Hol Almarhum Sultan Iskandar,Hari Hol Almarhum Sultan Iskandar,state,False,01
+2027-07-22,2027,Sarawak Independence Day,Hari Kemerdekaan Sarawak,state,True,13
+2027-07-31,2027,Birthday of Sultan of Pahang,Hari Keputeraan Sultan Pahang,state,True,06
+2027-08-15,2027,Prophet Muhammad's Birthday (Maulidur Rasul),Maulidur Rasul,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-08-24,2027,Birthday of Governor of Melaka,Hari Jadi Yang di-Pertua Negeri Melaka,state,True,04
+2027-08-31,2027,National Day (Merdeka Day),Hari Kebangsaan,federal,True,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-09-16,2027,Malaysia Day,Hari Malaysia,federal,True,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16
+2027-09-29,2027,Birthday of Sultan of Kelantan,Hari Keputeraan Sultan Kelantan,state,True,03
+2027-09-30,2027,Birthday of Sultan of Kelantan (Day 2),Hari Keputeraan Sultan Kelantan (Hari Kedua),state,True,03
+2027-10-02,2027,Birthday of Governor of Sabah,Hari Jadi Rasmi Yang di-Pertua Negeri Sabah,state,False,12
+2027-10-09,2027,Birthday of Governor of Sarawak,Hari Jadi Yang di-Pertua Negeri Sarawak,state,False,13
+2027-10-28,2027,Deepavali,Hari Deepavali,federal,False,01|02|03|04|05|06|07|08|09|10|11|12|14|15|16
+2027-11-05,2027,Birthday of Sultan of Perak,Hari Keputeraan Sultan Perak,state,False,08
+2027-12-11,2027,Birthday of Sultan of Selangor,Hari Keputeraan Sultan Selangor,state,True,10
+2027-12-24,2027,Christmas Eve,Cuti Sempena Hari Krismas,state,True,12
+2027-12-25,2027,Christmas Day,Hari Krismas,federal,True,01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16

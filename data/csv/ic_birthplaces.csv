@@ -1,0 +1,87 @@
+code,place,type,state_id,iso
+01,Johor,state,01,MY-01
+21,Johor,state,01,MY-01
+22,Johor,state,01,MY-01
+23,Johor,state,01,MY-01
+24,Johor,state,01,MY-01
+02,Kedah,state,02,MY-02
+25,Kedah,state,02,MY-02
+26,Kedah,state,02,MY-02
+27,Kedah,state,02,MY-02
+03,Kelantan,state,03,MY-03
+28,Kelantan,state,03,MY-03
+29,Kelantan,state,03,MY-03
+04,Melaka,state,04,MY-04
+30,Melaka,state,04,MY-04
+05,Negeri Sembilan,state,05,MY-05
+31,Negeri Sembilan,state,05,MY-05
+59,Negeri Sembilan,state,05,MY-05
+06,Pahang,state,06,MY-06
+32,Pahang,state,06,MY-06
+33,Pahang,state,06,MY-06
+07,Pulau Pinang,state,07,MY-07
+34,Pulau Pinang,state,07,MY-07
+35,Pulau Pinang,state,07,MY-07
+08,Perak,state,08,MY-08
+36,Perak,state,08,MY-08
+37,Perak,state,08,MY-08
+38,Perak,state,08,MY-08
+39,Perak,state,08,MY-08
+09,Perlis,state,09,MY-09
+40,Perlis,state,09,MY-09
+10,Selangor,state,10,MY-10
+41,Selangor,state,10,MY-10
+42,Selangor,state,10,MY-10
+43,Selangor,state,10,MY-10
+44,Selangor,state,10,MY-10
+11,Terengganu,state,11,MY-11
+45,Terengganu,state,11,MY-11
+46,Terengganu,state,11,MY-11
+12,Sabah,state,12,MY-12
+47,Sabah,state,12,MY-12
+48,Sabah,state,12,MY-12
+49,Sabah,state,12,MY-12
+13,Sarawak,state,13,MY-13
+50,Sarawak,state,13,MY-13
+51,Sarawak,state,13,MY-13
+52,Sarawak,state,13,MY-13
+53,Sarawak,state,13,MY-13
+14,W.P. Kuala Lumpur,federal_territory,14,MY-14
+54,W.P. Kuala Lumpur,federal_territory,14,MY-14
+55,W.P. Kuala Lumpur,federal_territory,14,MY-14
+56,W.P. Kuala Lumpur,federal_territory,14,MY-14
+57,W.P. Kuala Lumpur,federal_territory,14,MY-14
+15,W.P. Labuan,federal_territory,15,MY-15
+58,W.P. Labuan,federal_territory,15,MY-15
+16,W.P. Putrajaya,federal_territory,16,MY-16
+60,Brunei,country,,BN
+61,Indonesia,country,,ID
+62,Cambodia / Kampuchea,country,,KH
+63,Laos,country,,LA
+64,Myanmar,country,,MM
+65,Philippines,country,,PH
+66,Singapore,country,,SG
+67,Thailand,country,,TH
+68,Vietnam,country,,VN
+71,Born Outside Malaysia (Prior to 2001),special,,XX
+72,Born Outside Malaysia (Prior to 2001),special,,XX
+74,China,country,,CN
+75,India,country,,IN
+76,Pakistan,country,,PK
+77,Saudi Arabia,country,,SA
+78,Sri Lanka,country,,LK
+79,Bangladesh,country,,BD
+82,Unknown State / Unspecified,special,,XX
+83,"Asia-Pacific (Australia, Japan, South Korea, New Zealand, Taiwan, etc.)",region,,XX
+84,"South America (Argentina, Brazil, Chile, Colombia, Peru, etc.)",region,,XX
+85,"Africa (Egypt, Nigeria, South Africa, Sudan, etc.)",region,,XX
+86,"Europe (UK, France, Germany, Italy, Netherlands, Spain, etc.)",region,,XX
+87,United Kingdom & Ireland,region,,GB
+88,"Middle East (Bahrain, Iran, Iraq, Jordan, Kuwait, Oman, Qatar, UAE, Yemen)",region,,XX
+89,"Far East (Japan, North Korea, South Korea, Taiwan)",region,,XX
+90,"Caribbean & Central America (Bahamas, Cuba, Jamaica, Panama, etc.)",region,,XX
+91,"North America (Canada, USA, Mexico, Greenland)",region,,XX
+92,"Former USSR & Eastern Europe (Russia, Ukraine, Poland, Bosnia, etc.)",region,,XX
+93,"Afghanistan, Andorra, Antarctica, Vatican City, etc.",region,,XX
+98,Stateless / Resident Without Citizenship,special,,XX
+99,Mecca / Undetermined,special,,XX

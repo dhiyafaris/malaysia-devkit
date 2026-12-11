@@ -1,36 +1,36 @@
 id,name,short_name,category,shariah_compliant,fpx_b2c,fpx_b2b,bic,brand_color,active
-MBB,Malayan Banking Berhad,Maybank2u,commercial,0,MB2U0227,MBB0228,MBBEMYKL,#FFC83D,1
-CIMB,CIMB Bank Berhad,CIMB Clicks,commercial,0,BCBB0235,BCBB0235,CIBBMYKL,#EC1C24,1
-PBB,Public Bank Berhad,Public Bank,commercial,0,PBB0233,PBB0233,PBBEMYKL,#D71920,1
-RHB,RHB Bank Berhad,RHB Now,commercial,0,RHB0218,RHB0218,RHBBMYKL,#0067B1,1
-HLB,Hong Leong Bank Berhad,Hong Leong Connect,commercial,0,HLB0224,HLB0224,HLBBMYKL,#002D62,1
-AMB,AmBank (M) Berhad,AmOnline,commercial,0,AMBB0209,AMBB0209,ARBKMYKL,#ED1C24,1
-BIMB,Bank Islam Malaysia Berhad,Bank Islam,islamic,1,BIMB0340,BIMB0340,BIMBMYKL,#9E1B32,1
-BMMB,Bank Muamalat Malaysia Berhad,Bank Muamalat,islamic,1,BMMB0341,BMMB0342,BMMBMYKL,#F37021,1
-BKRM,Bank Kerjasama Rakyat Malaysia Berhad,Bank Rakyat,islamic,1,BKRM0602,BKRM0602,BKRMMYKL,#0054A6,1
-BSN,Bank Simpanan Nasional,myBSN,commercial,0,BSN0601,,BSNAMYK1,#008080,1
-AFFIN,Affin Bank Berhad,AffinOnline,commercial,0,ABB0233,ABB0232,PHBMMYKL,#003B70,1
-ABMB,Alliance Bank Malaysia Berhad,Alliance Online,commercial,0,ABMB0212,ABMB0213,MFBBMYKL,#004B87,1
-OCBC,OCBC Bank (Malaysia) Berhad,OCBC Online,commercial,0,OCBC0229,OCBC0229,OCBCMYKL,#DA291C,1
-UOB,United Overseas Bank (Malaysia) Bhd,UOB Personal,commercial,0,UOB0226,UOB0228,UOVBMYKL,#00377B,1
-SCB,Standard Chartered Bank Malaysia Berhad,Standard Chartered,commercial,0,SCB0216,SCB0215,SCBLMYKX,#0072AA,1
-HSBC,HSBC Bank Malaysia Berhad,HSBC Online,commercial,0,HSBC0223,HSBC0223,HBMBMYKL,#DB0011,1
-KFH,Kuwait Finance House (Malaysia) Berhad,KFH Online,islamic,1,KFH0346,KFH0346,KFHOMYKL,#008751,1
-AGRO,Bank Pertanian Malaysia Berhad (Agrobank),AGROnet,islamic,1,AGRO01,AGRO02,AGOBMYKL,#D9272E,1
-MBSB,MBSB Bank Berhad,MBSB Bank,islamic,1,,,AFBQMYKL,#003366,1
-CBP,Koperasi Co-opbank Pertama Malaysia Berhad,Co-opbank Pertama,islamic,1,,,COOPMYK1,#006837,1
-ALRAJHI,Al Rajhi Banking & Investment Corporation (Malaysia) Berhad,Al Rajhi Bank,islamic,1,,,RJHIMYKL,#004B8D,1
-BOC,Bank of China (Malaysia) Berhad,Bank of China,commercial,0,BOCM01,,BKCHMYKL,#B81C22,1
-GXB,GX Bank Berhad,GXBank,digital_bank,0,,,GXSPMYKL,#5C2D91,1
-AEONB,AEON Bank (M) Berhad,AEON Bank,digital_bank,1,,,ACDBMYK2,#B31E8D,1
-BOOSTB,Boost Bank Berhad,Boost Bank,digital_bank,0,,,BOBEMYK2,#EA0029,1
-KAFB,KAF Digital Bank Berhad,KAF Digital Bank,digital_bank,1,,,KAFBMYK2,#004F32,1
-RYTB,YTL Digital Bank Berhad,Ryt Bank,digital_bank,0,,,SCCHMYKL,#0A2540,1
-TNGD,TNG Digital Sdn Bhd,Touch 'n Go eWallet,ewallet,0,,,TNGDMYNB,#005EB8,1
-BOOSTW,Axiata Digital eCode Sdn Bhd,Boost eWallet,ewallet,0,,,BOSTMYNB,#EA0029,1
-BIGPAY,BigPay Malaysia Sdn Bhd,BigPay,ewallet,0,,,BGPYMYNB,#00A8E8,1
-SHOPEEPAY,ShopeePay Malaysia Sdn Bhd,ShopeePay,ewallet,0,,,ARPYMYNB,#EE4D2D,1
-GRABPAY,GPay Network (M) Sdn Bhd,GrabPay,ewallet,0,,,GPAYMYNB,#00B14F,1
-SETEL,Setel Ventures Sdn Bhd,Setel,ewallet,0,,,SETLMYNB,#00A19C,1
-MERCHANTRADE,Merchantrade Asia Sdn Bhd,Merchantrade Money,ewallet,0,,,MRCHMYNB,#E30613,1
-WISE,Wise Payments Malaysia Sdn Bhd,Wise,ewallet,0,,,TRWIMYNB,#9FE870,1
+MBB,Malayan Banking Berhad,Maybank2u,commercial,False,MB2U0227,MBB0228,MBBEMYKL,#FFC83D,True
+CIMB,CIMB Bank Berhad,CIMB Clicks,commercial,False,BCBB0235,BCBB0235,CIBBMYKL,#EC1C24,True
+PBB,Public Bank Berhad,Public Bank,commercial,False,PBB0233,PBB0233,PBBEMYKL,#D71920,True
+RHB,RHB Bank Berhad,RHB Now,commercial,False,RHB0218,RHB0218,RHBBMYKL,#0067B1,True
+HLB,Hong Leong Bank Berhad,Hong Leong Connect,commercial,False,HLB0224,HLB0224,HLBBMYKL,#002D62,True
+AMB,AmBank (M) Berhad,AmOnline,commercial,False,AMBB0209,AMBB0209,ARBKMYKL,#ED1C24,True
+BIMB,Bank Islam Malaysia Berhad,Bank Islam,islamic,True,BIMB0340,BIMB0340,BIMBMYKL,#9E1B32,True
+BMMB,Bank Muamalat Malaysia Berhad,Bank Muamalat,islamic,True,BMMB0341,BMMB0342,BMMBMYKL,#F37021,True
+BKRM,Bank Kerjasama Rakyat Malaysia Berhad,Bank Rakyat,islamic,True,BKRM0602,BKRM0602,BKRMMYKL,#0054A6,True
+BSN,Bank Simpanan Nasional,myBSN,commercial,False,BSN0601,,BSNAMYK1,#008080,True
+AFFIN,Affin Bank Berhad,AffinOnline,commercial,False,ABB0233,ABB0232,PHBMMYKL,#003B70,True
+ABMB,Alliance Bank Malaysia Berhad,Alliance Online,commercial,False,ABMB0212,ABMB0213,MFBBMYKL,#004B87,True
+OCBC,OCBC Bank (Malaysia) Berhad,OCBC Online,commercial,False,OCBC0229,OCBC0229,OCBCMYKL,#DA291C,True
+UOB,United Overseas Bank (Malaysia) Bhd,UOB Personal,commercial,False,UOB0226,UOB0228,UOVBMYKL,#00377B,True
+SCB,Standard Chartered Bank Malaysia Berhad,Standard Chartered,commercial,False,SCB0216,SCB0215,SCBLMYKX,#0072AA,True
+HSBC,HSBC Bank Malaysia Berhad,HSBC Online,commercial,False,HSBC0223,HSBC0223,HBMBMYKL,#DB0011,True
+KFH,Kuwait Finance House (Malaysia) Berhad,KFH Online,islamic,True,KFH0346,KFH0346,KFHOMYKL,#008751,True
+AGRO,Bank Pertanian Malaysia Berhad (Agrobank),AGROnet,islamic,True,AGRO01,AGRO02,AGOBMYKL,#D9272E,True
+MBSB,MBSB Bank Berhad,MBSB Bank,islamic,True,,,AFBQMYKL,#003366,True
+CBP,Koperasi Co-opbank Pertama Malaysia Berhad,Co-opbank Pertama,islamic,True,,,COOPMYK1,#006837,True
+ALRAJHI,Al Rajhi Banking & Investment Corporation (Malaysia) Berhad,Al Rajhi Bank,islamic,True,,,RJHIMYKL,#004B8D,True
+BOC,Bank of China (Malaysia) Berhad,Bank of China,commercial,False,BOCM01,,BKCHMYKL,#B81C22,True
+GXB,GX Bank Berhad,GXBank,digital_bank,False,,,GXSPMYKL,#5C2D91,True
+AEONB,AEON Bank (M) Berhad,AEON Bank,digital_bank,True,,,ACDBMYK2,#B31E8D,True
+BOOSTB,Boost Bank Berhad,Boost Bank,digital_bank,False,,,BOBEMYK2,#EA0029,True
+KAFB,KAF Digital Bank Berhad,KAF Digital Bank,digital_bank,True,,,KAFBMYK2,#004F32,True
+RYTB,YTL Digital Bank Berhad,Ryt Bank,digital_bank,False,,,SCCHMYKL,#0A2540,True
+TNGD,TNG Digital Sdn Bhd,Touch 'n Go eWallet,ewallet,False,,,TNGDMYNB,#005EB8,True
+BOOSTW,Axiata Digital eCode Sdn Bhd,Boost eWallet,ewallet,False,,,BOSTMYNB,#EA0029,True
+BIGPAY,BigPay Malaysia Sdn Bhd,BigPay,ewallet,False,,,BGPYMYNB,#00A8E8,True
+SHOPEEPAY,ShopeePay Malaysia Sdn Bhd,ShopeePay,ewallet,False,,,ARPYMYNB,#EE4D2D,True
+GRABPAY,GPay Network (M) Sdn Bhd,GrabPay,ewallet,False,,,GPAYMYNB,#00B14F,True
+SETEL,Setel Ventures Sdn Bhd,Setel,ewallet,False,,,SETLMYNB,#00A19C,True
+MERCHANTRADE,Merchantrade Asia Sdn Bhd,Merchantrade Money,ewallet,False,,,MRCHMYNB,#E30613,True
+WISE,Wise Payments Malaysia Sdn Bhd,Wise,ewallet,False,,,TRWIMYNB,#9FE870,True

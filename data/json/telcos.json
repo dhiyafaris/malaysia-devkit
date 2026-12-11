@@ -1,0 +1,206 @@
+[
+  {
+    "id": "maxis",
+    "name": "Maxis Berhad",
+    "brand": "Maxis / Hotlink",
+    "type": "mno",
+    "prefixes": [
+      "012",
+      "017",
+      "014-2",
+      "011-12",
+      "011-16",
+      "011-17",
+      "011-21",
+      "011-23",
+      "011-36",
+      "011-37",
+      "011-39",
+      "011-60",
+      "011-61",
+      "011-62"
+    ],
+    "brand_color": "#40B449"
+  },
+  {
+    "id": "celcomdigi",
+    "name": "CelcomDigi Berhad",
+    "brand": "CelcomDigi / Xpax",
+    "type": "mno",
+    "prefixes": [
+      "013",
+      "019",
+      "010",
+      "016",
+      "014-3",
+      "014-6",
+      "014-9",
+      "011-10",
+      "011-14",
+      "011-15",
+      "011-19",
+      "011-24",
+      "011-25",
+      "011-26",
+      "011-29",
+      "011-31",
+      "011-33"
+    ],
+    "brand_color": "#0055B8"
+  },
+  {
+    "id": "umobile",
+    "name": "U Mobile Sdn Bhd",
+    "brand": "U Mobile",
+    "type": "mno",
+    "prefixes": [
+      "018",
+      "011-11",
+      "011-27",
+      "011-28",
+      "011-34",
+      "011-35",
+      "011-38",
+      "011-63",
+      "011-64",
+      "011-65",
+      "011-69"
+    ],
+    "brand_color": "#F36F21"
+  },
+  {
+    "id": "unifi_mobile",
+    "name": "TM Technology Services Sdn Bhd",
+    "brand": "Unifi Mobile",
+    "type": "mno",
+    "prefixes": [
+      "011-10",
+      "011-13",
+      "011-20",
+      "011-32",
+      "011-56",
+      "011-57",
+      "011-58",
+      "011-59"
+    ],
+    "brand_color": "#FF6A00"
+  },
+  {
+    "id": "yes",
+    "name": "YTL Communications Sdn Bhd",
+    "brand": "Yes 5G",
+    "type": "mno",
+    "prefixes": [
+      "018-2",
+      "018-3",
+      "011-18",
+      "011-53",
+      "011-54",
+      "011-55"
+    ],
+    "brand_color": "#E6007E"
+  },
+  {
+    "id": "tunetalk",
+    "name": "Tune Talk Sdn Bhd",
+    "brand": "Tune Talk",
+    "type": "mvno",
+    "prefixes": [
+      "010-5",
+      "010-7",
+      "010-8",
+      "011-18",
+      "011-51",
+      "011-52"
+    ],
+    "brand_color": "#ED1C24"
+  },
+  {
+    "id": "redone",
+    "name": "redONE Network Sdn Bhd",
+    "brand": "redONE",
+    "type": "mvno",
+    "prefixes": [
+      "011-10",
+      "011-55"
+    ],
+    "brand_color": "#D71920"
+  },
+  {
+    "id": "onexox",
+    "name": "XOX Com Sdn Bhd",
+    "brand": "ONEXOX",
+    "type": "mvno",
+    "prefixes": [
+      "010-3",
+      "010-8",
+      "011-13",
+      "011-20",
+      "011-32",
+      "011-56"
+    ],
+    "brand_color": "#8DC63F"
+  },
+  {
+    "id": "yoodo",
+    "name": "CelcomDigi (Digital Brand)",
+    "brand": "Yoodo (Legacy)",
+    "type": "mvno",
+    "prefixes": [
+      "011-54"
+    ],
+    "brand_color": "#00AEEF"
+  },
+  {
+    "id": "tonewow",
+    "name": "Tone Wow Sdn Bhd",
+    "brand": "Tone Wow",
+    "type": "mvno",
+    "prefixes": [
+      "010-5",
+      "011-59"
+    ],
+    "brand_color": "#F7941D"
+  },
+  {
+    "id": "halo_telco",
+    "name": "Winner Dynasty Group",
+    "brand": "Halo Telco",
+    "type": "mvno",
+    "prefixes": [
+      "010-5",
+      "011-51"
+    ],
+    "brand_color": "#E31E24"
+  },
+  {
+    "id": "beone",
+    "name": "BeONE Network Sdn Bhd",
+    "brand": "BeONE Prepaid",
+    "type": "mvno",
+    "prefixes": [
+      "011-55"
+    ],
+    "brand_color": "#E51937"
+  },
+  {
+    "id": "speakout",
+    "name": "Pavo Communications Sdn Bhd",
+    "brand": "SpeakOUT / Mcalls",
+    "type": "mvno",
+    "prefixes": [
+      "011-38"
+    ],
+    "brand_color": "#0099CC"
+  },
+  {
+    "id": "merchantrade",
+    "name": "Merchantrade Asia Sdn Bhd",
+    "brand": "Valyou / Merchantrade",
+    "type": "mvno",
+    "prefixes": [
+      "011-38"
+    ],
+    "brand_color": "#0033A0"
+  }
+]

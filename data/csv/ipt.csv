@@ -1,0 +1,107 @@
+code,name,category,city,state_id
+UM,Universiti Malaya,public_university,Kuala Lumpur,14
+UKM,Universiti Kebangsaan Malaysia,public_university,Bangi,10
+USM,Universiti Sains Malaysia,public_university,Gelugor,07
+UPM,Universiti Putra Malaysia,public_university,Serdang,10
+UTM,Universiti Teknologi Malaysia,public_university,Skudai,01
+UiTM,Universiti Teknologi MARA,public_university,Shah Alam,10
+UIAM,Universiti Islam Antarabangsa Malaysia (IIUM),public_university,Gombak,10
+UUM,Universiti Utara Malaysia,public_university,Sintok,02
+UNIMAS,Universiti Malaysia Sarawak,public_university,Kota Samarahan,13
+UMS,Universiti Malaysia Sabah,public_university,Kota Kinabalu,12
+UPSI,Universiti Pendidikan Sultan Idris,public_university,Tanjong Malim,08
+USIM,Universiti Sains Islam Malaysia,public_university,Nilai,05
+UMT,Universiti Malaysia Terengganu,public_university,Kuala Nerus,11
+UTHM,Universiti Tun Hussein Onn Malaysia,public_university,Parit Raja,01
+UTeM,Universiti Teknikal Malaysia Melaka,public_university,Durian Tunggal,04
+UMPSA,Universiti Malaysia Pahang Al-Sultan Abdullah,public_university,Gambang,06
+UniMAP,Universiti Malaysia Perlis,public_university,Arau,09
+UniSZA,Universiti Sultan Zainal Abidin,public_university,Kuala Nerus,11
+UMK,Universiti Malaysia Kelantan,public_university,Bachok,03
+UPNM,Universiti Pertahanan Nasional Malaysia,public_university,Sungai Besi,14
+PUO,Politeknik Ungku Omar,polytechnic,Ipoh,08
+PSA,Politeknik Sultan Salahuddin Abdul Aziz Shah,polytechnic,Shah Alam,10
+PIS,Politeknik Ibrahim Sultan,polytechnic,Pasir Gudang,01
+POLISAS,Politeknik Sultan Haji Ahmad Shah,polytechnic,Kuantan,06
+POLIMAS,Politeknik Sultan Abdul Halim Mu'adzam Shah,polytechnic,Jitra,02
+PKB,Politeknik Kota Bharu,polytechnic,Ketereh,03
+PKS,Politeknik Kuching Sarawak,polytechnic,Kuching,13
+PPD,Politeknik Port Dickson,polytechnic,Port Dickson,05
+PKK,Politeknik Kota Kinabalu,polytechnic,Kota Kinabalu,12
+PSAS,Politeknik Sultan Azlan Shah,polytechnic,Behrang,08
+PSP,Politeknik Seberang Perai,polytechnic,Permatang Pauh,07
+PMK,Politeknik Melaka,polytechnic,Melaka,04
+PKT,Politeknik Kuala Terengganu,polytechnic,Kuala Terengganu,11
+PSMZA,Politeknik Sultan Mizan Zainal Abidin,polytechnic,Dungun,11
+PMM,Politeknik Merlimau,polytechnic,Merlimau,04
+PTSB,Politeknik Tuanku Sultanah Bahiyah,polytechnic,Kulim,02
+PSIS,Politeknik Sultan Idris Shah,polytechnic,Sungai Air Tawar,10
+PTSS,Politeknik Tuanku Syed Sirajuddin,polytechnic,Arau,09
+PMS,Politeknik Muadzam Shah,polytechnic,Muadzam Shah,06
+PMU,Politeknik Mukah,polytechnic,Mukah,13
+PBU,Politeknik Balik Pulau,polytechnic,Balik Pulau,07
+PJK,Politeknik Jeli,polytechnic,Jeli,03
+PNS,Politeknik Nilai,polytechnic,Bandar Enstek,05
+PBS,Politeknik Banting,polytechnic,Banting,10
+PMJ,Politeknik Mersing,polytechnic,Mersing,01
+PHT,Politeknik Hulu Terengganu,polytechnic,Kuala Berang,11
+PSS,Politeknik Sandakan,polytechnic,Sandakan,12
+PMKL,Politeknik METrO Kuala Lumpur,polytechnic,Setiawangsa,14
+PMKU,Politeknik METrO Kuantan,polytechnic,Kuantan,06
+PMJB,Politeknik METrO Johor Bahru,polytechnic,Johor Bahru,01
+PMBS,Politeknik METrO Betong Sarawak,polytechnic,Betong,13
+PMTG,Politeknik METrO Tasek Gelugor,polytechnic,Tasek Gelugor,07
+PTS,Politeknik Tawau,polytechnic,Tawau,12
+PTSN,Politeknik Tun Syed Nasir Syed Ismail,polytechnic,Pagoh,01
+PBT,Politeknik Besut,polytechnic,Besut,11
+PBD,Politeknik Bagan Datuk,polytechnic,Bagan Datuk,08
+MMU,Multimedia University,private_university,Cyberjaya,10
+UNITEN,Universiti Tenaga Nasional,private_university,Kajang,10
+UTP,Universiti Teknologi PETRONAS,private_university,Seri Iskandar,08
+UniKL,Universiti Kuala Lumpur,private_university,Kuala Lumpur,14
+TARUMT,Tunku Abdul Rahman University of Management and Technology,private_university,Setapak,14
+UTAR,Universiti Tunku Abdul Rahman,private_university,Kampar,08
+SUNWAY,Sunway University,private_university,Subang Jaya,10
+TAYLORS,Taylor's University,private_university,Subang Jaya,10
+MONASH,Monash University Malaysia,private_university,Subang Jaya,10
+UNM,University of Nottingham Malaysia,private_university,Semenyih,10
+APU,Asia Pacific University of Technology & Innovation,private_university,Bukit Jalil,14
+UCSI,UCSI University,private_university,Cheras,14
+MSU,Management and Science University,private_university,Shah Alam,10
+INTI,INTI International University,private_university,Nilai,05
+IMU,IMU University (International Medical University),private_university,Bukit Jalil,14
+HELP,HELP University,private_university,Kuala Lumpur,14
+SEGi,SEGi University,private_university,Kota Damansara,10
+MAHSA,MAHSA University,private_university,Jenjarom,10
+UNISEL,Universiti Selangor,private_university,Shah Alam,10
+UIS,Universiti Islam Selangor,private_university,Kajang,10
+UNISHAMS,Universiti Islam Antarabangsa Sultan Abdul Halim Mu'adzam Shah,private_university,Kuala Ketil,02
+USAS,Universiti Sultan Azlan Shah,private_university,Kuala Kangsar,08
+UniPSAS,Universiti Islam Pahang Sultan Ahmad Shah,private_university,Kuantan,06
+UNIMEL,Universiti Melaka,private_university,Kuala Sungai Baru,04
+OUM,Open University Malaysia,private_university,Kelana Jaya,10
+WOU,Wawasan Open University,private_university,George Town,07
+AeU,Asia e University,private_university,Subang Jaya,10
+LIMKOKWING,Limkokwing University of Creative Technology,private_university,Cyberjaya,10
+CURTIN,Curtin University Malaysia,private_university,Miri,13
+SWINBURNE,Swinburne University of Technology Sarawak Campus,private_university,Kuching,13
+HWUM,Heriot-Watt University Malaysia,private_university,Putrajaya,16
+USM_S,University of Southampton Malaysia,private_university,Iskandar Puteri,01
+NUMed,Newcastle University Medicine Malaysia,private_university,Iskandar Puteri,01
+XMU,Xiamen University Malaysia,private_university,Sepang,10
+UOC,University of Cyberjaya,private_university,Cyberjaya,10
+MUST,Malaysia University of Science and Technology,private_university,Petaling Jaya,10
+IUKL,Infrastructure University Kuala Lumpur,private_university,Kajang,10
+UNITAR,UNITAR International University,private_university,Petaling Jaya,10
+AIU,Albukhary International University,private_university,Alor Setar,02
+DRB_HICOM,DRB-HICOM University of Automotive Malaysia,private_university,Pekan,06
+UOW,University of Wollongong Malaysia,private_university,Shah Alam,10
+BERJAYA,BERJAYA University College,private_university,Kuala Lumpur,14
+NEW_ERA,New Era University College,private_university,Kajang,10
+SOUTHERN,Southern University College,private_university,Skudai,01
+HAN_CHIANG,Han Chiang University College of Communication,private_university,George Town,07
+TATIUC,University College TATI,private_university,Kemaman,11
+UCYP,University College of Yayasan Pahang,private_university,Kuantan,06
+UCTS,University of Technology Sarawak,private_university,Sibu,13
+UCSF,University College Sabah Foundation,private_university,Kota Kinabalu,12
+INCEIF,INCEIF University,private_university,Kuala Lumpur,14

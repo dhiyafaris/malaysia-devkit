@@ -1,0 +1,744 @@
+[
+  {
+    "code": "UM",
+    "name": "Universiti Malaya",
+    "category": "public_university",
+    "city": "Kuala Lumpur",
+    "state_id": "14"
+  },
+  {
+    "code": "UKM",
+    "name": "Universiti Kebangsaan Malaysia",
+    "category": "public_university",
+    "city": "Bangi",
+    "state_id": "10"
+  },
+  {
+    "code": "USM",
+    "name": "Universiti Sains Malaysia",
+    "category": "public_university",
+    "city": "Gelugor",
+    "state_id": "07"
+  },
+  {
+    "code": "UPM",
+    "name": "Universiti Putra Malaysia",
+    "category": "public_university",
+    "city": "Serdang",
+    "state_id": "10"
+  },
+  {
+    "code": "UTM",
+    "name": "Universiti Teknologi Malaysia",
+    "category": "public_university",
+    "city": "Skudai",
+    "state_id": "01"
+  },
+  {
+    "code": "UiTM",
+    "name": "Universiti Teknologi MARA",
+    "category": "public_university",
+    "city": "Shah Alam",
+    "state_id": "10"
+  },
+  {
+    "code": "UIAM",
+    "name": "Universiti Islam Antarabangsa Malaysia (IIUM)",
+    "category": "public_university",
+    "city": "Gombak",
+    "state_id": "10"
+  },
+  {
+    "code": "UUM",
+    "name": "Universiti Utara Malaysia",
+    "category": "public_university",
+    "city": "Sintok",
+    "state_id": "02"
+  },
+  {
+    "code": "UNIMAS",
+    "name": "Universiti Malaysia Sarawak",
+    "category": "public_university",
+    "city": "Kota Samarahan",
+    "state_id": "13"
+  },
+  {
+    "code": "UMS",
+    "name": "Universiti Malaysia Sabah",
+    "category": "public_university",
+    "city": "Kota Kinabalu",
+    "state_id": "12"
+  },
+  {
+    "code": "UPSI",
+    "name": "Universiti Pendidikan Sultan Idris",
+    "category": "public_university",
+    "city": "Tanjong Malim",
+    "state_id": "08"
+  },
+  {
+    "code": "USIM",
+    "name": "Universiti Sains Islam Malaysia",
+    "category": "public_university",
+    "city": "Nilai",
+    "state_id": "05"
+  },
+  {
+    "code": "UMT",
+    "name": "Universiti Malaysia Terengganu",
+    "category": "public_university",
+    "city": "Kuala Nerus",
+    "state_id": "11"
+  },
+  {
+    "code": "UTHM",
+    "name": "Universiti Tun Hussein Onn Malaysia",
+    "category": "public_university",
+    "city": "Parit Raja",
+    "state_id": "01"
+  },
+  {
+    "code": "UTeM",
+    "name": "Universiti Teknikal Malaysia Melaka",
+    "category": "public_university",
+    "city": "Durian Tunggal",
+    "state_id": "04"
+  },
+  {
+    "code": "UMPSA",
+    "name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+    "category": "public_university",
+    "city": "Gambang",
+    "state_id": "06"
+  },
+  {
+    "code": "UniMAP",
+    "name": "Universiti Malaysia Perlis",
+    "category": "public_university",
+    "city": "Arau",
+    "state_id": "09"
+  },
+  {
+    "code": "UniSZA",
+    "name": "Universiti Sultan Zainal Abidin",
+    "category": "public_university",
+    "city": "Kuala Nerus",
+    "state_id": "11"
+  },
+  {
+    "code": "UMK",
+    "name": "Universiti Malaysia Kelantan",
+    "category": "public_university",
+    "city": "Bachok",
+    "state_id": "03"
+  },
+  {
+    "code": "UPNM",
+    "name": "Universiti Pertahanan Nasional Malaysia",
+    "category": "public_university",
+    "city": "Sungai Besi",
+    "state_id": "14"
+  },
+  {
+    "code": "PUO",
+    "name": "Politeknik Ungku Omar",
+    "category": "polytechnic",
+    "city": "Ipoh",
+    "state_id": "08"
+  },
+  {
+    "code": "PSA",
+    "name": "Politeknik Sultan Salahuddin Abdul Aziz Shah",
+    "category": "polytechnic",
+    "city": "Shah Alam",
+    "state_id": "10"
+  },
+  {
+    "code": "PIS",
+    "name": "Politeknik Ibrahim Sultan",
+    "category": "polytechnic",
+    "city": "Pasir Gudang",
+    "state_id": "01"
+  },
+  {
+    "code": "POLISAS",
+    "name": "Politeknik Sultan Haji Ahmad Shah",
+    "category": "polytechnic",
+    "city": "Kuantan",
+    "state_id": "06"
+  },
+  {
+    "code": "POLIMAS",
+    "name": "Politeknik Sultan Abdul Halim Mu'adzam Shah",
+    "category": "polytechnic",
+    "city": "Jitra",
+    "state_id": "02"
+  },
+  {
+    "code": "PKB",
+    "name": "Politeknik Kota Bharu",
+    "category": "polytechnic",
+    "city": "Ketereh",
+    "state_id": "03"
+  },
+  {
+    "code": "PKS",
+    "name": "Politeknik Kuching Sarawak",
+    "category": "polytechnic",
+    "city": "Kuching",
+    "state_id": "13"
+  },
+  {
+    "code": "PPD",
+    "name": "Politeknik Port Dickson",
+    "category": "polytechnic",
+    "city": "Port Dickson",
+    "state_id": "05"
+  },
+  {
+    "code": "PKK",
+    "name": "Politeknik Kota Kinabalu",
+    "category": "polytechnic",
+    "city": "Kota Kinabalu",
+    "state_id": "12"
+  },
+  {
+    "code": "PSAS",
+    "name": "Politeknik Sultan Azlan Shah",
+    "category": "polytechnic",
+    "city": "Behrang",
+    "state_id": "08"
+  },
+  {
+    "code": "PSP",
+    "name": "Politeknik Seberang Perai",
+    "category": "polytechnic",
+    "city": "Permatang Pauh",
+    "state_id": "07"
+  },
+  {
+    "code": "PMK",
+    "name": "Politeknik Melaka",
+    "category": "polytechnic",
+    "city": "Melaka",
+    "state_id": "04"
+  },
+  {
+    "code": "PKT",
+    "name": "Politeknik Kuala Terengganu",
+    "category": "polytechnic",
+    "city": "Kuala Terengganu",
+    "state_id": "11"
+  },
+  {
+    "code": "PSMZA",
+    "name": "Politeknik Sultan Mizan Zainal Abidin",
+    "category": "polytechnic",
+    "city": "Dungun",
+    "state_id": "11"
+  },
+  {
+    "code": "PMM",
+    "name": "Politeknik Merlimau",
+    "category": "polytechnic",
+    "city": "Merlimau",
+    "state_id": "04"
+  },
+  {
+    "code": "PTSB",
+    "name": "Politeknik Tuanku Sultanah Bahiyah",
+    "category": "polytechnic",
+    "city": "Kulim",
+    "state_id": "02"
+  },
+  {
+    "code": "PSIS",
+    "name": "Politeknik Sultan Idris Shah",
+    "category": "polytechnic",
+    "city": "Sungai Air Tawar",
+    "state_id": "10"
+  },
+  {
+    "code": "PTSS",
+    "name": "Politeknik Tuanku Syed Sirajuddin",
+    "category": "polytechnic",
+    "city": "Arau",
+    "state_id": "09"
+  },
+  {
+    "code": "PMS",
+    "name": "Politeknik Muadzam Shah",
+    "category": "polytechnic",
+    "city": "Muadzam Shah",
+    "state_id": "06"
+  },
+  {
+    "code": "PMU",
+    "name": "Politeknik Mukah",
+    "category": "polytechnic",
+    "city": "Mukah",
+    "state_id": "13"
+  },
+  {
+    "code": "PBU",
+    "name": "Politeknik Balik Pulau",
+    "category": "polytechnic",
+    "city": "Balik Pulau",
+    "state_id": "07"
+  },
+  {
+    "code": "PJK",
+    "name": "Politeknik Jeli",
+    "category": "polytechnic",
+    "city": "Jeli",
+    "state_id": "03"
+  },
+  {
+    "code": "PNS",
+    "name": "Politeknik Nilai",
+    "category": "polytechnic",
+    "city": "Bandar Enstek",
+    "state_id": "05"
+  },
+  {
+    "code": "PBS",
+    "name": "Politeknik Banting",
+    "category": "polytechnic",
+    "city": "Banting",
+    "state_id": "10"
+  },
+  {
+    "code": "PMJ",
+    "name": "Politeknik Mersing",
+    "category": "polytechnic",
+    "city": "Mersing",
+    "state_id": "01"
+  },
+  {
+    "code": "PHT",
+    "name": "Politeknik Hulu Terengganu",
+    "category": "polytechnic",
+    "city": "Kuala Berang",
+    "state_id": "11"
+  },
+  {
+    "code": "PSS",
+    "name": "Politeknik Sandakan",
+    "category": "polytechnic",
+    "city": "Sandakan",
+    "state_id": "12"
+  },
+  {
+    "code": "PMKL",
+    "name": "Politeknik METrO Kuala Lumpur",
+    "category": "polytechnic",
+    "city": "Setiawangsa",
+    "state_id": "14"
+  },
+  {
+    "code": "PMKU",
+    "name": "Politeknik METrO Kuantan",
+    "category": "polytechnic",
+    "city": "Kuantan",
+    "state_id": "06"
+  },
+  {
+    "code": "PMJB",
+    "name": "Politeknik METrO Johor Bahru",
+    "category": "polytechnic",
+    "city": "Johor Bahru",
+    "state_id": "01"
+  },
+  {
+    "code": "PMBS",
+    "name": "Politeknik METrO Betong Sarawak",
+    "category": "polytechnic",
+    "city": "Betong",
+    "state_id": "13"
+  },
+  {
+    "code": "PMTG",
+    "name": "Politeknik METrO Tasek Gelugor",
+    "category": "polytechnic",
+    "city": "Tasek Gelugor",
+    "state_id": "07"
+  },
+  {
+    "code": "PTS",
+    "name": "Politeknik Tawau",
+    "category": "polytechnic",
+    "city": "Tawau",
+    "state_id": "12"
+  },
+  {
+    "code": "PTSN",
+    "name": "Politeknik Tun Syed Nasir Syed Ismail",
+    "category": "polytechnic",
+    "city": "Pagoh",
+    "state_id": "01"
+  },
+  {
+    "code": "PBT",
+    "name": "Politeknik Besut",
+    "category": "polytechnic",
+    "city": "Besut",
+    "state_id": "11"
+  },
+  {
+    "code": "PBD",
+    "name": "Politeknik Bagan Datuk",
+    "category": "polytechnic",
+    "city": "Bagan Datuk",
+    "state_id": "08"
+  },
+  {
+    "code": "MMU",
+    "name": "Multimedia University",
+    "category": "private_university",
+    "city": "Cyberjaya",
+    "state_id": "10"
+  },
+  {
+    "code": "UNITEN",
+    "name": "Universiti Tenaga Nasional",
+    "category": "private_university",
+    "city": "Kajang",
+    "state_id": "10"
+  },
+  {
+    "code": "UTP",
+    "name": "Universiti Teknologi PETRONAS",
+    "category": "private_university",
+    "city": "Seri Iskandar",
+    "state_id": "08"
+  },
+  {
+    "code": "UniKL",
+    "name": "Universiti Kuala Lumpur",
+    "category": "private_university",
+    "city": "Kuala Lumpur",
+    "state_id": "14"
+  },
+  {
+    "code": "TARUMT",
+    "name": "Tunku Abdul Rahman University of Management and Technology",
+    "category": "private_university",
+    "city": "Setapak",
+    "state_id": "14"
+  },
+  {
+    "code": "UTAR",
+    "name": "Universiti Tunku Abdul Rahman",
+    "category": "private_university",
+    "city": "Kampar",
+    "state_id": "08"
+  },
+  {
+    "code": "SUNWAY",
+    "name": "Sunway University",
+    "category": "private_university",
+    "city": "Subang Jaya",
+    "state_id": "10"
+  },
+  {
+    "code": "TAYLORS",
+    "name": "Taylor's University",
+    "category": "private_university",
+    "city": "Subang Jaya",
+    "state_id": "10"
+  },
+  {
+    "code": "MONASH",
+    "name": "Monash University Malaysia",
+    "category": "private_university",
+    "city": "Subang Jaya",
+    "state_id": "10"
+  },
+  {
+    "code": "UNM",
+    "name": "University of Nottingham Malaysia",
+    "category": "private_university",
+    "city": "Semenyih",
+    "state_id": "10"
+  },
+  {
+    "code": "APU",
+    "name": "Asia Pacific University of Technology & Innovation",
+    "category": "private_university",
+    "city": "Bukit Jalil",
+    "state_id": "14"
+  },
+  {
+    "code": "UCSI",
+    "name": "UCSI University",
+    "category": "private_university",
+    "city": "Cheras",
+    "state_id": "14"
+  },
+  {
+    "code": "MSU",
+    "name": "Management and Science University",
+    "category": "private_university",
+    "city": "Shah Alam",
+    "state_id": "10"
+  },
+  {
+    "code": "INTI",
+    "name": "INTI International University",
+    "category": "private_university",
+    "city": "Nilai",
+    "state_id": "05"
+  },
+  {
+    "code": "IMU",
+    "name": "IMU University (International Medical University)",
+    "category": "private_university",
+    "city": "Bukit Jalil",
+    "state_id": "14"
+  },
+  {
+    "code": "HELP",
+    "name": "HELP University",
+    "category": "private_university",
+    "city": "Kuala Lumpur",
+    "state_id": "14"
+  },
+  {
+    "code": "SEGi",
+    "name": "SEGi University",
+    "category": "private_university",
+    "city": "Kota Damansara",
+    "state_id": "10"
+  },
+  {
+    "code": "MAHSA",
+    "name": "MAHSA University",
+    "category": "private_university",
+    "city": "Jenjarom",
+    "state_id": "10"
+  },
+  {
+    "code": "UNISEL",
+    "name": "Universiti Selangor",
+    "category": "private_university",
+    "city": "Shah Alam",
+    "state_id": "10"
+  },
+  {
+    "code": "UIS",
+    "name": "Universiti Islam Selangor",
+    "category": "private_university",
+    "city": "Kajang",
+    "state_id": "10"
+  },
+  {
+    "code": "UNISHAMS",
+    "name": "Universiti Islam Antarabangsa Sultan Abdul Halim Mu'adzam Shah",
+    "category": "private_university",
+    "city": "Kuala Ketil",
+    "state_id": "02"
+  },
+  {
+    "code": "USAS",
+    "name": "Universiti Sultan Azlan Shah",
+    "category": "private_university",
+    "city": "Kuala Kangsar",
+    "state_id": "08"
+  },
+  {
+    "code": "UniPSAS",
+    "name": "Universiti Islam Pahang Sultan Ahmad Shah",
+    "category": "private_university",
+    "city": "Kuantan",
+    "state_id": "06"
+  },
+  {
+    "code": "UNIMEL",
+    "name": "Universiti Melaka",
+    "category": "private_university",
+    "city": "Kuala Sungai Baru",
+    "state_id": "04"
+  },
+  {
+    "code": "OUM",
+    "name": "Open University Malaysia",
+    "category": "private_university",
+    "city": "Kelana Jaya",
+    "state_id": "10"
+  },
+  {
+    "code": "WOU",
+    "name": "Wawasan Open University",
+    "category": "private_university",
+    "city": "George Town",
+    "state_id": "07"
+  },
+  {
+    "code": "AeU",
+    "name": "Asia e University",
+    "category": "private_university",
+    "city": "Subang Jaya",
+    "state_id": "10"
+  },
+  {
+    "code": "LIMKOKWING",
+    "name": "Limkokwing University of Creative Technology",
+    "category": "private_university",
+    "city": "Cyberjaya",
+    "state_id": "10"
+  },
+  {
+    "code": "CURTIN",
+    "name": "Curtin University Malaysia",
+    "category": "private_university",
+    "city": "Miri",
+    "state_id": "13"
+  },
+  {
+    "code": "SWINBURNE",
+    "name": "Swinburne University of Technology Sarawak Campus",
+    "category": "private_university",
+    "city": "Kuching",
+    "state_id": "13"
+  },
+  {
+    "code": "HWUM",
+    "name": "Heriot-Watt University Malaysia",
+    "category": "private_university",
+    "city": "Putrajaya",
+    "state_id": "16"
+  },
+  {
+    "code": "USM_S",
+    "name": "University of Southampton Malaysia",
+    "category": "private_university",
+    "city": "Iskandar Puteri",
+    "state_id": "01"
+  },
+  {
+    "code": "NUMed",
+    "name": "Newcastle University Medicine Malaysia",
+    "category": "private_university",
+    "city": "Iskandar Puteri",
+    "state_id": "01"
+  },
+  {
+    "code": "XMU",
+    "name": "Xiamen University Malaysia",
+    "category": "private_university",
+    "city": "Sepang",
+    "state_id": "10"
+  },
+  {
+    "code": "UOC",
+    "name": "University of Cyberjaya",
+    "category": "private_university",
+    "city": "Cyberjaya",
+    "state_id": "10"
+  },
+  {
+    "code": "MUST",
+    "name": "Malaysia University of Science and Technology",
+    "category": "private_university",
+    "city": "Petaling Jaya",
+    "state_id": "10"
+  },
+  {
+    "code": "IUKL",
+    "name": "Infrastructure University Kuala Lumpur",
+    "category": "private_university",
+    "city": "Kajang",
+    "state_id": "10"
+  },
+  {
+    "code": "UNITAR",
+    "name": "UNITAR International University",
+    "category": "private_university",
+    "city": "Petaling Jaya",
+    "state_id": "10"
+  },
+  {
+    "code": "AIU",
+    "name": "Albukhary International University",
+    "category": "private_university",
+    "city": "Alor Setar",
+    "state_id": "02"
+  },
+  {
+    "code": "DRB_HICOM",
+    "name": "DRB-HICOM University of Automotive Malaysia",
+    "category": "private_university",
+    "city": "Pekan",
+    "state_id": "06"
+  },
+  {
+    "code": "UOW",
+    "name": "University of Wollongong Malaysia",
+    "category": "private_university",
+    "city": "Shah Alam",
+    "state_id": "10"
+  },
+  {
+    "code": "BERJAYA",
+    "name": "BERJAYA University College",
+    "category": "private_university",
+    "city": "Kuala Lumpur",
+    "state_id": "14"
+  },
+  {
+    "code": "NEW_ERA",
+    "name": "New Era University College",
+    "category": "private_university",
+    "city": "Kajang",
+    "state_id": "10"
+  },
+  {
+    "code": "SOUTHERN",
+    "name": "Southern University College",
+    "category": "private_university",
+    "city": "Skudai",
+    "state_id": "01"
+  },
+  {
+    "code": "HAN_CHIANG",
+    "name": "Han Chiang University College of Communication",
+    "category": "private_university",
+    "city": "George Town",
+    "state_id": "07"
+  },
+  {
+    "code": "TATIUC",
+    "name": "University College TATI",
+    "category": "private_university",
+    "city": "Kemaman",
+    "state_id": "11"
+  },
+  {
+    "code": "UCYP",
+    "name": "University College of Yayasan Pahang",
+    "category": "private_university",
+    "city": "Kuantan",
+    "state_id": "06"
+  },
+  {
+    "code": "UCTS",
+    "name": "University of Technology Sarawak",
+    "category": "private_university",
+    "city": "Sibu",
+    "state_id": "13"
+  },
+  {
+    "code": "UCSF",
+    "name": "University College Sabah Foundation",
+    "category": "private_university",
+    "city": "Kota Kinabalu",
+    "state_id": "12"
+  },
+  {
+    "code": "INCEIF",
+    "name": "INCEIF University",
+    "category": "private_university",
+    "city": "Kuala Lumpur",
+    "state_id": "14"
+  }
+]
