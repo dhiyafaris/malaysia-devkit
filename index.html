@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Malaysia Devkit — Open Reference Data for Malaysian Web Developers</title>
+  <title>Malaysia Devkit v1.0.1 — Complete Reference Data for Malaysian Web Builders</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Barlow:wght@500;600;700&family=Sora:wght@700;800&display=swap" rel="stylesheet" />
@@ -86,16 +86,16 @@
     h1 {
       font-family: var(--font-display);
       font-weight: 800;
-      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-size: clamp(2.3rem, 5vw, 3.8rem);
       line-height: 1.04;
       letter-spacing: -0.03em;
       margin-bottom: 20px;
     }
 
     .hero-desc {
-      font-size: 18px;
+      font-size: 17px;
       color: var(--muted);
-      max-width: 58ch;
+      max-width: 60ch;
       margin-bottom: 28px;
     }
 
@@ -142,11 +142,11 @@
 
     .hero-meta {
       display: grid;
-      grid-template-rows: repeat(4, 1fr);
+      grid-template-rows: repeat(5, 1fr);
     }
 
     .meta-cell {
-      padding: 20px 24px;
+      padding: 16px 24px;
       border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
@@ -158,7 +158,7 @@
     .meta-num {
       font-family: var(--font-display);
       font-weight: 800;
-      font-size: 28px;
+      font-size: 26px;
       letter-spacing: -0.02em;
     }
 
@@ -174,7 +174,7 @@
     /* Section Header */
     .section-head {
       display: grid;
-      grid-template-columns: 80px 1fr;
+      grid-template-columns: 76px 1fr;
       border-bottom: 1px solid var(--border);
       background: var(--bg);
     }
@@ -192,14 +192,28 @@
 
     .section-title-wrap {
       padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
     h2 {
       font-family: var(--font-display);
       font-weight: 800;
-      font-size: 22px;
+      font-size: 20px;
       letter-spacing: -0.02em;
       text-transform: uppercase;
+    }
+
+    .section-sub {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
     }
 
     /* CDN & Downloads Grid */
@@ -210,30 +224,40 @@
     }
 
     .endpoint-card {
-      padding: 24px;
+      padding: 18px 24px;
       border-right: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
     }
 
     .endpoint-card:nth-child(2n) { border-right: none; }
-    .endpoint-card:nth-last-child(-n+2) { border-bottom: none; }
+    .endpoint-card:last-child { border-bottom: none; }
 
     .endpoint-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
+      gap: 8px;
     }
 
     .endpoint-name {
       font-family: var(--font-display);
       font-weight: 700;
-      font-size: 18px;
+      font-size: 16px;
+    }
+
+    .endpoint-count {
+      font-family: var(--font-label);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-left: 6px;
     }
 
     .format-links {
       display: flex;
-      gap: 8px;
+      gap: 6px;
       font-family: var(--font-label);
       font-weight: 700;
       font-size: 12px;
@@ -262,7 +286,7 @@
       flex: 1;
       border: none;
       background: transparent;
-      padding: 10px 12px;
+      padding: 9px 12px;
       font-family: var(--font-body);
       font-size: 13px;
       color: var(--ink);
@@ -287,7 +311,7 @@
       color: #FFFFFF;
     }
 
-    /* Interactive Explorer */
+    /* Interactive Explorer (Section 02) */
     .explorer-grid {
       display: grid;
       grid-template-columns: 1fr 1.4fr;
@@ -295,13 +319,13 @@
     }
 
     .explorer-controls {
-      padding: 28px 24px;
+      padding: 24px;
       border-right: 1px solid var(--border);
       background: var(--bg);
     }
 
     .field-group {
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     label {
@@ -316,11 +340,11 @@
 
     select, input[type="text"] {
       width: 100%;
-      padding: 12px 14px;
+      padding: 10px 14px;
       border: 1px solid var(--border);
       background: var(--surface);
       font-family: var(--font-body);
-      font-size: 15px;
+      font-size: 14px;
       color: var(--ink);
       outline: none;
     }
@@ -328,7 +352,7 @@
     .state-card {
       border: 1px solid var(--border);
       background: var(--surface);
-      padding: 18px;
+      padding: 16px;
     }
 
     .state-card-row {
@@ -342,27 +366,48 @@
     .state-card-row:last-child { border-bottom: none; }
 
     .explorer-results {
-      padding: 28px 24px;
-      max-height: 420px;
+      padding: 24px;
+      max-height: 430px;
       overflow-y: auto;
     }
 
-    /* Bank Directory */
-    .bank-toolbar {
-      padding: 20px 24px;
+    .sub-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    /* Aligned Toolbars */
+    .toolbar {
+      padding: 16px 24px;
       border-bottom: 1px solid var(--border);
       display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
       justify-content: space-between;
       align-items: center;
+      gap: 16px;
       background: var(--bg);
     }
 
-    .filter-pills {
+    .toolbar-left {
       display: flex;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 8px;
+    }
+
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .toolbar-select {
+      width: 210px;
+    }
+
+    .toolbar-search {
+      width: 260px;
     }
 
     .pill {
@@ -371,7 +416,7 @@
       font-size: 12px;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      padding: 8px 14px;
+      padding: 9px 14px;
       border: 1px solid var(--border);
       background: var(--surface);
       cursor: pointer;
@@ -382,8 +427,10 @@
       color: #FFFFFF;
     }
 
-    .bank-search {
-      max-width: 280px;
+    .scroll-table {
+      max-height: 440px;
+      overflow-y: auto;
+      border-bottom: 1px solid var(--border);
     }
 
     table {
@@ -402,10 +449,13 @@
       padding: 12px 16px;
       border-bottom: 1px solid var(--border);
       background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 1;
     }
 
     td {
-      padding: 12px 16px;
+      padding: 11px 16px;
       border-bottom: 1px solid #E2E2E2;
       vertical-align: middle;
     }
@@ -428,6 +478,7 @@
       padding: 2px 6px;
       border: 1px solid var(--border);
       display: inline-block;
+      background: var(--bg);
     }
 
     .code-pill {
@@ -435,6 +486,9 @@
       background: var(--bg);
       padding: 2px 6px;
       border: 1px solid #CCCCCC;
+      display: inline-block;
+      margin: 1px 2px 1px 0;
+      font-size: 13px;
     }
 
     /* Footer */
@@ -453,7 +507,7 @@
       font-weight: 700;
     }
 
-    @media (max-width: 820px) {
+    @media (max-width: 860px) {
       .hero, .endpoints-grid, .explorer-grid {
         grid-template-columns: 1fr;
       }
@@ -468,8 +522,16 @@
       .meta-cell:nth-child(odd) {
         border-right: 1px solid var(--border);
       }
-      .meta-cell:nth-last-child(-n+2) {
-        border-bottom: none;
+      .toolbar {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .toolbar-right {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .toolbar-select, .toolbar-search {
+        width: 100%;
       }
       .table-wrap { overflow-x: auto; }
     }
@@ -478,38 +540,42 @@
 <body>
   <div class="container">
     <header class="topbar">
-      <div>Malaysia Devkit // Open Reference Data</div>
-      <div><span class="badge-red">V1.0.0</span> &nbsp; CC BY 4.0 + APACHE 2.0</div>
+      <div>Malaysia Devkit // One-Stop Reference Data</div>
+      <div><span class="badge-red">V1.0.1</span> &nbsp; CC BY 4.0 + APACHE 2.0</div>
     </header>
 
     <section class="hero">
       <div class="hero-main">
-        <div class="hero-index">INDEX 00 — DEVELOPER REFERENCE KIT</div>
-        <h1>Clean Malaysian Data for Web Builders.</h1>
+        <div class="hero-index">INDEX 00 — COMPLETE DEVELOPER REFERENCE KIT</div>
+        <h1>Every Malaysian Dataset in One Repo.</h1>
         <p class="hero-desc">
-          Zero-bloat, structured datasets for Malaysian states, MyKad codes, postcodes, all 222 parliamentary constituencies, commercial banks, digital banks, and DuitNow e-wallets — ready in JSON, CSV, and SQLite.
+          Structured, developer-ready datasets covering all 16 states &amp; federal territories, 35 banks &amp; DuitNow e-wallets, core postcodes, 222 Parliament seats, 600 DUN seats, 155 local councils (PBT), MyKad birthplace codes, JPJ vehicle plates, 2026–2027 public holidays, 106 higher education institutions, and telco prefixes.
         </p>
         <div class="hero-actions">
-          <a id="githubLink" href="https://github.com" target="_blank" rel="noopener" class="btn btn-primary">View on GitHub</a>
-          <a href="data/sqlite/malaysia.sqlite" download class="btn btn-secondary">Download malaysia.sqlite</a>
+          <a id="githubLink" href="https://github.com/dhiyafaris/malaysia-devkit" target="_blank" rel="noopener" class="btn btn-primary">View on GitHub</a>
+          <a href="data/sqlite/malaysia.sqlite" download class="btn btn-secondary">Download malaysia.sqlite (11 Tables)</a>
         </div>
       </div>
       <div class="hero-meta">
         <div class="meta-cell">
-          <span class="meta-label">States & FT</span>
-          <span class="meta-num">16</span>
+          <span class="meta-label">Total Datasets</span>
+          <span class="meta-num">11</span>
         </div>
         <div class="meta-cell">
-          <span class="meta-label">Banks & Wallets</span>
+          <span class="meta-label">Total Records</span>
+          <span class="meta-num">1,492</span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label">Parliament &amp; DUN</span>
+          <span class="meta-num">222 / 600</span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label">Local Councils (PBT)</span>
+          <span class="meta-num">155</span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label">Banks &amp; Wallets</span>
           <span class="meta-num">35</span>
-        </div>
-        <div class="meta-cell">
-          <span class="meta-label">Core Postcodes</span>
-          <span class="meta-num" id="postcodeCount">118</span>
-        </div>
-        <div class="meta-cell">
-          <span class="meta-label">Parliament Seats</span>
-          <span class="meta-num">222</span>
         </div>
       </div>
     </section>
@@ -518,16 +584,18 @@
     <div class="section-head">
       <div class="section-num">01</div>
       <div class="section-title-wrap">
-        <h2>Static JSON Endpoints & Downloads</h2>
+        <h2>Static JSON CDN &amp; Multi-Format Downloads</h2>
+        <span class="section-sub">11 Modules · JSON / Minified / CSV</span>
       </div>
     </div>
     <section class="endpoints-grid" id="endpointsGrid"></section>
 
-    <!-- SECTION 02: LIVE STATE & POSTCODE EXPLORER -->
+    <!-- SECTION 02: STATES, POSTCODES & PBT -->
     <div class="section-head">
       <div class="section-num">02</div>
       <div class="section-title-wrap">
-        <h2>Live State, MyKad & Postcode Tester</h2>
+        <h2>States, Postcodes &amp; Local Councils (PBT)</h2>
+        <span class="section-sub">16 States &amp; FT · 118 Core Postcodes · 155 PBT</span>
       </div>
     </div>
     <section class="explorer-grid">
@@ -539,38 +607,36 @@
         <div class="state-card" id="stateDetails"></div>
       </div>
       <div class="explorer-results">
-        <table>
-          <thead>
-            <tr>
-              <th>Postcode</th>
-              <th>City</th>
-              <th>District</th>
-            </tr>
-          </thead>
-          <tbody id="postcodeTableBody"></tbody>
-        </table>
+        <div class="sub-tabs" id="stateSubTabs">
+          <button class="pill active" data-sub="postcodes">Core Postcodes</button>
+          <button class="pill" data-sub="pbt">Local Councils / PBT</button>
+        </div>
+        <div id="stateSubContent"></div>
       </div>
     </section>
 
-    <!-- SECTION 03: BANKS, DIGITAL BANKS & E-WALLETS -->
+    <!-- SECTION 03: BANKING & E-WALLETS -->
     <div class="section-head">
       <div class="section-num">03</div>
       <div class="section-title-wrap">
-        <h2>FPX, Digital Banks & DuitNow Directory</h2>
+        <h2>FPX, Digital Banks &amp; DuitNow Directory</h2>
+        <span class="section-sub">35 Financial Institutions &amp; E-Wallets</span>
       </div>
     </div>
     <section>
-      <div class="bank-toolbar">
-        <div class="filter-pills" id="bankFilters">
+      <div class="toolbar">
+        <div class="toolbar-left" id="bankFilters">
           <button class="pill active" data-cat="all">All (35)</button>
           <button class="pill" data-cat="commercial">Commercial</button>
           <button class="pill" data-cat="islamic">Islamic</button>
           <button class="pill" data-cat="digital_bank">Digital Banks (5)</button>
           <button class="pill" data-cat="ewallet">E-Wallets</button>
         </div>
-        <input type="text" id="bankSearch" class="bank-search" placeholder="Search bank, FPX or BIC code..." />
+        <div class="toolbar-right">
+          <input type="text" id="bankSearch" class="toolbar-search" placeholder="Search bank, FPX or BIC..." />
+        </div>
       </div>
-      <div class="table-wrap">
+      <div class="table-wrap scroll-table">
         <table>
           <thead>
             <tr>
@@ -586,6 +652,124 @@
       </div>
     </section>
 
+    <!-- SECTION 04: PARLIAMENT & DUN CONSTITUENCIES -->
+    <div class="section-head">
+      <div class="section-num">04</div>
+      <div class="section-title-wrap">
+        <h2>Parliament &amp; DUN Constituencies</h2>
+        <span class="section-sub">222 Dewan Rakyat · 600 State Seats</span>
+      </div>
+    </div>
+    <section>
+      <div class="toolbar">
+        <div class="toolbar-left" id="legisTabs">
+          <button class="pill active" data-legis="parliament">Parliament (222)</button>
+          <button class="pill" data-legis="dun">DUN Seats (600)</button>
+        </div>
+        <div class="toolbar-right">
+          <select id="legisStateFilter" class="toolbar-select"></select>
+          <input type="text" id="legisSearch" class="toolbar-search" placeholder="Search code or constituency..." />
+        </div>
+      </div>
+      <div class="table-wrap scroll-table" id="legisContainer"></div>
+    </section>
+
+    <!-- SECTION 05: PUBLIC HOLIDAYS (2026–2027) -->
+    <div class="section-head">
+      <div class="section-num">05</div>
+      <div class="section-title-wrap">
+        <h2>Federal &amp; State Public Holidays</h2>
+        <span class="section-sub">2026 &amp; 2027 Official Calendar (94 Entries)</span>
+      </div>
+    </div>
+    <section>
+      <div class="toolbar">
+        <div class="toolbar-left" id="holidayFilters">
+          <button class="pill active" data-year="all">All Years (94)</button>
+          <button class="pill" data-year="2026">2026 (47)</button>
+          <button class="pill" data-year="2027">2027 (47)</button>
+        </div>
+        <div class="toolbar-right">
+          <select id="holidayTypeFilter" class="toolbar-select">
+            <option value="all">All Scopes (Federal &amp; State)</option>
+            <option value="federal">Federal Holidays Only</option>
+            <option value="state">State Holidays Only</option>
+          </select>
+          <input type="text" id="holidaySearch" class="toolbar-search" placeholder="Search holiday or date..." />
+        </div>
+      </div>
+      <div class="table-wrap scroll-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Holiday (EN / MS)</th>
+              <th>Scope</th>
+              <th>Applicable States</th>
+            </tr>
+          </thead>
+          <tbody id="holidayTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 06: HIGHER EDUCATION INSTITUTIONS (IPT) -->
+    <div class="section-head">
+      <div class="section-num">06</div>
+      <div class="section-title-wrap">
+        <h2>Higher Education Institutions (IPT)</h2>
+        <span class="section-sub">20 Public Universities · 36 Polytechnics · 50 Private</span>
+      </div>
+    </div>
+    <section>
+      <div class="toolbar">
+        <div class="toolbar-left" id="iptFilters">
+          <button class="pill active" data-ipt="all">All (106)</button>
+          <button class="pill" data-ipt="public_university">Public Universities (20)</button>
+          <button class="pill" data-ipt="polytechnic">Polytechnics (36)</button>
+          <button class="pill" data-ipt="private_university">Private Universities (50)</button>
+        </div>
+        <div class="toolbar-right">
+          <input type="text" id="iptSearch" class="toolbar-search" placeholder="Search acronym, university or city..." />
+        </div>
+      </div>
+      <div class="table-wrap scroll-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th>Institution Name</th>
+              <th>Category</th>
+              <th>City / State</th>
+            </tr>
+          </thead>
+          <tbody id="iptTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 07: IDENTITY, VEHICLE PLATES & TELCO PREFIXES -->
+    <div class="section-head">
+      <div class="section-num">07</div>
+      <div class="section-title-wrap">
+        <h2>MyKad Codes, JPJ Plates &amp; Telco Prefixes</h2>
+        <span class="section-sub">Form Validation &amp; Lookup Utilities</span>
+      </div>
+    </div>
+    <section>
+      <div class="toolbar">
+        <div class="toolbar-left" id="utilTabs">
+          <button class="pill active" data-util="ic_birthplaces">MyKad Birthplace Codes (86)</button>
+          <button class="pill" data-util="plate_prefixes">JPJ Vehicle Plates (46)</button>
+          <button class="pill" data-util="telcos">Telco Prefixes (14)</button>
+        </div>
+        <div class="toolbar-right">
+          <input type="text" id="utilSearch" class="toolbar-search" placeholder="Search code, prefix or telco..." />
+        </div>
+      </div>
+      <div class="table-wrap scroll-table" id="utilContainer"></div>
+    </section>
+
     <footer>
       <div>
         <strong>Dual License:</strong> Datasets under <a href="LICENSE-DATA">CC BY 4.0</a> · Code &amp; UI under <a href="LICENSE">Apache 2.0</a>
@@ -597,11 +781,24 @@
   </div>
 
   <script>
-    // Auto-detect GitHub username/repo when hosted on GitHub Pages
+    const MODULES_META = [
+      { id: 'states', count: '16 rows' },
+      { id: 'banks', count: '35 rows' },
+      { id: 'postcodes', count: '118 rows' },
+      { id: 'parliament', count: '222 rows' },
+      { id: 'dun', count: '600 rows' },
+      { id: 'pbt', count: '155 rows' },
+      { id: 'ic_birthplaces', count: '86 rows' },
+      { id: 'plate_prefixes', count: '46 rows' },
+      { id: 'holidays', count: '94 rows' },
+      { id: 'ipt', count: '106 rows' },
+      { id: 'telcos', count: '14 rows' }
+    ];
+
     (function setupRepoLinks() {
       const host = window.location.hostname;
       const pathParts = window.location.pathname.split('/').filter(Boolean);
-      let user = 'username';
+      let user = 'dhiyafaris';
       let repo = 'malaysia-devkit';
 
       if (host.endsWith('.github.io')) {
@@ -610,19 +807,20 @@
         document.getElementById('githubLink').href = `https://github.com/${user}/${repo}`;
       }
 
-      const modules = ['states', 'banks', 'postcodes', 'parliament'];
       const grid = document.getElementById('endpointsGrid');
-
-      grid.innerHTML = modules.map(mod => {
-        const cdnUrl = `https://cdn.jsdelivr.net/gh/${user}/${repo}@main/data/json/min/${mod}.min.json`;
+      grid.innerHTML = MODULES_META.map(mod => {
+        const cdnUrl = `https://cdn.jsdelivr.net/gh/${user}/${repo}@main/data/json/min/${mod.id}.min.json`;
         return `
           <div class="endpoint-card">
             <div class="endpoint-top">
-              <span class="endpoint-name">${mod}.json</span>
+              <div>
+                <span class="endpoint-name">${mod.id}.json</span>
+                <span class="endpoint-count">(${mod.count})</span>
+              </div>
               <div class="format-links">
-                <a href="data/json/${mod}.json" download>JSON</a>
-                <a href="data/json/min/${mod}.min.json" download>MIN</a>
-                <a href="data/csv/${mod}.csv" download>CSV</a>
+                <a href="data/json/${mod.id}.json" download>JSON</a>
+                <a href="data/json/min/${mod.id}.min.json" download>MIN</a>
+                <a href="data/csv/${mod.id}.csv" download>CSV</a>
               </div>
             </div>
             <div class="url-box">
@@ -643,44 +841,57 @@
       setTimeout(() => { btn.textContent = orig; }, 1400);
     }
 
-    let statesData = [];
-    let postcodesData = [];
-    let banksData = [];
+    const DB = {};
+    let stateMap = {};
 
     async function initData() {
       try {
-        const [statesRes, postcodesRes, banksRes] = await Promise.all([
-          fetch('data/json/states.json'),
-          fetch('data/json/postcodes.json'),
-          fetch('data/json/banks.json')
-        ]);
+        const results = await Promise.all(
+          MODULES_META.map(m => fetch(`data/json/${m.id}.json`).then(r => r.json()))
+        );
+        MODULES_META.forEach((m, idx) => { DB[m.id] = results[idx]; });
+        DB.states.forEach(s => { stateMap[s.id] = s.name; });
 
-        statesData = await statesRes.json();
-        postcodesData = await postcodesRes.json();
-        banksData = await banksRes.json();
-
-        document.getElementById('postcodeCount').textContent = postcodesData.length;
         renderStateExplorer();
         renderBanks('all', '');
+        initLegislation();
+        renderHolidays();
+        renderIpt('all', '');
+        renderUtil('ic_birthplaces', '');
       } catch (err) {
         document.getElementById('stateDetails').innerHTML =
-          '<p style="color:#E63228;font-weight:700;">Serve via local HTTP server or GitHub Pages to load JSON datasets live.</p>';
+          '<p style="color:#E63228;font-weight:700;">Serve via HTTP server or GitHub Pages to load JSON datasets live.</p>';
       }
     }
 
+    // Section 02: States, Postcodes & PBT
+    let currentStateId = '14';
+    let currentStateSub = 'postcodes';
+
     function renderStateExplorer() {
       const select = document.getElementById('stateSelect');
-      select.innerHTML = statesData.map(s =>
+      select.innerHTML = DB.states.map(s =>
         `<option value="${s.id}">${s.id} — ${s.name}</option>`
       ).join('');
 
-      select.value = '14';
-      updateStateView('14');
-      select.addEventListener('change', e => updateStateView(e.target.value));
+      select.value = currentStateId;
+      updateStateView();
+      select.addEventListener('change', e => {
+        currentStateId = e.target.value;
+        updateStateView();
+      });
+
+      document.getElementById('stateSubTabs').addEventListener('click', e => {
+        if (!e.target.classList.contains('pill')) return;
+        document.querySelectorAll('#stateSubTabs .pill').forEach(p => p.classList.remove('active'));
+        e.target.classList.add('active');
+        currentStateSub = e.target.dataset.sub;
+        updateStateView();
+      });
     }
 
-    function updateStateView(stateId) {
-      const st = statesData.find(s => s.id === stateId);
+    function updateStateView() {
+      const st = DB.states.find(s => s.id === currentStateId);
       if (!st) return;
 
       document.getElementById('stateDetails').innerHTML = `
@@ -691,21 +902,34 @@
         <div class="state-card-row"><span>Region</span><strong>${st.region}</strong></div>
       `;
 
-      const filtered = postcodesData.filter(p => p.state_id === stateId);
-      document.getElementById('postcodeTableBody').innerHTML = filtered.map(p => `
-        <tr>
-          <td><span class="code-pill">${p.postcode}</span></td>
-          <td><strong>${p.city}</strong></td>
-          <td>${p.district}</td>
-        </tr>
-      `).join('');
+      const container = document.getElementById('stateSubContent');
+      if (currentStateSub === 'postcodes') {
+        const rows = DB.postcodes.filter(p => p.state_id === currentStateId);
+        container.innerHTML = `
+          <table>
+            <thead><tr><th>Postcode</th><th>City</th><th>District</th></tr></thead>
+            <tbody>
+              ${rows.map(p => `<tr><td><span class="code-pill">${p.postcode}</span></td><td><strong>${p.city}</strong></td><td>${p.district}</td></tr>`).join('')}
+            </tbody>
+          </table>`;
+      } else {
+        const rows = DB.pbt.filter(p => p.state_id === currentStateId);
+        container.innerHTML = `
+          <table>
+            <thead><tr><th>Code</th><th>Local Authority (PBT)</th><th>Category</th></tr></thead>
+            <tbody>
+              ${rows.map(p => `<tr><td><span class="code-pill">${p.code}</span></td><td><strong>${p.name}</strong></td><td><span class="tag">${p.category.replace('_', ' ')}</span></td></tr>`).join('')}
+            </tbody>
+          </table>`;
+      }
     }
 
-    let currentCat = 'all';
+    // Section 03: Banks & E-Wallets
+    let currentBankCat = 'all';
 
     function renderBanks(category, query) {
       const q = query.trim().toLowerCase();
-      const filtered = banksData.filter(b => {
+      const filtered = DB.banks.filter(b => {
         const matchCat = category === 'all' || b.category === category;
         const matchQuery = !q ||
           b.name.toLowerCase().includes(q) ||
@@ -732,14 +956,160 @@
 
     document.getElementById('bankFilters').addEventListener('click', e => {
       if (!e.target.classList.contains('pill')) return;
-      document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('#bankFilters .pill').forEach(p => p.classList.remove('active'));
       e.target.classList.add('active');
-      currentCat = e.target.dataset.cat;
-      renderBanks(currentCat, document.getElementById('bankSearch').value);
+      currentBankCat = e.target.dataset.cat;
+      renderBanks(currentBankCat, document.getElementById('bankSearch').value);
     });
 
     document.getElementById('bankSearch').addEventListener('input', e => {
-      renderBanks(currentCat, e.target.value);
+      renderBanks(currentBankCat, e.target.value);
+    });
+
+    // Section 04: Parliament & DUN
+    let currentLegis = 'parliament';
+
+    function initLegislation() {
+      const stateFilter = document.getElementById('legisStateFilter');
+      stateFilter.innerHTML = `<option value="all">All States &amp; FT</option>` +
+        DB.states.map(s => `<option value="${s.id}">${s.name}</option>`).join('');
+
+      renderLegislation();
+
+      document.getElementById('legisTabs').addEventListener('click', e => {
+        if (!e.target.classList.contains('pill')) return;
+        document.querySelectorAll('#legisTabs .pill').forEach(p => p.classList.remove('active'));
+        e.target.classList.add('active');
+        currentLegis = e.target.dataset.legis;
+        renderLegislation();
+      });
+
+      stateFilter.addEventListener('change', renderLegislation);
+      document.getElementById('legisSearch').addEventListener('input', renderLegislation);
+    }
+
+    function renderLegislation() {
+      const stVal = document.getElementById('legisStateFilter').value;
+      const q = document.getElementById('legisSearch').value.trim().toLowerCase();
+      const rows = DB[currentLegis].filter(r => {
+        const matchState = stVal === 'all' || r.state_id === stVal;
+        const matchQ = !q || r.code.toLowerCase().includes(q) || r.name.toLowerCase().includes(q) || (r.parliament_id && r.parliament_id.toLowerCase().includes(q));
+        return matchState && matchQ;
+      });
+
+      const container = document.getElementById('legisContainer');
+      if (currentLegis === 'parliament') {
+        container.innerHTML = `<table><thead><tr><th>Code</th><th>Parliament Constituency</th><th>State / FT</th></tr></thead><tbody>` +
+          rows.map(r => `<tr><td><span class="code-pill">${r.code}</span></td><td><strong>${r.name}</strong></td><td>${stateMap[r.state_id] || r.state_id}</td></tr>`).join('') +
+          `</tbody></table>`;
+      } else {
+        container.innerHTML = `<table><thead><tr><th>DUN Code</th><th>DUN Constituency</th><th>Parliament</th><th>State</th></tr></thead><tbody>` +
+          rows.map(r => `<tr><td><span class="code-pill">${r.code}</span></td><td><strong>${r.name}</strong></td><td><span class="code-pill">${r.parliament_id}</span></td><td>${stateMap[r.state_id] || r.state_id}</td></tr>`).join('') +
+          `</tbody></table>`;
+      }
+    }
+
+    // Section 05: Holidays 2026-2027
+    let currentHolidayYear = 'all';
+
+    function renderHolidays() {
+      const typeVal = document.getElementById('holidayTypeFilter').value;
+      const q = document.getElementById('holidaySearch').value.trim().toLowerCase();
+
+      const rows = DB.holidays.filter(h => {
+        const matchYear = currentHolidayYear === 'all' || String(h.year) === currentHolidayYear;
+        const matchType = typeVal === 'all' || h.type === typeVal;
+        const matchQ = !q || h.name.toLowerCase().includes(q) || h.name_ms.toLowerCase().includes(q) || h.date.includes(q);
+        return matchYear && matchType && matchQ;
+      });
+
+      document.getElementById('holidayTableBody').innerHTML = rows.map(r => `
+        <tr>
+          <td><span class="code-pill">${r.date}</span></td>
+          <td><strong>${r.name}</strong><br/><span style="font-size:12px;color:#525252;">${r.name_ms}</span></td>
+          <td><span class="tag">${r.type}</span></td>
+          <td>${r.states.length === 16 ? 'All Malaysia' : r.states.map(s => stateMap[s] || s).join(', ')}</td>
+        </tr>
+      `).join('');
+    }
+
+    document.getElementById('holidayFilters').addEventListener('click', e => {
+      if (!e.target.classList.contains('pill')) return;
+      document.querySelectorAll('#holidayFilters .pill').forEach(p => p.classList.remove('active'));
+      e.target.classList.add('active');
+      currentHolidayYear = e.target.dataset.year;
+      renderHolidays();
+    });
+
+    document.getElementById('holidayTypeFilter').addEventListener('change', renderHolidays);
+    document.getElementById('holidaySearch').addEventListener('input', renderHolidays);
+
+    // Section 06: IPT
+    let currentIptCat = 'all';
+
+    function renderIpt(cat, query) {
+      const q = query.trim().toLowerCase();
+      const rows = DB.ipt.filter(i => {
+        const matchCat = cat === 'all' || i.category === cat;
+        const matchQ = !q || i.code.toLowerCase().includes(q) || i.name.toLowerCase().includes(q) || i.city.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      document.getElementById('iptTableBody').innerHTML = rows.map(r => `
+        <tr>
+          <td><span class="code-pill">${r.code}</span></td>
+          <td><strong>${r.name}</strong></td>
+          <td><span class="tag">${r.category.replace('_', ' ')}</span></td>
+          <td>${r.city}, ${stateMap[r.state_id] || r.state_id}</td>
+        </tr>
+      `).join('');
+    }
+
+    document.getElementById('iptFilters').addEventListener('click', e => {
+      if (!e.target.classList.contains('pill')) return;
+      document.querySelectorAll('#iptFilters .pill').forEach(p => p.classList.remove('active'));
+      e.target.classList.add('active');
+      currentIptCat = e.target.dataset.ipt;
+      renderIpt(currentIptCat, document.getElementById('iptSearch').value);
+    });
+
+    document.getElementById('iptSearch').addEventListener('input', e => {
+      renderIpt(currentIptCat, e.target.value);
+    });
+
+    // Section 07: Identity, Plates & Telcos
+    let currentUtil = 'ic_birthplaces';
+
+    function renderUtil(mod, query) {
+      const q = query.trim().toLowerCase();
+      const rows = DB[mod].filter(item => !q || JSON.stringify(item).toLowerCase().includes(q));
+      const container = document.getElementById('utilContainer');
+
+      if (mod === 'ic_birthplaces') {
+        container.innerHTML = `<table><thead><tr><th>MyKad Code</th><th>Birthplace / Country</th><th>Type</th><th>ISO</th></tr></thead><tbody>` +
+          rows.map(r => `<tr><td><span class="code-pill">${r.code}</span></td><td><strong>${r.place}</strong></td><td><span class="tag">${r.type}</span></td><td>${r.iso}</td></tr>`).join('') +
+          `</tbody></table>`;
+      } else if (mod === 'plate_prefixes') {
+        container.innerHTML = `<table><thead><tr><th>Prefix</th><th>Region / Series</th><th>Category</th><th>State</th></tr></thead><tbody>` +
+          rows.map(r => `<tr><td><span class="code-pill">${r.prefix}</span></td><td><strong>${r.region}</strong></td><td><span class="tag">${r.category.replace('_', ' ')}</span></td><td>${r.state_id ? (stateMap[r.state_id] || r.state_id) : 'National'}</td></tr>`).join('') +
+          `</tbody></table>`;
+      } else {
+        container.innerHTML = `<table><thead><tr><th>Telco</th><th>Type</th><th>Mobile Prefixes (+60)</th></tr></thead><tbody>` +
+          rows.map(r => `<tr><td><span class="color-dot" style="background:${r.brand_color};"></span><strong>${r.brand}</strong><br/><span style="font-size:12px;color:#525252;">${r.name}</span></td><td><span class="tag">${r.type}</span></td><td>${r.prefixes.map(p => `<span class="code-pill">${p}</span>`).join('')}</td></tr>`).join('') +
+          `</tbody></table>`;
+      }
+    }
+
+    document.getElementById('utilTabs').addEventListener('click', e => {
+      if (!e.target.classList.contains('pill')) return;
+      document.querySelectorAll('#utilTabs .pill').forEach(p => p.classList.remove('active'));
+      e.target.classList.add('active');
+      currentUtil = e.target.dataset.util;
+      renderUtil(currentUtil, document.getElementById('utilSearch').value);
+    });
+
+    document.getElementById('utilSearch').addEventListener('input', e => {
+      renderUtil(currentUtil, e.target.value);
     });
 
     initData();
