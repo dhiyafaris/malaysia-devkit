@@ -14,7 +14,7 @@ Built specifically for application developers building forms, payment gateways, 
 ## Zero-Setup Static Endpoints (CDN)
 
 ```text
-[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<username>/malaysia-devkit@main/data/json/min/states.min.json
-[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<username>/malaysia-devkit@main/data/json/min/banks.min.json
-[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<username>/malaysia-devkit@main/data/json/min/postcodes.min.json
-[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<username>/malaysia-devkit@main/data/json/min/parliament.min.json
+[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<dhiyafaris>/malaysia-devkit@main/data/json/min/states.min.json
+[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<dhiyafaris>/malaysia-devkit@main/data/json/min/banks.min.json
+[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<dhiyafaris>/malaysia-devkit@main/data/json/min/postcodes.min.json
+[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<dhiyafaris>/malaysia-devkit@main/data/json/min/parliament.min.json
