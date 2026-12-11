@@ -1,0 +1,146 @@
+[
+  {
+    "id": "01",
+    "name": "Johor",
+    "capital": "Johor Bahru",
+    "iso_code": "MY-01",
+    "mykad_codes": ["01", "21", "22", "23", "24"],
+    "shipping_zone": "peninsular",
+    "region": "Southern"
+  },
+  {
+    "id": "02",
+    "name": "Kedah",
+    "capital": "Alor Setar",
+    "iso_code": "MY-02",
+    "mykad_codes": ["02", "25", "26", "27"],
+    "shipping_zone": "peninsular",
+    "region": "Northern"
+  },
+  {
+    "id": "03",
+    "name": "Kelantan",
+    "capital": "Kota Bharu",
+    "iso_code": "MY-03",
+    "mykad_codes": ["03", "28", "29"],
+    "shipping_zone": "peninsular",
+    "region": "East Coast"
+  },
+  {
+    "id": "04",
+    "name": "Melaka",
+    "capital": "Bandaraya Melaka",
+    "iso_code": "MY-04",
+    "mykad_codes": ["04", "30"],
+    "shipping_zone": "peninsular",
+    "region": "Southern"
+  },
+  {
+    "id": "05",
+    "name": "Negeri Sembilan",
+    "capital": "Seremban",
+    "iso_code": "MY-05",
+    "mykad_codes": ["05", "31", "59"],
+    "shipping_zone": "peninsular",
+    "region": "Central"
+  },
+  {
+    "id": "06",
+    "name": "Pahang",
+    "capital": "Kuantan",
+    "iso_code": "MY-06",
+    "mykad_codes": ["06", "32", "33"],
+    "shipping_zone": "peninsular",
+    "region": "East Coast"
+  },
+  {
+    "id": "07",
+    "name": "Pulau Pinang",
+    "capital": "George Town",
+    "iso_code": "MY-07",
+    "mykad_codes": ["07", "34", "35"],
+    "shipping_zone": "peninsular",
+    "region": "Northern"
+  },
+  {
+    "id": "08",
+    "name": "Perak",
+    "capital": "Ipoh",
+    "iso_code": "MY-08",
+    "mykad_codes": ["08", "36", "37", "38", "39"],
+    "shipping_zone": "peninsular",
+    "region": "Northern"
+  },
+  {
+    "id": "09",
+    "name": "Perlis",
+    "capital": "Kangar",
+    "iso_code": "MY-09",
+    "mykad_codes": ["09", "40"],
+    "shipping_zone": "peninsular",
+    "region": "Northern"
+  },
+  {
+    "id": "10",
+    "name": "Selangor",
+    "capital": "Shah Alam",
+    "iso_code": "MY-10",
+    "mykad_codes": ["10", "41", "42", "43", "44"],
+    "shipping_zone": "peninsular",
+    "region": "Central"
+  },
+  {
+    "id": "11",
+    "name": "Terengganu",
+    "capital": "Kuala Terengganu",
+    "iso_code": "MY-11",
+    "mykad_codes": ["11", "45", "46"],
+    "shipping_zone": "peninsular",
+    "region": "East Coast"
+  },
+  {
+    "id": "12",
+    "name": "Sabah",
+    "capital": "Kota Kinabalu",
+    "iso_code": "MY-12",
+    "mykad_codes": ["12", "47", "48", "49"],
+    "shipping_zone": "east_malaysia",
+    "region": "East Malaysia"
+  },
+  {
+    "id": "13",
+    "name": "Sarawak",
+    "capital": "Kuching",
+    "iso_code": "MY-13",
+    "mykad_codes": ["13", "50", "51", "52", "53"],
+    "shipping_zone": "east_malaysia",
+    "region": "East Malaysia"
+  },
+  {
+    "id": "14",
+    "name": "Wilayah Persekutuan Kuala Lumpur",
+    "capital": "Kuala Lumpur",
+    "iso_code": "MY-14",
+    "mykad_codes": ["14", "54", "55", "56", "57"],
+    "shipping_zone": "peninsular",
+    "region": "Central"
+  },
+  {
+    "id": "15",
+    "name": "Wilayah Persekutuan Labuan",
+    "capital": "Victoria",
+    "iso_code": "MY-15",
+    "mykad_codes": ["15", "58"],
+    "shipping_zone": "east_malaysia",
+    "region": "East Malaysia"
+  },
+  {
+    "id": "16",
+    "name": "Wilayah Persekutuan Putrajaya",
+    "capital": "Putrajaya",
+    "iso_code": "MY-16",
+    "mykad_codes": ["16"],
+    "shipping_zone": "peninsular",
+    "region": "Central"
+  }
+]

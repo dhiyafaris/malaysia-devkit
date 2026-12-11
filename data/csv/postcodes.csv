@@ -1,0 +1,119 @@
+postcode,city,district,state_id,state
+01000,Kangar,Kangar,09,Perlis
+02000,Kuala Perlis,Kangar,09,Perlis
+02600,Arau,Arau,09,Perlis
+05000,Alor Setar,Kota Setar,02,Kedah
+06000,Jitra,Kubang Pasu,02,Kedah
+07000,Langkawi,Langkawi,02,Kedah
+08000,Sungai Petani,Kuala Muda,02,Kedah
+09000,Kulim,Kulim,02,Kedah
+10000,George Town,Timur Laut,07,Pulau Pinang
+11500,Ayer Itam,Timur Laut,07,Pulau Pinang
+11900,Bayan Lepas,Barat Daya,07,Pulau Pinang
+12000,Butterworth,Seberang Perai Utara,07,Pulau Pinang
+13200,Kepala Batas,Seberang Perai Utara,07,Pulau Pinang
+13700,Perai,Seberang Perai Tengah,07,Pulau Pinang
+14000,Bukit Mertajam,Seberang Perai Tengah,07,Pulau Pinang
+14100,Simpang Ampat,Seberang Perai Selatan,07,Pulau Pinang
+15000,Kota Bharu,Kota Bharu,03,Kelantan
+16100,Pengkalan Chepa,Kota Bharu,03,Kelantan
+16200,Tumpat,Tumpat,03,Kelantan
+16300,Bachok,Bachok,03,Kelantan
+16800,Pasir Puteh,Pasir Puteh,03,Kelantan
+17000,Pasir Mas,Pasir Mas,03,Kelantan
+17500,Tanah Merah,Tanah Merah,03,Kelantan
+18000,Kuala Krai,Kuala Krai,03,Kelantan
+18300,Gua Musang,Gua Musang,03,Kelantan
+20000,Kuala Terengganu,Kuala Terengganu,11,Terengganu
+21300,Kuala Nerus,Kuala Nerus,11,Terengganu
+21600,Marang,Marang,11,Terengganu
+22000,Jerteh,Besut,11,Terengganu
+23000,Dungun,Dungun,11,Terengganu
+24000,Kemaman,Kemaman,11,Terengganu
+25000,Kuantan,Kuantan,06,Pahang
+26600,Pekan,Pekan,06,Pahang
+26800,Kuala Rompin,Rompin,06,Pahang
+27000,Jerantut,Jerantut,06,Pahang
+27600,Raub,Raub,06,Pahang
+28000,Temerloh,Temerloh,06,Pahang
+28700,Bentong,Bentong,06,Pahang
+39000,Tanah Rata,Cameron Highlands,06,Pahang
+30000,Ipoh,Kinta,08,Perak
+31000,Batu Gajah,Kinta,08,Perak
+31900,Kampar,Kampar,08,Perak
+32000,Sitiawan,Manjung,08,Perak
+33000,Kuala Kangsar,Kuala Kangsar,08,Perak
+34000,Taiping,"Larut, Matang dan Selama",08,Perak
+35000,Tapah,Batang Padang,08,Perak
+35900,Tanjong Malim,Muallim,08,Perak
+36000,Teluk Intan,Hilir Perak,08,Perak
+40000,Shah Alam,Petaling,10,Selangor
+41000,Klang,Klang,10,Selangor
+42700,Banting,Kuala Langat,10,Selangor
+43000,Kajang,Hulu Langat,10,Selangor
+43200,Cheras,Hulu Langat,10,Selangor
+43650,Bandar Baru Bangi,Hulu Langat,10,Selangor
+43900,Sepang,Sepang,10,Selangor
+45000,Kuala Selangor,Kuala Selangor,10,Selangor
+46000,Petaling Jaya,Petaling,10,Selangor
+47000,Sungai Buloh,Petaling,10,Selangor
+47100,Puchong,Petaling,10,Selangor
+47500,Subang Jaya,Petaling,10,Selangor
+48000,Rawang,Gombak,10,Selangor
+63000,Cyberjaya,Sepang,10,Selangor
+68000,Ampang,Hulu Langat,10,Selangor
+68100,Batu Caves,Gombak,10,Selangor
+50000,Kuala Lumpur,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+51200,Segambut,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+52100,Kepong,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+53000,Setapak,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+53300,Wangsa Maju,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+55100,Bukit Bintang,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+56000,Cheras,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+57000,Sri Petaling,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+58200,Jalan Klang Lama,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+59200,Bangsar,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+60000,Taman Tun Dr Ismail,Kuala Lumpur,14,Wilayah Persekutuan Kuala Lumpur
+62000,Putrajaya,Putrajaya,16,Wilayah Persekutuan Putrajaya
+70000,Seremban,Seremban,05,Negeri Sembilan
+71000,Port Dickson,Port Dickson,05,Negeri Sembilan
+71800,Nilai,Seremban,05,Negeri Sembilan
+72000,Kuala Pilah,Kuala Pilah,05,Negeri Sembilan
+73000,Tampin,Tampin,05,Negeri Sembilan
+75000,Melaka,Melaka Tengah,04,Melaka
+75450,Ayer Keroh,Melaka Tengah,04,Melaka
+77000,Jasin,Jasin,04,Melaka
+78000,Alor Gajah,Alor Gajah,04,Melaka
+80000,Johor Bahru,Johor Bahru,01,Johor
+81000,Kulai,Kulai,01,Johor
+81300,Skudai,Johor Bahru,01,Johor
+81700,Pasir Gudang,Johor Bahru,01,Johor
+81900,Kota Tinggi,Kota Tinggi,01,Johor
+82000,Pontian,Pontian,01,Johor
+83000,Batu Pahat,Batu Pahat,01,Johor
+84000,Muar,Muar,01,Johor
+85000,Segamat,Segamat,01,Johor
+86000,Kluang,Kluang,01,Johor
+86800,Mersing,Mersing,01,Johor
+87000,Labuan,Labuan,15,Wilayah Persekutuan Labuan
+88000,Kota Kinabalu,Kota Kinabalu,12,Sabah
+89000,Keningau,Keningau,12,Sabah
+89200,Tuaran,Tuaran,12,Sabah
+89500,Penampang,Penampang,12,Sabah
+89600,Papar,Papar,12,Sabah
+90000,Sandakan,Sandakan,12,Sabah
+91000,Tawau,Tawau,12,Sabah
+91100,Lahad Datu,Lahad Datu,12,Sabah
+91300,Semporna,Semporna,12,Sabah
+93000,Kuching,Kuching,13,Sarawak
+94300,Kota Samarahan,Samarahan,13,Sarawak
+94700,Serian,Serian,13,Sarawak
+95000,Sri Aman,Sri Aman,13,Sarawak
+96000,Sibu,Sibu,13,Sarawak
+96100,Sarikei,Sarikei,13,Sarawak
+96400,Mukah,Mukah,13,Sarawak
+96800,Kapit,Kapit,13,Sarawak
+97000,Bintulu,Bintulu,13,Sarawak
+98000,Miri,Miri,13,Sarawak
+98700,Limbang,Limbang,13,Sarawak
+98850,Lawas,Lawas,13,Sarawak
