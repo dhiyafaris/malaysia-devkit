@@ -1,20 +1,46 @@
-# malaysia-devkit
+# Malaysia Devkit (v1.0.1)
 
-Clean, developer-ready reference datasets for Malaysian web applications — packaged in **JSON**, **Minified JSON**, **CSV**, and **SQLite**.
+**The complete, one-stop open reference dataset kit for Malaysian web builders.**
 
-Built specifically for application developers building forms, payment gateways, shipping calculators, and civic directories without having to clean bulky statistical files.
+Zero-bloat, developer-ready datasets covering Malaysian states, MyKad birthplace codes, postcodes, all 222 Parliament seats, all 600 State Legislative Assembly (DUN) seats, 155 Local Authorities (PBT), commercial & digital banks, DuitNow e-wallets, JPJ vehicle plate prefixes, 2026–2027 public holidays, higher education institutions (IPT), and telco number prefixes — available in **JSON**, **Minified JSON**, **CSV**, and **SQLite**.
 
-## Included Datasets (`data/`)
+---
 
-* **`states` (16 records):** All 13 States & 3 Federal Territories, ISO 3166-2 codes, MyKad birth codes (`01`–`59`), capitals, and courier shipping zones (`peninsular` / `east_malaysia`).
-* **`banks` (35 records):** Malaysian commercial banks, Islamic banks, all 5 BNM-licensed digital banks (GXBank, AEON Bank, Boost Bank, KAF Digital Bank, Ryt Bank), and DuitNow e-wallets (TNG eWallet, Boost, BigPay, ShopeePay, GrabPay, Setel, Merchantrade, Wise) with FPX B2C/B2B codes, SWIFT/BIC codes, and UI brand colors.
-* **`postcodes` (118+ records):** Core Malaysian urban and district postcodes mapped to city, district, and `state_id`.
-* **`parliament` (222 records):** Complete list of all 222 Malaysian Parliamentary constituencies (`P.001` – `P.222`) mapped to their respective states.
+## Live Explorer & Documentation
 
-## Zero-Setup Static Endpoints (CDN)
+Explore all 11 datasets interactively and copy CDN URLs directly:  
+**[https://dhiyafaris.github.io/malaysia-devkit/](https://dhiyafaris.github.io/malaysia-devkit/)**
 
-```text
-[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<dhiyafaris>/malaysia-devkit@main/data/json/min/states.min.json
-[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<dhiyafaris>/malaysia-devkit@main/data/json/min/banks.min.json
-[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<dhiyafaris>/malaysia-devkit@main/data/json/min/postcodes.min.json
-[https://cdn.jsdelivr.net/gh/](https://cdn.jsdelivr.net/gh/)<dhiyafaris>/malaysia-devkit@main/data/json/min/parliament.min.json
+---
+
+## Available Datasets (11 Modules · 1,492 Records)
+
+| Dataset | Records | Description | Key Fields |
+| :--- | :---: | :--- | :--- |
+| `states` | 16 | 13 States & 3 Federal Territories | `id`, `name`, `capital`, `iso_code`, `mykad_codes`, `shipping_zone`, `region` |
+| `banks` | 35 | Commercial, Islamic, 5 Digital Banks & DuitNow E-Wallets | `id`, `name`, `short_name`, `category`, `fpx_b2c`, `fpx_b2b`, `bic`, `brand_color` |
+| `postcodes` | 118 | Core city & administrative postcodes across Malaysia | `postcode`, `city`, `district`, `state_id` |
+| `parliament` | 222 | All Dewan Rakyat constituencies (`P.001` – `P.222`) | `code`, `name`, `state_id` |
+| `dun` | 600 | All State Legislative Assembly seats across 13 states | `code`, `name`, `parliament_id`, `state_id` |
+| `pbt` | 155 | Local Authorities (Majlis Bandaraya, Perbandaran & Daerah) | `code`, `name`, `category`, `state_id` |
+| `ic_birthplaces` | 86 | Complete JPN MyKad birthplace codes (States `01–59` & Countries `60–99`) | `code`, `place`, `type`, `state_id`, `iso` |
+| `plate_prefixes` | 46 | JPJ vehicle registration plate prefixes & special series | `prefix`, `region`, `state_id`, `category` |
+| `holidays` | 94 | Malaysian Federal & State Public Holidays (2026 & 2027) | `date`, `year`, `name`, `name_ms`, `type`, `is_recurring_fixed`, `states` |
+| `ipt` | 106 | 20 Public Universities (UA), 36 Polytechnics & major Private Universities | `code`, `name`, `category`, `city`, `state_id` |
+| `telcos` | 14 | MNO & MVNO telecommunications providers & `+60` mobile prefixes | `id`, `name`, `brand`, `type`, `prefixes`, `brand_color` |
+
+---
+
+## Instant CDN Usage (via jsDelivr)
+
+Fetch any minified dataset directly in frontend or backend applications without installing packages:
+
+```javascript
+const CDN_BASE = '[https://cdn.jsdelivr.net/gh/dhiyafaris/malaysia-devkit@main/data/json/min](https://cdn.jsdelivr.net/gh/dhiyafaris/malaysia-devkit@main/data/json/min)';
+
+const [states, banks, dun, holidays] = await Promise.all([
+  fetch(`${CDN_BASE}/states.min.json`).then(r => r.json()),
+  fetch(`${CDN_BASE}/banks.min.json`).then(r => r.json()),
+  fetch(`${CDN_BASE}/dun.min.json`).then(r => r.json()),
+  fetch(`${CDN_BASE}/holidays.min.json`).then(r => r.json())
+]);
