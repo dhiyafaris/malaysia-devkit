@@ -1,27 +1,143 @@
 code,section,description,description_ms
 00000,Z,NOT APPLICABLE (General / Individual / Consolidated),TIDAK BERKENAAN
 01111,A,Growing of maize,Penanaman jagung
+01112,A,Growing of leguminous crops,Penanaman tanaman kekacang
+01113,A,Growing of oil seeds,Penanaman bijian berminyak
 01120,A,Growing of paddy,Penanaman padi
+01131,A,Growing of leafy or stem vegetables,Penanaman sayur-sayuran berdaun atau berbatang
+01132,A,Growing of fruits bearing vegetables,Penanaman sayur-sayuran berbuah
+01133,A,Growing of melons,Penanaman tembikai
+01136,A,Growing of other vegetables,Penanaman sayur-sayuran lain
+01140,A,Growing of sugar cane,Penanaman tebu
+01150,A,Growing of tobacco,Penanaman tembakau
+01191,A,Growing of flowers,Penanaman bunga
+01199,A,Growing of other non-perennial crops n.e.c.,Penanaman tanaman bukan kekal lain t.t.t.l
+01221,A,Growing of banana,Penanaman pisang
+01223,A,Growing of durian,Penanaman durian
+01226,A,Growing of papaya,Penanaman betik
+01227,A,Growing of pineapple,Penanaman nenas
+01229,A,Growing of other tropical and subtropical fruits n.e.c.,Penanaman buah-buahan tropika dan subtropika lain t.t.t.l
 01261,A,Growing of oil palm (estate),Penanaman kelapa sawit (estet)
 01262,A,Growing of oil palm (smallholdings),Penanaman kelapa sawit (kebun kecil)
+01263,A,Growing of coconut (estate and smallholdings),Penanaman kelapa (estet dan kebun kecil)
+01271,A,Growing of coffee,Penanaman kopi
+01272,A,Growing of tea,Penanaman teh
+01273,A,Growing of cocoa,Penanaman koko
+01284,A,Growing of ginger,Penanaman halia
 01291,A,Growing of rubber trees (estate),Penanaman pokok getah (estet)
+01292,A,Growing of rubber trees (smallholdings),Penanaman pokok getah (kebun kecil)
+01299,A,Growing of other perennial crops n.e.c.,Penanaman tanaman kekal lain t.t.t.l
+01301,A,Growing of plants for planting,Penanaman tumbuhan sebagai tanaman
+01411,A,"Raising, breeding and production of cattle or buffaloes","Penternakan, pembiakan dan pengeluaran lembu atau kerbau"
+01441,A,"Raising, breeding and production of sheep and goats","Penternakan, pembiakan dan pengeluaran biri-biri dan kambing"
 01461,A,"Raising, breeding and production of chicken, broiler","Penternakan, pembiakan dan pengeluaran ayam pedaging"
+01462,A,"Raising, breeding and production of ducks","Penternakan, pembiakan dan pengeluaran itik"
+01466,A,Production of chicken eggs,Pengeluaran telur ayam
+01495,A,Bee keeping and production of honey and beeswax,Penternakan lebah dan pengeluaran hasil madu dan lilin lebah
+01497,A,Raising and breeding of swiflet,Penternakan dan pembiakan burung walit
+01500,A,Mixed farming,Pertanian campuran
+01610,A,Agricultural activities for crops production on a fee or contract basis,Aktiviti pertanian untuk pengeluaran tanaman berasaskan yuran atau kontrak
+01620,A,Agricultural activities for animal production on a fee or contract basis,Aktiviti pertanian untuk pengeluaran ternakan berasaskan yuran atau kontrak
+01631,A,Preparation of crops for primary markets,Penyediaan tanaman untuk pasaran utama
+01701,A,Hunting and trapping on a commercial basis,Pemburuan dan penjeratan haiwan secara komersial
+02105,A,Forest plantation,Ladang hutan
+02201,A,Production of round wood for forest-based manufacturing industries,Pengeluaran kayu balak untuk industri berasaskan kayu
+02302,A,Bird’s nest collection,Pemungutan sarang burung
+03111,A,Fishing on a commercial basis in ocean and coastal waters,Perikanan komersil di laut dan perairan pantai
+03121,A,Fishing on a commercial basis in inland waters,Perikanan komersil di darat
 03211,A,Marine aquaculture in sea water,Akuakultur marin di air laut
+03221,A,Fish farming in freshwater,Ternakan ikan air tawar
+05100,B,Mining of hard coal,Perlombongan batu arang pepejal
 06101,B,Extraction of crude petroleum,Pengekstrakan petroleum mentah
+07101,B,Mining of ores valued chiefly for iron content,Perlombongan bijih yang tinggi kandungan besi
+07291,B,Mining of tin ores,Perlombongan bijih timah
+08101,B,"Quarrying, rough trimming and sawing of monumental and building stone such as marble, granite (dimension stone), sandstone","Pengkuarian, pemotongan kasar bongkah batu dan batu bangunan seperti marmar, granit (dimension stone), batu pasir"
+08109,B,"Quarrying, crushing and breaking of granite","Pengkuarian, penghancuran dan pemecahan granit"
+09101,B,Oil and gas extraction service activities provided on a fee or contract basis,Aktiviti pengekstrakan petroleum dan gas yang dibekalkan atas dasar kontrak atau yuran
+10101,C,Processing and preserving of meat and production of meat products,Pemprosesan dan pengawetan daging dan pengeluaran produk daging
+10102,C,Processing and preserving of poultry and poultry products,Pemprosesan dan pengawetan ayam itik dan produk ayam itik
+10201,C,"Canning of fish, crustaceans and mollusks","Pengetinan ikan, krustasea dan moluska"
+10202,C,"Processing, curing and preserving of fish, crustacean and mollusks","Pemprosesan dan pengawetan ikan, krustasea dan moluska"
+10301,C,Manufacture of fruits and vegetables food products,Pembuatan produk makanan buah-buahan dan sayur-sayuran
+10401,C,Manufacture of crude palm oil,Pembuatan minyak sawit mentah
+10402,C,Manufacture of refined palm oils,Pembuatan minyak sawit bertapis
+10501,C,Manufacture of ice cream and other edible ice such as sorbet,Pembuatan aiskrim dan ais lain yang boleh dimakan seperti sorbet
+10611,C,Rice milling,Pengilangan beras
 10711,C,Manufacture of biscuits and cookies,Pembuatan biskut dan kuih
 10712,C,"Manufacture of bread, cakes and other bakery products","Pembuatan roti, kek dan produk bakeri lain"
+10713,C,Manufacture of snack products,Pembuatan produk snek
+10721,C,Manufacture of sugar,Pembuatan gula
+10731,C,Manufacture of cocoa products,Pembuatan produk koko
+10732,C,Manufacture of chocolate and chocolate products,Pembuatan coklat dan produk coklat
+10733,C,Manufacture of sugar confectionery,Pembuatan konfeksi gula
+10741,C,"Manufacture of meehoon, noodles and other related products","Pembuatan bihun, mi dan produk lain yang berkaitan"
+10791,C,Manufacture of coffee,Pembuatan kopi
+10792,C,Manufacture of tea,Pembuatan teh
+10793,C,Manufacture of sauces and condiments,Pembuatan sos dan bahan perasa
 10799,C,Manufacture of other food products n.e.c.,Pembuatan produk makanan lain t.t.t.l.
+10800,C,Manufacture of prepared animal feeds,Pembuatan makanan haiwan tersedia
+11041,C,Manufacture of soft drinks,Pembuatan minuman ringan
 14102,C,Manufacture of wearing apparel,Pembuatan pakaian
+16100,C,Sawmilling and planning of wood,Pengilangan dan pengetaman kayu
+16211,C,Manufacture of veneer sheets and plywood,Pembuatan kepingan venier dan papan lapis
+16222,C,Manufacture of joinery wood products,Pembuatan produk tanggam kayu
+17010,C,"Manufacture of pulp, paper and paperboard","Pembuatan pulpa, kertas dan kertas tebal"
+17020,C,Manufacture of corrugated paper and paperboard and of containers of paper and paperboard,Pembuatan kertas gelugur dan kertas tebal dan bekas daripada kertas dan kertas tebal
 18110,C,Printing,Percetakan
+20121,C,Manufacture of fertilizers,Pembuatan baja
+20231,C,"Manufacture of soap and detergents, cleaning and polishing preparations","Pembuatan sabun dan bahan pencuci, penyediaan membersih dan mengilat"
 20232,C,Manufacture of perfumes and toilet preparations,Pembuatan minyak wangi dan sediaan dandanan diri
+21001,C,Manufacture of medicinal active substances to be used for their pharmacological properties in the manufacture of medicaments,Pembuatan bahan aktif ubat-ubatan untuk digunakan oleh bidang farmakologi dalam pembuatan ubat-ubatan
+22111,C,Manufacture of rubber tyres for vehicles,Pembuatan tayar getah untuk kenderaan
+22199,C,Manufacture of other rubber products n.e.c,Pembuatan produk getah lain yang t.t.t.l
+23941,C,Manufacture of hydraulic cement,Pembuatan simen hidraulik
+23952,C,"Manufacture of precast concrete, cement or artificial stone articles for use in construction","Pembuatan konkrit pratuangan, simen atau artikel batu buatan yang digunakan dalam pembinaan"
+24101,C,"Production of pig iron and spiegeleisen in pigs, blocks or other primary forms","Pengeluaran jongkong besi dan spiegeleisen dalam bentuk jongkong, blok atau dalam bentuk asal lain"
 26101,C,"Manufacture of diodes, transistors and similar semiconductor devices","Pembuatan diod, transistor dan peranti semikonduktor"
+26201,C,Manufacture of computers,Pembuatan komputer
+26300,C,Manufacture of communication equipment,Pembuatan peralatan komunikasi
+26400,C,Manufacture of consumer electronics,Pembuatan elektronik pengguna
+27101,C,"Manufacture of electric motors, generators and transformers","Pembuatan motor elektrik, penjana dan transformer"
+27200,C,Manufacture of batteries and accumulators,Pembuatan bateri dan akumulator
+27500,C,Manufacture of domestic appliances,Pembuatan perkakasan domestik
+28210,C,Manufacture of agricultural and forestry machinery,Pembuatan mesin bagi pertanian dan perhutanan
+28290,C,Manufacture of other special-purpose machinery n.e.c.,Pembuatan lain-lain mesin bertujuan khas t.t.t.l.
+29101,C,Manufacture of passenger cars,Pembuatan kereta penumpang
+29300,C,Manufacture of parts and accessories for motor vehicles,Pembuatan alat ganti dan aksesori untuk kenderaan bermotor
+31001,C,Manufacture of wooden and cane furniture,Pembuatan perabot kayu dan rotan
+32500,C,Manufacture of medical and dental instrument and supplies,Pembuatan peralatan dan bekalan perubatan dan pergigian
 35101,D,Operation of generation facilities that produce electric energy,Pengendalian kemudahan penjanaan tenaga elektrik
+35102,D,"Operation of transmission, distribution and sales of electricity","Operasi penghantaran, pengagihan dan penjualan elektrik"
+35201,D,"Manufacture of gaseous fuels with a specified calorific value, by purification, blending and other processes from gases of various types including natural gas","Pembuatan bahan api berunsur gas yang mempunyai spesifikasi nilai calorific, mengikut penulenan, pencampuran dan proses lain dari jenis gas yang lain termasuk gas asli"
+35303,D,"Production of ice, including ice for food and non-food (e.g. cooling) purposes","Pengeluaran ais, termasuk ais untuk tujuan makanan dan bukan makanan (cth. pendinginan)"
+36001,E,Purification and distribution of water for water supply purposes,Penulenan dan pengagihan air untuk tujuan bekalan air
+37000,E,Sewerage and similar activities,Pembetungan dan aktiviti-aktiviti yang seumpamanya
+38112,E,Collection of recyclable materials,Pengumpulan bahan kitar semula
+38121,E,Collection of hazardous waste,Pengumpulan sisa berbahaya
+38210,E,Treatment and disposal of non-hazardous waste,Rawatan dan pelupusan sisa tidak berbahaya
+38301,E,Mechanical crushing of metal waste,Meremukkan secara mekanikal sisa logam
+39000,E,Remediation activities and other waste management services,Aktiviti pemulihan dan lain-lain perkhidmatan pengurusan sisa
 41001,F,Construction of residential buildings,Pembinaan bangunan kediaman
 41002,F,Construction of non-residential buildings,Pembinaan bangunan bukan kediaman
+41003,F,Assembly and erection of prefabricated constructions on the site,Pemasangan dan pendirian bangunan pasang siap di tapak pembinaan
 42101,F,"Construction of motorways, streets, roads, other vehicular and pedestrian ways","Pembinaan lebuh raya, jalan raya dan laluan pejalan kaki"
+42102,F,"Surface work on streets, roads, highways, bridges or tunnels","Kerja penurapan jalan, jalan raya, lebuhraya, jambatan atau terowong"
+42105,F,Construction of railways and subways,Pembinaan landasan kereta api dan laluan bawah tanah
+42201,F,"Long-distance pipelines, communication and power lines","Saluran paip jarak jauh, talian komunikasi dan kuasa"
+42206,F,Construction of sewer systems (including repair) and sewage disposal plants,Pembinaan sistem pembetungan (termasuk pembaikan) dan loji pelupusan sisa kumbahan
+42909,F,Construction of other engineering projects n.e.c.,Pembinaan projek kejuruteraan awam lain t.t.t.l.
+43110,F,Demolition or wrecking of buildings and other structures,Perobohan atau peranapan bangunan dan struktur lain
+43121,F,Clearing of building sites,Pembersihan tapak bangunan
 43211,F,Electrical wiring and fittings,Pendawaian dan pemasangan elektrik
+43212,F,Telecommunications wiring,Pendawaian telekomunikasi
 43221,F,"Installation of heating, ventilation and air-conditioning equipment","Pemasangan peralatan pemanasan, pengudaraan dan penyaman udara"
+43224,F,Installation of plumbing and sanitary equipment,Pemasangan sistem paip dan peralatan sanitasi
+43225,F,"Installation of ventilation, refrigeration or air-conditioning equipment and ducts","Pemasangan peralatan dan saluran pengudaraan, penyejukan atau pendinginan udara"
+43291,F,"Installation of elevators, escalators in buildings or other construction projects","Pemasangan lif, eskalator dalam bangunan atau projek pembinaan lain"
 43301,F,"Installation of doors, windows, door and window frames of wood or other materials","Pemasangan pintu, tingkap dan bingkai"
+43303,F,Interior and exterior painting of buildings,Mengecat dalam dan luar bangunan
+43901,F,"Construction of foundations, including pile driving","Pembinaan tapak, termasuk memantak cerucuk"
+43909,F,"Other specialized construction activities, n.e.c.",Aktiviti pembinaan pertukangan khas lain t.t.t.l
 45101,G,Wholesale and retail sale of new motor vehicles,Jualan borong dan runcit kenderaan bermotor baharu
 45201,G,Maintenance and repair of motor vehicles,Penyelenggaraan dan pembaikan kenderaan bermotor
 46100,G,Wholesale on a fee or contract basis,Jualan borong berdasarkan yuran atau kontrak
@@ -64,22 +180,66 @@ code,section,description,description_ms
 68201,L,"Activities of real estate agents and brokers for buying, selling and renting of real estate",Aktiviti ejen dan broker hartanah
 69100,M,Legal activities,Aktiviti guaman
 69200,M,"Accounting, bookkeeping and auditing activities; tax consultancy","Aktiviti perakaunan, simpan kira dan pengauditan; perundingan cukai"
+70100,M,Activities of head offices,Aktiviti ibu pejabat
 70201,M,Business management consultancy services,Perkhidmatan perundingan pengurusan perniagaan
+70202,M,Human resource consultancy services,Perkhidmatan perundingan sumber manusia
+70203,M,Consultancy services in public relation and communications,Perkhidmatan perundingan perhubungan awam dan komunikasi
+70209,M,Other management consultancy activities n.e.c,Aktiviti perundingan pengurusan lain t.t.t.l.
 71101,M,Architectural services,Perkhidmatan seni bina
 71102,M,Engineering services,Perkhidmatan kejuruteraan
+71103,M,Land surveying services,Perkhidmatan juru ukur tanah
+71109,M,Other architectural and engineering activities and related technical consultancy n.e.c.,Aktiviti arkitek dan kejuruteraan lain dan perundingan teknikal berkaitan t.t.t.l.
+71200,M,Technical testing and analysis,Ujian teknikal dan analisis
+72101,M,Research and development on natural sciences,Penyelidikan dan pembangunan sains semula jadi
+72103,M,Research and development on medical sciences,Penyelidikan dan pembangunan sains perubatan
+72104,M,Research and development on biotechnology,Penyelidikan dan pembangunan bioteknologi
+72106,M,Research and development on Information Communication Technology (ICT),Penyelidikan dan pembangunan teknologi maklumat dan komunikasi
+72201,M,Research and development on social sciences,Penyelidikan dan pembangunan sains sosial
 73100,M,Advertising,Pengiklanan
+73200,M,Market research and public opinion polling,Penyelidikan pasaran dan tinjauan pendapat umum
 74101,M,Activities of interior decorators,Aktiviti penghias dalaman
 74109,M,Specialized design activities n.e.c. (Graphic / Web / Industrial Design),Aktiviti reka bentuk khusus t.t.t.l. (Reka Bentuk Grafik / Web)
 74200,M,Photographic activities,Aktiviti fotografi
+74901,M,Translation and interpretation activities,Aktiviti penterjemahan dan pentafsiran
+74904,M,Activities of quantity surveyors,Aktiviti juru ukur bahan
+74909,M,"Any other professional, scientific and technical activities n.e.c.","Aktiviti professional, saintifik dan teknikal lain t.t.t.l."
+75000,M,Veterinary activities,Aktiviti veterinar
 79110,N,Travel agency activities,Aktiviti agensi pelancongan
 81210,N,General cleaning of buildings,Pembersihan am bangunan
 82301,N,"Organization, promotions and/or management of event","Penganjuran, promosi dan pengurusan acara"
-85101,P,Pre-primary education (Private),Pendidikan pra-rendah (Swasta)
+85101,P,Pre-primary education (Public),Pendidikan pra-sekolah (Awam)
+85102,P,Pre-primary education (Private),Pendidikan pra-sekolah (Swasta)
+85103,P,Primary education (Public),Pendidikan rendah (Awam)
+85104,P,Primary education (Private),Pendidikan rendah (Swasta)
+85211,P,General school secondary education (Public),Pendidikan menengah am (Awam)
+85212,P,General school secondary education (Private),Pendidikan menengah am (Swasta)
+85221,P,Technical and vocational education below the level of higher education (Public),Pendidikan menengah teknik dan vokasional di bawah tahap pendidikan tinggi (Awam)
+85222,P,Technical and vocational education below the level of higher education (Private),Pendidikan menengah teknik dan vokasional di bawah tahap pendidikan tinggi (Swasta)
+85301,P,College and university education (Public),Pendidikan kolej dan universiti (Awam)
 85302,P,College and university education (Private),Pendidikan kolej dan universiti (Swasta)
+85411,P,Sports instruction,Pengajaran sukan
+85421,P,Music and dancing school,Sekolah muzik dan tarian
+85491,P,Tuition centre,Pusat tuisyen
+85492,P,Driving school,Sekolah memandu
+85493,P,Religious instruction,Pengajaran agama
+85494,P,Computer training,Latihan komputer
 85499,P,Other education n.e.c. (Tuition / Training),Pendidikan lain t.t.t.l. (Tuisyen / Latihan)
+85500,P,Educational support services for provision of non-instructional services,Perkhidmatan sokongan pendidikan untuk peruntukan kepada perkhidmatan bukan pengajaran
 86101,Q,Hospital activities,Aktiviti hospital
+86102,Q,Maternity home services (outside hospital),Perkhidmatan rumah bersalin (luar hospital)
 86201,Q,General medical services (Clinics),Perkhidmatan perubatan am (Klinik)
+86202,Q,Specialized medical services,Perkhidmatan perubatan khas
 86203,Q,Dental services,Perkhidmatan pergigian
+86901,Q,Dialysis Centres,Pusat dialisis
+86902,Q,Medical laboratories,Makmal perubatan
+86903,Q,Physiotherapy and occupational therapy service,Perkhidmatan fisioterapi dan terapi pekerjaan
+86905,Q,Herbalist and homeopathy services,Perkhidmatan ahli herba dan homeopati
+86909,Q,Other human health services n.e.c.,Perkhidmatan kesihatan kemanusiaan lain t.t.t.l.
+87102,Q,Nursing homes,Rumah penjagaan
+87201,Q,Drug rehabilitation centres,Pusat pemulihan dadah
+87300,Q,Residential care activities for the elderly and disabled,Aktiviti rumah penjagaan untuk orang tua dan orang kurang upaya
+88101,Q,Day-care activities for the elderly or for handicapped adults,Aktiviti penjagaan harian untuk orang tua atau orang dewasa yang cacat
+88902,Q,Child day-care activities,Aktiviti penjagaan harian kanak-kanak
 93118,R,Fitness centres,Pusat kecergasan
 95111,S,Repair of electronic equipment,Pembaikan peralatan elektronik
 95121,S,Repair of cordless telephones / smartphones,Pembaikan telefon pintar dan peralatan komunikasi
