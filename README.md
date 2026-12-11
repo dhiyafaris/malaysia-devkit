@@ -111,6 +111,12 @@ python scripts/build.py
 
 ---
 
+## Contributing
+
+Contributions from the Malaysian developer community are welcome! Whether you want to fix a postcode, expand MSIC codes, or add new datasets, please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a Pull Request or opening a [Data Submission Issue](../../issues/new/choose).
+
+---
+
 ## Dual License
 
 - **Datasets (`data/*`):** Licensed under **Creative Commons Attribution 4.0 International (`CC BY 4.0`)**.
