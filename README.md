@@ -1,12 +1,12 @@
 # Malaysia Devkit (`v1.0.2`)
 
-A comprehensive, zero-dependency, developer-ready collection of **26 structured Malaysian reference datasets** (**2,313 total records**) distributed in **Formatted JSON**, **Minified JSON (jsDelivr CDN-ready)**, **CSV**, and a unified **SQLite (`malaysia.sqlite`)** database.
+A comprehensive, zero-dependency, developer-ready collection of **26 structured Malaysian reference datasets** (**2,473 total records**) distributed in **Formatted JSON**, **Minified JSON (jsDelivr CDN-ready)**, **CSV**, and a unified **SQLite (`malaysia.sqlite`)** database.
 
 **Live Explorer:** https://dhiyafaris.github.io/malaysia-devkit/
 
 ---
 
-## Included Datasets (26 Modules · 2,313 Records)
+## Included Datasets (26 Modules · 2,473 Records)
 
 ### Administration, Geography & Governance
 | Module | Records | Description |
@@ -24,7 +24,7 @@ A comprehensive, zero-dependency, developer-ready collection of **26 structured 
 | :--- | :---: | :--- |
 | `banks` | 35 | Commercial, Islamic, all 5 licensed Digital Banks & DuitNow e-wallets with FPX B2C/B2B codes & BIC |
 | `bursa_sectors_indices` | 20 | Official Bursa Malaysia market sectors and benchmark indices (`FBMKLCI`, `FBMSHA`, `FBMACE`, etc.) |
-| `msic_codes` | 86 | Key 5-digit Malaysia Standard Industrial Classification (MSIC) codes for SSM & e-Invoice integration |
+| `msic_codes` | 246 | Key 5-digit Malaysia Standard Industrial Classification (MSIC) codes for SSM & e-Invoice integration |
 | `e_invoice_codes` | 68 | LHDN MyInvois reference tables (Document Types, Tax Types, Payment Modes & Classification `001`–`045`) |
 | `epf_socso_eis_rates` | 10 | Statutory KWSP (EPF), PERKESO (SOCSO) & SIP (EIS) contribution rates and monthly salary ceilings |
 
